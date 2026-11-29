@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-29T02:42:38.286714+00:00",
+  "generated_utc": "2026-11-29T11:34:28.843030+00:00",
   "latest_date": "2026-11-29",
   "available_dates": [
     "2026-11-29",
@@ -4547,11 +4547,61 @@
     },
     "2026-11-29": {
       "date": "2026-11-29",
-      "generated_utc": "2026-11-29T02:42:38.286699+00:00",
-      "story_count": 0,
-      "source_count": 0,
-      "stories": [],
-      "sections": {},
+      "generated_utc": "2026-11-29T11:34:28.843019+00:00",
+      "story_count": 2,
+      "source_count": 1,
+      "stories": [
+        {
+          "title": "OpenAI countersues Apple in row over trade secrets",
+          "summary": "SAN FRANCISCO: OpenAI countersued Apple on Friday, alleging that the iPhone maker committed similar trade secret theft that it had accused the ChatGPT provider of this summer. OpenAI alleged that Apple was stealing trade secrets through a former employee and pressuring shared suppliers to hamper its entry into the connected devices market. An Apple spokesperson denounced the filing as “a transparent attempt to distract from the substance” of its own lawsuit. The countersuit came in a filing on F",
+          "url": "https://www.dawn.com/news/2047814/openai-countersues-apple-in-row-over-trade-secrets",
+          "source": "Dawn Technology",
+          "category": "Cloud",
+          "published": "Sun, 29 Nov 2026 05:20:18 +0500",
+          "severity": "INFORMATIONAL",
+          "score": 36.76,
+          "also_sources": []
+        },
+        {
+          "title": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress",
+          "summary": "Nvidia boss Jensen Huang faces a grilling in Congress on Tuesday following his shock reinstatement as the US chip giant’s chief executive, despite an explosive sex-and-espionage scandal involving China that has raised national security concerns. The return of Huang, just 11 days after he resigned over multiple affairs — including one with a suspected Chinese spy — has intensified demands for answers and tougher export controls on powerful AI chips from both Republicans and Democrats. Huang is sc",
+          "url": "https://www.dawn.com/news/2047880/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress",
+          "source": "Dawn Technology",
+          "category": "AI",
+          "published": "Sun, 29 Nov 2026 12:27:26 +0500",
+          "severity": "INFORMATIONAL",
+          "score": 43.88,
+          "also_sources": []
+        }
+      ],
+      "sections": {
+        "Cloud": [
+          {
+            "title": "OpenAI countersues Apple in row over trade secrets",
+            "summary": "SAN FRANCISCO: OpenAI countersued Apple on Friday, alleging that the iPhone maker committed similar trade secret theft that it had accused the ChatGPT provider of this summer. OpenAI alleged that Apple was stealing trade secrets through a former employee and pressuring shared suppliers to hamper its entry into the connected devices market. An Apple spokesperson denounced the filing as “a transparent attempt to distract from the substance” of its own lawsuit. The countersuit came in a filing on F",
+            "url": "https://www.dawn.com/news/2047814/openai-countersues-apple-in-row-over-trade-secrets",
+            "source": "Dawn Technology",
+            "category": "Cloud",
+            "published": "Sun, 29 Nov 2026 05:20:18 +0500",
+            "severity": "INFORMATIONAL",
+            "score": 36.76,
+            "also_sources": []
+          }
+        ],
+        "AI": [
+          {
+            "title": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress",
+            "summary": "Nvidia boss Jensen Huang faces a grilling in Congress on Tuesday following his shock reinstatement as the US chip giant’s chief executive, despite an explosive sex-and-espionage scandal involving China that has raised national security concerns. The return of Huang, just 11 days after he resigned over multiple affairs — including one with a suspected Chinese spy — has intensified demands for answers and tougher export controls on powerful AI chips from both Republicans and Democrats. Huang is sc",
+            "url": "https://www.dawn.com/news/2047880/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress",
+            "source": "Dawn Technology",
+            "category": "AI",
+            "published": "Sun, 29 Nov 2026 12:27:26 +0500",
+            "severity": "INFORMATIONAL",
+            "score": 43.88,
+            "also_sources": []
+          }
+        ]
+      },
       "source_failures": []
     }
   }

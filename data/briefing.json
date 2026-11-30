@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-30T01:42:16.652444+00:00",
+  "generated_utc": "2026-11-30T11:02:56.252075+00:00",
   "latest_date": "2026-11-30",
   "available_dates": [
     "2026-11-30",
@@ -4607,9 +4607,9 @@
     },
     "2026-11-30": {
       "date": "2026-11-30",
-      "generated_utc": "2026-11-30T01:42:16.652434+00:00",
-      "story_count": 2,
-      "source_count": 1,
+      "generated_utc": "2026-11-30T11:02:56.252067+00:00",
+      "story_count": 8,
+      "source_count": 4,
       "stories": [
         {
           "title": "Amazon OpenSearch Service now supports trillion-scale vector search with fast, accurate results",
@@ -4619,18 +4619,84 @@
           "category": "Networking",
           "published": "Sun, 29 Nov 2026 20:18:00 GMT",
           "severity": "INFORMATIONAL",
-          "score": 42.6,
+          "score": 33.25,
           "also_sources": []
         },
         {
-          "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
-          "summary": "AWS Glue Data Catalog (GDC) now captures lineage for your data and AI assets automatically, helping you to see how data moves through your pipelines and understand how datasets and models depend on each other. With this capability, you can evaluate data dependencies to make changes without disrupting production applications, troubleshoot pipeline issues, and trace models back to their training data. Lineage is now built into the catalog and on by default for Amazon SageMaker AI and supported ver",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
+          "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+          "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a",
+          "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+          "source": "The Hacker News",
+          "category": "Cybersecurity",
+          "published": "Mon, 30 Nov 2026 11:16:07 +0530",
+          "severity": "HIGH",
+          "score": 77.72,
+          "also_sources": []
+        },
+        {
+          "title": "easyDNS data breach exposes customer personal info, AWS keys",
+          "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+          "source": "BleepingComputer",
+          "category": "Cybersecurity",
+          "published": "Mon, 30 Nov 2026 03:53:56 -0500",
+          "severity": "INFORMATIONAL",
+          "score": 70.85,
+          "also_sources": []
+        },
+        {
+          "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+          "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an",
+          "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+          "source": "The Hacker News",
+          "category": "Cybersecurity",
+          "published": "Mon, 30 Nov 2026 16:13:14 +0530",
+          "severity": "INFORMATIONAL",
+          "score": 47.67,
+          "also_sources": []
+        },
+        {
+          "title": "RuneScape dev discloses breach, warns players to change passwords",
+          "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+          "source": "BleepingComputer",
+          "category": "Cybersecurity",
+          "published": "Mon, 30 Nov 2026 05:10:14 -0500",
+          "severity": "INFORMATIONAL",
+          "score": 47.12,
+          "also_sources": []
+        },
+        {
+          "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
+          "summary": "AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your developers and AI agents that deploy with CloudFormation and AWS CDK prevent common deployment mistakes, such as deleting data or disrupting a running application. AWS already offers proactive controls that you can enable to check security and compliance requirements. The new controls are built from the checks AWS runs on its own infrastructure at l",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
           "source": "AWS What's New",
           "category": "Cloud",
-          "published": "Sun, 29 Nov 2026 22:49:00 GMT",
+          "published": "Mon, 30 Nov 2026 06:00:00 GMT",
           "severity": "INFORMATIONAL",
-          "score": 45.11,
+          "score": 42.95,
+          "also_sources": []
+        },
+        {
+          "title": "Freelancers brought in $760m in four months, says Aurangzeb",
+          "summary": "• Minister inaugurates Saylani IT Park, says youth need skills, not just jobs • Says govt backing sector with tax relief, better banking services • Claims IT exports have potential to cross $100bn mark • Warns of cyber threats from state, non-state actors in AI age KARACHI: Freelancers’ export earnings jumped 47 per cent year-on-year to around $760 million in the first four months of the current fiscal year, Finance Minister Muhammad Aurangzeb said on Sunday, adding that the country’s digital wo",
+          "url": "https://www.dawn.com/news/2048013/freelancers-brought-in-760m-in-four-months-says-aurangzeb",
+          "source": "Dawn Technology",
+          "category": "AI",
+          "published": "Mon, 30 Nov 2026 08:59:46 +0500",
+          "severity": "INFORMATIONAL",
+          "score": 40.95,
+          "also_sources": []
+        },
+        {
+          "title": "Beijing advances space data hub plan",
+          "summary": "Beijing is advancing its plans to build a space-based data centre, releasing a new artificial intelligence model with enhanced remote-sensing capabilities alongside an in-orbit test platform that recently completed technology validation, as it expands industry collaboration on space computing. The developments were announced on Friday at the 2026 Conference on Advancing Space Data Centre held in Beijing’s Haidian district. Last year, the city announced its plan to establish a data center in the ",
+          "url": "https://www.dawn.com/news/2048050/beijing-advances-space-data-hub-plan",
+          "source": "Dawn Technology",
+          "category": "AI",
+          "published": "Mon, 30 Nov 2026 06:15:10 +0500",
+          "severity": "INFORMATIONAL",
+          "score": 38.2,
           "also_sources": []
         }
       ],
@@ -4644,20 +4710,90 @@
             "category": "Networking",
             "published": "Sun, 29 Nov 2026 20:18:00 GMT",
             "severity": "INFORMATIONAL",
-            "score": 42.6,
+            "score": 33.25,
+            "also_sources": []
+          }
+        ],
+        "Cybersecurity": [
+          {
+            "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+            "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a",
+            "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+            "source": "The Hacker News",
+            "category": "Cybersecurity",
+            "published": "Mon, 30 Nov 2026 11:16:07 +0530",
+            "severity": "HIGH",
+            "score": 77.72,
+            "also_sources": []
+          },
+          {
+            "title": "easyDNS data breach exposes customer personal info, AWS keys",
+            "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+            "source": "BleepingComputer",
+            "category": "Cybersecurity",
+            "published": "Mon, 30 Nov 2026 03:53:56 -0500",
+            "severity": "INFORMATIONAL",
+            "score": 70.85,
+            "also_sources": []
+          },
+          {
+            "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+            "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an",
+            "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+            "source": "The Hacker News",
+            "category": "Cybersecurity",
+            "published": "Mon, 30 Nov 2026 16:13:14 +0530",
+            "severity": "INFORMATIONAL",
+            "score": 47.67,
+            "also_sources": []
+          },
+          {
+            "title": "RuneScape dev discloses breach, warns players to change passwords",
+            "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+            "source": "BleepingComputer",
+            "category": "Cybersecurity",
+            "published": "Mon, 30 Nov 2026 05:10:14 -0500",
+            "severity": "INFORMATIONAL",
+            "score": 47.12,
             "also_sources": []
           }
         ],
         "Cloud": [
           {
-            "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
-            "summary": "AWS Glue Data Catalog (GDC) now captures lineage for your data and AI assets automatically, helping you to see how data moves through your pipelines and understand how datasets and models depend on each other. With this capability, you can evaluate data dependencies to make changes without disrupting production applications, troubleshoot pipeline issues, and trace models back to their training data. Lineage is now built into the catalog and on by default for Amazon SageMaker AI and supported ver",
-            "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
+            "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
+            "summary": "AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your developers and AI agents that deploy with CloudFormation and AWS CDK prevent common deployment mistakes, such as deleting data or disrupting a running application. AWS already offers proactive controls that you can enable to check security and compliance requirements. The new controls are built from the checks AWS runs on its own infrastructure at l",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
             "source": "AWS What's New",
             "category": "Cloud",
-            "published": "Sun, 29 Nov 2026 22:49:00 GMT",
+            "published": "Mon, 30 Nov 2026 06:00:00 GMT",
             "severity": "INFORMATIONAL",
-            "score": 45.11,
+            "score": 42.95,
+            "also_sources": []
+          }
+        ],
+        "AI": [
+          {
+            "title": "Freelancers brought in $760m in four months, says Aurangzeb",
+            "summary": "• Minister inaugurates Saylani IT Park, says youth need skills, not just jobs • Says govt backing sector with tax relief, better banking services • Claims IT exports have potential to cross $100bn mark • Warns of cyber threats from state, non-state actors in AI age KARACHI: Freelancers’ export earnings jumped 47 per cent year-on-year to around $760 million in the first four months of the current fiscal year, Finance Minister Muhammad Aurangzeb said on Sunday, adding that the country’s digital wo",
+            "url": "https://www.dawn.com/news/2048013/freelancers-brought-in-760m-in-four-months-says-aurangzeb",
+            "source": "Dawn Technology",
+            "category": "AI",
+            "published": "Mon, 30 Nov 2026 08:59:46 +0500",
+            "severity": "INFORMATIONAL",
+            "score": 40.95,
+            "also_sources": []
+          },
+          {
+            "title": "Beijing advances space data hub plan",
+            "summary": "Beijing is advancing its plans to build a space-based data centre, releasing a new artificial intelligence model with enhanced remote-sensing capabilities alongside an in-orbit test platform that recently completed technology validation, as it expands industry collaboration on space computing. The developments were announced on Friday at the 2026 Conference on Advancing Space Data Centre held in Beijing’s Haidian district. Last year, the city announced its plan to establish a data center in the ",
+            "url": "https://www.dawn.com/news/2048050/beijing-advances-space-data-hub-plan",
+            "source": "Dawn Technology",
+            "category": "AI",
+            "published": "Mon, 30 Nov 2026 06:15:10 +0500",
+            "severity": "INFORMATIONAL",
+            "score": 38.2,
             "also_sources": []
           }
         ]

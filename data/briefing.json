@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-01T04:09:09.106119+00:00",
+  "generated_utc": "2026-12-01T15:10:37.481098+00:00",
   "latest_date": "2026-12-01",
   "available_dates": [
     "2026-12-01",
@@ -4803,10 +4803,21 @@
     },
     "2026-12-01": {
       "date": "2026-12-01",
-      "generated_utc": "2026-12-01T04:09:09.106101+00:00",
-      "story_count": 17,
-      "source_count": 12,
+      "generated_utc": "2026-12-01T15:10:37.481086+00:00",
+      "story_count": 20,
+      "source_count": 13,
       "stories": [
+        {
+          "title": "PTA reports fault on another submarine cable, says repairs to continue until Dec 10",
+          "summary": "The Pakistan Telecommunication Authority (PTA) on Tuesday assured the public that Cybernet has made arrangements to maintain continuity of internet and telecommunications services as repair work takes place on the PEACE submarine cable. PTA and Cybernet, in separate statements, said repair work on the cable, named Pak­istan and East Africa Connecting Europe (PEACE), was scheduled to “rectify a shunt fault”, an electrical short circuit. The statements said repair activity is expected to continue ",
+          "url": "https://www.dawn.com/news/2048314/pta-reports-fault-on-another-submarine-cable-says-repairs-to-continue-until-dec-10",
+          "source": "Dawn Technology",
+          "category": "Networking",
+          "published": "Tue, 01 Dec 2026 15:12:25 +0500",
+          "severity": "INFORMATIONAL",
+          "score": 43.03,
+          "also_sources": []
+        },
         {
           "title": "FortiOS 8.0.3",
           "summary": "FortiOS 8.0.3 B0253 and release notes are available for download from the Support site : https://support.fortinet.com",
@@ -4815,7 +4826,18 @@
           "category": "Networking",
           "published": "Mon, 30 Nov 2026 19:37:54 GMT",
           "severity": "INFORMATIONAL",
-          "score": 47.48,
+          "score": 36.45,
+          "also_sources": []
+        },
+        {
+          "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+          "source": "The Hacker News",
+          "category": "Cybersecurity",
+          "published": "Tue, 01 Dec 2026 10:40:24 +0530",
+          "severity": "CRITICAL",
+          "score": 123.0,
           "also_sources": []
         },
         {
@@ -4826,7 +4848,18 @@
           "category": "Cybersecurity",
           "published": "2026-11-30T20:05:54.224806+00:00",
           "severity": "CRITICAL",
-          "score": 107.95,
+          "score": 96.92,
+          "also_sources": []
+        },
+        {
+          "title": "CVE-2023-35373 Mono Authenticode Validation Spoofing Vulnerability",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373",
+          "source": "Microsoft Security Update Guide",
+          "category": "Cybersecurity",
+          "published": "Tue, 01 Dec 2026 01:12:07 -0800",
+          "severity": "HIGH",
+          "score": 77.02,
           "also_sources": []
         },
         {
@@ -4837,7 +4870,18 @@
           "category": "Cybersecurity",
           "published": "2026-11-30 21:31:10.0",
           "severity": "HIGH",
-          "score": 84.37,
+          "score": 73.34,
+          "also_sources": []
+        },
+        {
+          "title": "Japan's largest power company JERA hacked, operations unaffected",
+          "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+          "source": "BleepingComputer",
+          "category": "Cybersecurity",
+          "published": "Tue, 01 Dec 2026 09:18:36 -0500",
+          "severity": "INFORMATIONAL",
+          "score": 72.13,
           "also_sources": []
         },
         {
@@ -4848,18 +4892,7 @@
           "category": "Cybersecurity",
           "published": "Tue, 01 Dec 2026 00:49:23 +0000",
           "severity": "HIGH",
-          "score": 79.67,
-          "also_sources": []
-        },
-        {
-          "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-          "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
-          "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-          "source": "BleepingComputer",
-          "category": "Cybersecurity",
-          "published": "Mon, 30 Nov 2026 15:18:59 -0500",
-          "severity": "INFORMATIONAL",
-          "score": 65.16,
+          "score": 68.65,
           "also_sources": []
         },
         {
@@ -4870,7 +4903,29 @@
           "category": "Cybersecurity",
           "published": "Mon, 30 Nov 2026 20:10:27 +0000",
           "severity": "INFORMATIONAL",
-          "score": 40.02,
+          "score": 29.0,
+          "also_sources": []
+        },
+        {
+          "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+          "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
+          "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+          "source": "The Hacker News",
+          "category": "Cybersecurity",
+          "published": "Tue, 01 Dec 2026 11:50:22 +0530",
+          "severity": "HIGH",
+          "score": 82.16,
+          "also_sources": []
+        },
+        {
+          "title": "CVE-2022-35737 MITRE: CVE-2022-35737 SQLite allows an array-bounds overflow",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-35737",
+          "source": "Microsoft Security Update Guide",
+          "category": "Cybersecurity",
+          "published": "Tue, 01 Dec 2026 01:06:39 -0800",
+          "severity": "INFORMATIONAL",
+          "score": 41.93,
           "also_sources": []
         },
         {
@@ -4881,29 +4936,29 @@
           "category": "Cybersecurity",
           "published": "2026-11-30 19:55:07.0",
           "severity": "HIGH",
-          "score": 82.77,
+          "score": 71.74,
           "also_sources": []
         },
         {
-          "title": "USN-9290-1: ZNC vulnerabilities",
-          "summary": "It was discovered that ZNC incorrectly handled certain invalid encodings. An authenticated remote user could use this issue to cause ZNC to crash, resulting in a denial of service, or possibly execute arbitrary code. This issue only affected Ubuntu 16.04 LTS and Ubuntu 18.04 LTS. (CVE-2019-9917) It was discovered that ZNC incorrectly handled unloading modules while their hooks were still running, leading to a use-after-free. An authenticated remote user could possibly use this issue to cause ZNC",
-          "url": "https://ubuntu.com/security/notices/USN-9290-1",
-          "source": "Ubuntu Security Notices",
-          "category": "Cybersecurity",
-          "published": "Tue, 01 Dec 2026 00:40:25 +0000",
-          "severity": "INFORMATIONAL",
-          "score": 44.52,
-          "also_sources": []
-        },
-        {
-          "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-          "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
-          "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+          "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+          "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
           "source": "BleepingComputer",
           "category": "Cybersecurity",
-          "published": "Mon, 30 Nov 2026 18:16:29 -0500",
+          "published": "Mon, 30 Nov 2026 15:18:59 -0500",
           "severity": "INFORMATIONAL",
-          "score": 51.12,
+          "score": 54.14,
+          "also_sources": []
+        },
+        {
+          "title": "USN-9300-1: NetworkManager-l2tp vulnerabilities",
+          "summary": "It was discovered that NetworkManager-l2tp did not properly sanitize VPN connection properties written to the generated IPsec configuration file. A local attacker could possibly use this issue to escalate privileges. (CVE-2026-19624) It was discovered that NetworkManager-l2tp did not properly escape the VPN username written to the pppd options file. A local attacker could possibly use this issue to escalate privileges. (CVE-2026-75131) It was discovered that NetworkManager-l2tp did not properly ",
+          "url": "https://ubuntu.com/security/notices/USN-9300-1",
+          "source": "Ubuntu Security Notices",
+          "category": "Cybersecurity",
+          "published": "Tue, 01 Dec 2026 12:50:36 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 45.67,
           "also_sources": []
         },
         {
@@ -4914,7 +4969,7 @@
           "category": "Cloud",
           "published": "Tue, 01 Dec 2026 03:44:00 +0000",
           "severity": "INFORMATIONAL",
-          "score": 47.58,
+          "score": 36.56,
           "also_sources": []
         },
         {
@@ -4925,7 +4980,7 @@
           "category": "Cloud",
           "published": "Mon, 30 Nov 2026 19:30:00 GMT",
           "severity": "INFORMATIONAL",
-          "score": 47.35,
+          "score": 36.32,
           "also_sources": []
         },
         {
@@ -4936,7 +4991,7 @@
           "category": "Cloud",
           "published": "Mon, 30 Nov 2026 22:16:45 Z",
           "severity": "INFORMATIONAL",
-          "score": 42.13,
+          "score": 31.1,
           "also_sources": []
         },
         {
@@ -4947,7 +5002,7 @@
           "category": "Cloud",
           "published": "Mon, 30 Nov 2026 21:03:47 Z",
           "severity": "INFORMATIONAL",
-          "score": 40.91,
+          "score": 29.89,
           "also_sources": []
         },
         {
@@ -4958,45 +5013,34 @@
           "category": "Productivity",
           "published": "Tue, 01 Dec 2026 03:30:48 +0000",
           "severity": "INFORMATIONAL",
-          "score": 47.36,
+          "score": 36.34,
           "also_sources": []
         },
         {
-          "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
-          "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no",
-          "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-          "source": "The Hacker News",
+          "title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
+          "summary": "The Canadian government has detected unauthorised activity on its digital networks in recent weeks by hackers who appear to be using AI-enabled tools, the Office of the Chief Information Officer said on Monday. Some public-facing web pages may be taken offline temporarily as a precaution while security patches are applied, the office said in a statement. Any individuals or organisations whose information was affected will be notified “as quickly as possible,” it said. The disclosure comes as AI-",
+          "url": "https://www.dawn.com/news/2048296/canada-detects-ai-enabled-cyber-intrusion-may-take-public-websites-offline",
+          "source": "Dawn Technology",
           "category": "AI",
-          "published": "Tue, 01 Dec 2026 07:59:47 +0530",
+          "published": "Tue, 01 Dec 2026 09:58:34 +0500",
           "severity": "INFORMATIONAL",
-          "score": 54.34,
-          "also_sources": []
-        },
-        {
-          "title": "Founder blames hack on Binance ‘complacency’",
-          "summary": "• Changpeng Zhao calls for companies to shore up security systems, share information on cyber-threats • Reveals hack came from Zoom upgrade that was a ‘Trojan horse’ designed to compromise their systems • Takes issue with portrayal in Netflix series The Altruists, hints at taking legal action BANGKOK: Binance founder Changpeng Zhao — popularly known as CZ — has acknowledged that the cryptocurrency exchange’s recent security breach could have been prevented, blaming organisational complacency and",
-          "url": "https://www.dawn.com/news/2048243/founder-blames-hack-on-binance-complacency",
-          "source": "Dawn Technology",
-          "category": "Technology",
-          "published": "Tue, 01 Dec 2026 07:53:34 +0500",
-          "severity": "HIGH",
-          "score": 81.74,
-          "also_sources": []
-        },
-        {
-          "title": "SpaceX, Tesla near merger deal: Wall Street Journal",
-          "summary": "WASHINGTON: Elon Musk-led SpaceX and Tesla could reach a merger agreement before the end of the year, the Wall Street Journal reported on Sunday. The combination of the tech billionaire’s two biggest companies could be the largest corporate deal in history. The two companies “have been discussing an all-stock merger and could come to an agreement before the end of the year or soon after,” the Wall Street Journal said, citing people familiar with the matter. But the talks could drag on longer, th",
-          "url": "https://www.dawn.com/news/2048236/spacex-tesla-near-merger-deal-wall-street-journal",
-          "source": "Dawn Technology",
-          "category": "Technology",
-          "published": "Tue, 01 Dec 2026 08:44:08 +0500",
-          "severity": "INFORMATIONAL",
-          "score": 47.58,
+          "score": 45.8,
           "also_sources": []
         }
       ],
       "sections": {
         "Networking": [
+          {
+            "title": "PTA reports fault on another submarine cable, says repairs to continue until Dec 10",
+            "summary": "The Pakistan Telecommunication Authority (PTA) on Tuesday assured the public that Cybernet has made arrangements to maintain continuity of internet and telecommunications services as repair work takes place on the PEACE submarine cable. PTA and Cybernet, in separate statements, said repair work on the cable, named Pak­istan and East Africa Connecting Europe (PEACE), was scheduled to “rectify a shunt fault”, an electrical short circuit. The statements said repair activity is expected to continue ",
+            "url": "https://www.dawn.com/news/2048314/pta-reports-fault-on-another-submarine-cable-says-repairs-to-continue-until-dec-10",
+            "source": "Dawn Technology",
+            "category": "Networking",
+            "published": "Tue, 01 Dec 2026 15:12:25 +0500",
+            "severity": "INFORMATIONAL",
+            "score": 43.03,
+            "also_sources": []
+          },
           {
             "title": "FortiOS 8.0.3",
             "summary": "FortiOS 8.0.3 B0253 and release notes are available for download from the Support site : https://support.fortinet.com",
@@ -5005,11 +5049,22 @@
             "category": "Networking",
             "published": "Mon, 30 Nov 2026 19:37:54 GMT",
             "severity": "INFORMATIONAL",
-            "score": 47.48,
+            "score": 36.45,
             "also_sources": []
           }
         ],
         "Cybersecurity": [
+          {
+            "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+            "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator",
+            "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+            "source": "The Hacker News",
+            "category": "Cybersecurity",
+            "published": "Tue, 01 Dec 2026 10:40:24 +0530",
+            "severity": "CRITICAL",
+            "score": 123.0,
+            "also_sources": []
+          },
           {
             "title": "GCP-2026-090",
             "summary": "Published: 2026-11-20 Description Description Severity Notes 2026-11-23 Update: Added details on patched PHP versions on App Engine, Cloud Run, and Cloud Run functions and noted additional details on CVEs addressed by the updated PHP versions. A critical vulnerability was discovered in PHP's default file-based session handler. This impacts the following PHP versions: PHP 8.5 < 8.5.13 PHP 8.4 < 8.4.28 PHP 8.3 < 8.3.37 PHP 8.2 < 8.2.36 PHP 8.1, PHP 7.2 (end of life, no fix available) The following",
@@ -5018,7 +5073,18 @@
             "category": "Cybersecurity",
             "published": "2026-11-30T20:05:54.224806+00:00",
             "severity": "CRITICAL",
-            "score": 107.95,
+            "score": 96.92,
+            "also_sources": []
+          },
+          {
+            "title": "CVE-2023-35373 Mono Authenticode Validation Spoofing Vulnerability",
+            "summary": "Information published.",
+            "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373",
+            "source": "Microsoft Security Update Guide",
+            "category": "Cybersecurity",
+            "published": "Tue, 01 Dec 2026 01:12:07 -0800",
+            "severity": "HIGH",
+            "score": 77.02,
             "also_sources": []
           },
           {
@@ -5029,7 +5095,18 @@
             "category": "Cybersecurity",
             "published": "2026-11-30 21:31:10.0",
             "severity": "HIGH",
-            "score": 84.37,
+            "score": 73.34,
+            "also_sources": []
+          },
+          {
+            "title": "Japan's largest power company JERA hacked, operations unaffected",
+            "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+            "source": "BleepingComputer",
+            "category": "Cybersecurity",
+            "published": "Tue, 01 Dec 2026 09:18:36 -0500",
+            "severity": "INFORMATIONAL",
+            "score": 72.13,
             "also_sources": []
           },
           {
@@ -5040,18 +5117,7 @@
             "category": "Cybersecurity",
             "published": "Tue, 01 Dec 2026 00:49:23 +0000",
             "severity": "HIGH",
-            "score": 79.67,
-            "also_sources": []
-          },
-          {
-            "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-            "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
-            "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-            "source": "BleepingComputer",
-            "category": "Cybersecurity",
-            "published": "Mon, 30 Nov 2026 15:18:59 -0500",
-            "severity": "INFORMATIONAL",
-            "score": 65.16,
+            "score": 68.65,
             "also_sources": []
           },
           {
@@ -5062,7 +5128,29 @@
             "category": "Cybersecurity",
             "published": "Mon, 30 Nov 2026 20:10:27 +0000",
             "severity": "INFORMATIONAL",
-            "score": 40.02,
+            "score": 29.0,
+            "also_sources": []
+          },
+          {
+            "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+            "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
+            "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+            "source": "The Hacker News",
+            "category": "Cybersecurity",
+            "published": "Tue, 01 Dec 2026 11:50:22 +0530",
+            "severity": "HIGH",
+            "score": 82.16,
+            "also_sources": []
+          },
+          {
+            "title": "CVE-2022-35737 MITRE: CVE-2022-35737 SQLite allows an array-bounds overflow",
+            "summary": "Information published.",
+            "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-35737",
+            "source": "Microsoft Security Update Guide",
+            "category": "Cybersecurity",
+            "published": "Tue, 01 Dec 2026 01:06:39 -0800",
+            "severity": "INFORMATIONAL",
+            "score": 41.93,
             "also_sources": []
           },
           {
@@ -5073,29 +5161,29 @@
             "category": "Cybersecurity",
             "published": "2026-11-30 19:55:07.0",
             "severity": "HIGH",
-            "score": 82.77,
+            "score": 71.74,
             "also_sources": []
           },
           {
-            "title": "USN-9290-1: ZNC vulnerabilities",
-            "summary": "It was discovered that ZNC incorrectly handled certain invalid encodings. An authenticated remote user could use this issue to cause ZNC to crash, resulting in a denial of service, or possibly execute arbitrary code. This issue only affected Ubuntu 16.04 LTS and Ubuntu 18.04 LTS. (CVE-2019-9917) It was discovered that ZNC incorrectly handled unloading modules while their hooks were still running, leading to a use-after-free. An authenticated remote user could possibly use this issue to cause ZNC",
-            "url": "https://ubuntu.com/security/notices/USN-9290-1",
-            "source": "Ubuntu Security Notices",
-            "category": "Cybersecurity",
-            "published": "Tue, 01 Dec 2026 00:40:25 +0000",
-            "severity": "INFORMATIONAL",
-            "score": 44.52,
-            "also_sources": []
-          },
-          {
-            "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-            "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
-            "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+            "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+            "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
             "source": "BleepingComputer",
             "category": "Cybersecurity",
-            "published": "Mon, 30 Nov 2026 18:16:29 -0500",
+            "published": "Mon, 30 Nov 2026 15:18:59 -0500",
             "severity": "INFORMATIONAL",
-            "score": 51.12,
+            "score": 54.14,
+            "also_sources": []
+          },
+          {
+            "title": "USN-9300-1: NetworkManager-l2tp vulnerabilities",
+            "summary": "It was discovered that NetworkManager-l2tp did not properly sanitize VPN connection properties written to the generated IPsec configuration file. A local attacker could possibly use this issue to escalate privileges. (CVE-2026-19624) It was discovered that NetworkManager-l2tp did not properly escape the VPN username written to the pppd options file. A local attacker could possibly use this issue to escalate privileges. (CVE-2026-75131) It was discovered that NetworkManager-l2tp did not properly ",
+            "url": "https://ubuntu.com/security/notices/USN-9300-1",
+            "source": "Ubuntu Security Notices",
+            "category": "Cybersecurity",
+            "published": "Tue, 01 Dec 2026 12:50:36 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 45.67,
             "also_sources": []
           }
         ],
@@ -5108,7 +5196,7 @@
             "category": "Cloud",
             "published": "Tue, 01 Dec 2026 03:44:00 +0000",
             "severity": "INFORMATIONAL",
-            "score": 47.58,
+            "score": 36.56,
             "also_sources": []
           },
           {
@@ -5119,7 +5207,7 @@
             "category": "Cloud",
             "published": "Mon, 30 Nov 2026 19:30:00 GMT",
             "severity": "INFORMATIONAL",
-            "score": 47.35,
+            "score": 36.32,
             "also_sources": []
           },
           {
@@ -5130,7 +5218,7 @@
             "category": "Cloud",
             "published": "Mon, 30 Nov 2026 22:16:45 Z",
             "severity": "INFORMATIONAL",
-            "score": 42.13,
+            "score": 31.1,
             "also_sources": []
           },
           {
@@ -5141,7 +5229,7 @@
             "category": "Cloud",
             "published": "Mon, 30 Nov 2026 21:03:47 Z",
             "severity": "INFORMATIONAL",
-            "score": 40.91,
+            "score": 29.89,
             "also_sources": []
           }
         ],
@@ -5154,44 +5242,20 @@
             "category": "Productivity",
             "published": "Tue, 01 Dec 2026 03:30:48 +0000",
             "severity": "INFORMATIONAL",
-            "score": 47.36,
+            "score": 36.34,
             "also_sources": []
           }
         ],
         "AI": [
           {
-            "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
-            "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no",
-            "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-            "source": "The Hacker News",
+            "title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
+            "summary": "The Canadian government has detected unauthorised activity on its digital networks in recent weeks by hackers who appear to be using AI-enabled tools, the Office of the Chief Information Officer said on Monday. Some public-facing web pages may be taken offline temporarily as a precaution while security patches are applied, the office said in a statement. Any individuals or organisations whose information was affected will be notified “as quickly as possible,” it said. The disclosure comes as AI-",
+            "url": "https://www.dawn.com/news/2048296/canada-detects-ai-enabled-cyber-intrusion-may-take-public-websites-offline",
+            "source": "Dawn Technology",
             "category": "AI",
-            "published": "Tue, 01 Dec 2026 07:59:47 +0530",
+            "published": "Tue, 01 Dec 2026 09:58:34 +0500",
             "severity": "INFORMATIONAL",
-            "score": 54.34,
-            "also_sources": []
-          }
-        ],
-        "Technology": [
-          {
-            "title": "Founder blames hack on Binance ‘complacency’",
-            "summary": "• Changpeng Zhao calls for companies to shore up security systems, share information on cyber-threats • Reveals hack came from Zoom upgrade that was a ‘Trojan horse’ designed to compromise their systems • Takes issue with portrayal in Netflix series The Altruists, hints at taking legal action BANGKOK: Binance founder Changpeng Zhao — popularly known as CZ — has acknowledged that the cryptocurrency exchange’s recent security breach could have been prevented, blaming organisational complacency and",
-            "url": "https://www.dawn.com/news/2048243/founder-blames-hack-on-binance-complacency",
-            "source": "Dawn Technology",
-            "category": "Technology",
-            "published": "Tue, 01 Dec 2026 07:53:34 +0500",
-            "severity": "HIGH",
-            "score": 81.74,
-            "also_sources": []
-          },
-          {
-            "title": "SpaceX, Tesla near merger deal: Wall Street Journal",
-            "summary": "WASHINGTON: Elon Musk-led SpaceX and Tesla could reach a merger agreement before the end of the year, the Wall Street Journal reported on Sunday. The combination of the tech billionaire’s two biggest companies could be the largest corporate deal in history. The two companies “have been discussing an all-stock merger and could come to an agreement before the end of the year or soon after,” the Wall Street Journal said, citing people familiar with the matter. But the talks could drag on longer, th",
-            "url": "https://www.dawn.com/news/2048236/spacex-tesla-near-merger-deal-wall-street-journal",
-            "source": "Dawn Technology",
-            "category": "Technology",
-            "published": "Tue, 01 Dec 2026 08:44:08 +0500",
-            "severity": "INFORMATIONAL",
-            "score": 47.58,
+            "score": 45.8,
             "also_sources": []
           }
         ]

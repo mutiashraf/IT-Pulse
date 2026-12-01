@@ -11,6 +11,7 @@
     "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-090",
     "https://fortiguard.fortinet.com/psirt/FG-IR-26-278",
     "https://fortiguard.fortinet.com/psirt/FG-IR-26-279",
+    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373",
     "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105544",
     "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105584",
     "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-108401",
@@ -206,6 +207,8 @@
     "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
     "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
     "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html",
+    "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+    "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
     "https://ubuntu.com/security/notices/USN-9222-1",
     "https://www.bleepingcomputer.com/news/apple/apple-reports-outages-affecting-icloud-mail-applecare-and-more/",
     "https://www.bleepingcomputer.com/news/microsoft/n-able-says-recent-security-breach-led-to-major-service-outage/",
@@ -256,6 +259,7 @@
     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
-    "https://www.dawn.com/news/2046105/fbi-us-agriculture-department-breached-by-hackers-reports"
+    "https://www.dawn.com/news/2046105/fbi-us-agriculture-department-breached-by-hackers-reports",
+    "https://www.dawn.com/news/2048243/founder-blames-hack-on-binance-complacency"
   ]
 }

@@ -1,6 +1,50 @@
 {
-  "updated_utc": "2026-12-01T00:02:17.645634+00:00",
+  "updated_utc": "2026-12-01T15:10:37.398853+00:00",
   "alerts": [
+    {
+      "title": "CVE-2023-35373 Mono Authenticode Validation Spoofing Vulnerability",
+      "summary": "Information published.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373",
+      "source": "Microsoft Security Update Guide",
+      "category": "Cybersecurity",
+      "published": "Tue, 01 Dec 2026 01:12:07 -0800",
+      "severity": "HIGH",
+      "score": 77.16,
+      "also_sources": []
+    },
+    {
+      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
+      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+      "source": "The Hacker News",
+      "category": "Cybersecurity",
+      "published": "Tue, 01 Dec 2026 11:50:22 +0530",
+      "severity": "HIGH",
+      "score": 82.3,
+      "also_sources": []
+    },
+    {
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+      "source": "The Hacker News",
+      "category": "Cybersecurity",
+      "published": "Tue, 01 Dec 2026 10:40:24 +0530",
+      "severity": "CRITICAL",
+      "score": 123.13,
+      "also_sources": []
+    },
+    {
+      "title": "Founder blames hack on Binance ‘complacency’",
+      "summary": "• Changpeng Zhao calls for companies to shore up security systems, share information on cyber-threats • Reveals hack came from Zoom upgrade that was a ‘Trojan horse’ designed to compromise their systems • Takes issue with portrayal in Netflix series The Altruists, hints at taking legal action BANGKOK: Binance founder Changpeng Zhao — popularly known as CZ — has acknowledged that the cryptocurrency exchange’s recent security breach could have been prevented, blaming organisational complacency and",
+      "url": "https://www.dawn.com/news/2048243/founder-blames-hack-on-binance-complacency",
+      "source": "Dawn Technology",
+      "category": "Technology",
+      "published": "Tue, 01 Dec 2026 07:53:34 +0500",
+      "severity": "HIGH",
+      "score": 70.85,
+      "also_sources": []
+    },
     {
       "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
       "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
@@ -1050,50 +1094,6 @@
       "title": "CVE-2026-78455 Xbox Information Disclosure Vulnerability",
       "summary": "Updated an acknowledgement. This is an informational change only.",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-78455",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-81957 Microsoft Excel Remote Code Execution Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-81957",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-69381 Windows Storage Port Driver Information Disclosure Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69381",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-63516 Microsoft SharePoint Server Spoofing Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-63516",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-55121 Microsoft Office Information Disclosure Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-55121",
       "source": "Microsoft Security Update Guide",
       "category": "Cybersecurity",
       "published": "Thu, 19 Nov 2026 08:00:00 -0800",

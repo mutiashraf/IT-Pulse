@@ -1,6 +1,50 @@
 {
-  "updated_utc": "2026-11-30T11:02:56.227749+00:00",
+  "updated_utc": "2026-12-01T00:02:17.645634+00:00",
   "alerts": [
+    {
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "source": "BleepingComputer",
+      "category": "Cybersecurity",
+      "published": "Mon, 30 Nov 2026 11:20:14 -0500",
+      "severity": "HIGH",
+      "score": 75.36,
+      "also_sources": []
+    },
+    {
+      "title": "USN-9222-1: rsync vulnerabilities",
+      "summary": "It was discovered that rsync had a time-of-check to time-of-use race condition in the rrsync restricted shell wrapper. An authenticated attacker could possibly use this issue to escape enforced directory restrictions. (CVE-2026-53783) It was discovered that rsync had a path traversal vulnerability when the module root path was a symlink and chroot was disabled. An authenticated attacker could possibly use this issue to access files outside the intended module root. (CVE-2026-53784) It was discov",
+      "url": "https://ubuntu.com/security/notices/USN-9222-1",
+      "source": "Ubuntu Security Notices",
+      "category": "Cybersecurity",
+      "published": "Mon, 30 Nov 2026 16:12:56 +0000",
+      "severity": "HIGH",
+      "score": 75.24,
+      "also_sources": []
+    },
+    {
+      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+      "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16. The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a",
+      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "source": "The Hacker News",
+      "category": "Cybersecurity",
+      "published": "Mon, 30 Nov 2026 17:53:02 +0530",
+      "severity": "CRITICAL",
+      "score": 104.41,
+      "also_sources": []
+    },
+    {
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability CVE-2026-125160 TYPO3 CMS Information Disclosure Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (B",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "category": "Cybersecurity",
+      "published": "Mon, 30 Nov 26 12:00:00 +0000",
+      "severity": "CRITICAL",
+      "score": 121.02,
+      "also_sources": []
+    },
     {
       "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
       "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a",
@@ -1055,50 +1099,6 @@
       "published": "Thu, 19 Nov 2026 08:00:00 -0800",
       "severity": "HIGH",
       "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "GCP-2026-084",
-      "summary": "Published: 2026-11-19 Description Description Severity Notes A path traversal vulnerability in workspace directory handling and Git integration was discovered in Dataform, BigQuery Studio, and Colab Enterprise. What should I do? No customer action is required. This vulnerability was patched on October 10, 2026. What vulnerabilities are being addressed? An authenticated remote attacker could read private files and create arbitrary files across tenant repositories. Critical CVE-2026-126054",
-      "url": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-084",
-      "source": "Google Cloud Security Bulletins",
-      "category": "Cybersecurity",
-      "published": "2026-11-19T16:48:09.815693+00:00",
-      "severity": "HIGH",
-      "score": 89.33,
-      "also_sources": []
-    },
-    {
-      "title": "PHP Fixes 7 Critical Flaws, Including Bugs That Could Allow Remote Code Execution",
-      "summary": "The PHP Foundation has released security updates to address multiple critical security flaws that could be exploited to achieve remote code execution on affected deployments, including CVE-2026-115560. The release of the patch follows an advance notice in which the project maintainers alerted users to multiple critical vulnerabilities affecting all supported PHP versions under specific",
-      "url": "https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html",
-      "source": "The Hacker News",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 20:48:07 +0530",
-      "severity": "HIGH",
-      "score": 87.83,
-      "also_sources": []
-    },
-    {
-      "title": "Critical VMware vCenter Flaw (CVSS 9.8) Lets Network Attackers Bypass Authentication",
-      "summary": "A critical flaw in VMware vCenter lets an attacker with network access bypass authentication and gain unauthorized access to the system, Broadcom, which owns VMware, said in an advisory published today. Fixed versions are out for all supported branches, and the company lists no workaround. vCenter is the central console for managing an organization's ESX hosts and virtual machines. The",
-      "url": "https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html",
-      "source": "The Hacker News",
-      "category": "Technology",
-      "published": "Thu, 19 Nov 2026 20:41:06 +0530",
-      "severity": "CRITICAL",
-      "score": 104.71,
-      "also_sources": []
-    },
-    {
-      "title": "Five warning signs of ransomware breach before encryption or data theft",
-      "summary": "Ransomware attacks often involve credential theft, lateral movement, and attempts to disable security controls long before encryption begins. Acronis examines five warning signs that can help defenders detect intrusions earlier, contain malicious activity, and protect critical systems and backups. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/five-warning-signs-of-ransomware-breach-before-encryption-or-data-theft/",
-      "source": "BleepingComputer",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 10:00:10 -0500",
-      "severity": "CRITICAL",
-      "score": 129.53,
       "also_sources": []
     }
   ],

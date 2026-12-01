@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-01T00:02:17.666018+00:00",
+  "generated_utc": "2026-12-01T04:09:09.106119+00:00",
   "latest_date": "2026-12-01",
   "available_dates": [
     "2026-12-01",
@@ -4803,9 +4803,9 @@
     },
     "2026-12-01": {
       "date": "2026-12-01",
-      "generated_utc": "2026-12-01T00:02:17.666008+00:00",
-      "story_count": 11,
-      "source_count": 8,
+      "generated_utc": "2026-12-01T04:09:09.106101+00:00",
+      "story_count": 17,
+      "source_count": 12,
       "stories": [
         {
           "title": "FortiOS 8.0.3",
@@ -4815,7 +4815,7 @@
           "category": "Networking",
           "published": "Mon, 30 Nov 2026 19:37:54 GMT",
           "severity": "INFORMATIONAL",
-          "score": 51.59,
+          "score": 47.48,
           "also_sources": []
         },
         {
@@ -4826,7 +4826,7 @@
           "category": "Cybersecurity",
           "published": "2026-11-30T20:05:54.224806+00:00",
           "severity": "CRITICAL",
-          "score": 112.06,
+          "score": 107.95,
           "also_sources": []
         },
         {
@@ -4837,7 +4837,18 @@
           "category": "Cybersecurity",
           "published": "2026-11-30 21:31:10.0",
           "severity": "HIGH",
-          "score": 88.48,
+          "score": 84.37,
+          "also_sources": []
+        },
+        {
+          "title": "USN-8611-2: GNU C Library vulnerability",
+          "summary": "USN-8611-1 fixed vulnerabilities in GNU C Library. This update provides the corresponding update for CVE-2026-4046 in Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, and Ubuntu 20.04 LTS. Original advisory details: It was discovered that the GNU C Library iconv function incorrectly handled certain IBM character sets. An attacker could possibly use this issue to cause a denial of service. (CVE-2026-4046)",
+          "url": "https://ubuntu.com/security/notices/USN-8611-2",
+          "source": "Ubuntu Security Notices",
+          "category": "Cybersecurity",
+          "published": "Tue, 01 Dec 2026 00:49:23 +0000",
+          "severity": "HIGH",
+          "score": 79.67,
           "also_sources": []
         },
         {
@@ -4848,7 +4859,7 @@
           "category": "Cybersecurity",
           "published": "Mon, 30 Nov 2026 15:18:59 -0500",
           "severity": "INFORMATIONAL",
-          "score": 69.28,
+          "score": 65.16,
           "also_sources": []
         },
         {
@@ -4859,7 +4870,7 @@
           "category": "Cybersecurity",
           "published": "Mon, 30 Nov 2026 20:10:27 +0000",
           "severity": "INFORMATIONAL",
-          "score": 44.14,
+          "score": 40.02,
           "also_sources": []
         },
         {
@@ -4870,7 +4881,18 @@
           "category": "Cybersecurity",
           "published": "2026-11-30 19:55:07.0",
           "severity": "HIGH",
-          "score": 86.88,
+          "score": 82.77,
+          "also_sources": []
+        },
+        {
+          "title": "USN-9290-1: ZNC vulnerabilities",
+          "summary": "It was discovered that ZNC incorrectly handled certain invalid encodings. An authenticated remote user could use this issue to cause ZNC to crash, resulting in a denial of service, or possibly execute arbitrary code. This issue only affected Ubuntu 16.04 LTS and Ubuntu 18.04 LTS. (CVE-2019-9917) It was discovered that ZNC incorrectly handled unloading modules while their hooks were still running, leading to a use-after-free. An authenticated remote user could possibly use this issue to cause ZNC",
+          "url": "https://ubuntu.com/security/notices/USN-9290-1",
+          "source": "Ubuntu Security Notices",
+          "category": "Cybersecurity",
+          "published": "Tue, 01 Dec 2026 00:40:25 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 44.52,
           "also_sources": []
         },
         {
@@ -4881,18 +4903,7 @@
           "category": "Cybersecurity",
           "published": "Mon, 30 Nov 2026 18:16:29 -0500",
           "severity": "INFORMATIONAL",
-          "score": 55.24,
-          "also_sources": []
-        },
-        {
-          "title": "AWS Interconnect - last mile is now generally available with AT&T",
-          "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with AT&T. You can now connect your data center, branch office, or colocation facility to AWS through AT&T's network. AWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you don't have to order cross-connects or configure routers. Every connection is provisioned by default across two physically diverse locations with four redundant links. It is backed by a 99.99% availability SLA u",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
-          "source": "AWS What's New",
-          "category": "Cloud",
-          "published": "Mon, 30 Nov 2026 19:30:00 GMT",
-          "severity": "INFORMATIONAL",
-          "score": 51.46,
+          "score": 51.12,
           "also_sources": []
         },
         {
@@ -4903,7 +4914,18 @@
           "category": "Cloud",
           "published": "Tue, 01 Dec 2026 03:44:00 +0000",
           "severity": "INFORMATIONAL",
-          "score": 48.0,
+          "score": 47.58,
+          "also_sources": []
+        },
+        {
+          "title": "AWS Interconnect - last mile is now generally available with AT&T",
+          "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with AT&T. You can now connect your data center, branch office, or colocation facility to AWS through AT&T's network. AWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you don't have to order cross-connects or configure routers. Every connection is provisioned by default across two physically diverse locations with four redundant links. It is backed by a 99.99% availability SLA u",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
+          "source": "AWS What's New",
+          "category": "Cloud",
+          "published": "Mon, 30 Nov 2026 19:30:00 GMT",
+          "severity": "INFORMATIONAL",
+          "score": 47.35,
           "also_sources": []
         },
         {
@@ -4914,7 +4936,7 @@
           "category": "Cloud",
           "published": "Mon, 30 Nov 2026 22:16:45 Z",
           "severity": "INFORMATIONAL",
-          "score": 46.24,
+          "score": 42.13,
           "also_sources": []
         },
         {
@@ -4925,7 +4947,51 @@
           "category": "Cloud",
           "published": "Mon, 30 Nov 2026 21:03:47 Z",
           "severity": "INFORMATIONAL",
-          "score": 45.02,
+          "score": 40.91,
+          "also_sources": []
+        },
+        {
+          "title": "AWS builds new paths from idea to app for developers",
+          "summary": "AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, shared Kiro Crew for teams, AWS Emulator, Lambda Web Functions, and more.",
+          "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+          "source": "AWS News Blog",
+          "category": "Productivity",
+          "published": "Tue, 01 Dec 2026 03:30:48 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 47.36,
+          "also_sources": []
+        },
+        {
+          "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+          "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no",
+          "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+          "source": "The Hacker News",
+          "category": "AI",
+          "published": "Tue, 01 Dec 2026 07:59:47 +0530",
+          "severity": "INFORMATIONAL",
+          "score": 54.34,
+          "also_sources": []
+        },
+        {
+          "title": "Founder blames hack on Binance ‘complacency’",
+          "summary": "• Changpeng Zhao calls for companies to shore up security systems, share information on cyber-threats • Reveals hack came from Zoom upgrade that was a ‘Trojan horse’ designed to compromise their systems • Takes issue with portrayal in Netflix series The Altruists, hints at taking legal action BANGKOK: Binance founder Changpeng Zhao — popularly known as CZ — has acknowledged that the cryptocurrency exchange’s recent security breach could have been prevented, blaming organisational complacency and",
+          "url": "https://www.dawn.com/news/2048243/founder-blames-hack-on-binance-complacency",
+          "source": "Dawn Technology",
+          "category": "Technology",
+          "published": "Tue, 01 Dec 2026 07:53:34 +0500",
+          "severity": "HIGH",
+          "score": 81.74,
+          "also_sources": []
+        },
+        {
+          "title": "SpaceX, Tesla near merger deal: Wall Street Journal",
+          "summary": "WASHINGTON: Elon Musk-led SpaceX and Tesla could reach a merger agreement before the end of the year, the Wall Street Journal reported on Sunday. The combination of the tech billionaire’s two biggest companies could be the largest corporate deal in history. The two companies “have been discussing an all-stock merger and could come to an agreement before the end of the year or soon after,” the Wall Street Journal said, citing people familiar with the matter. But the talks could drag on longer, th",
+          "url": "https://www.dawn.com/news/2048236/spacex-tesla-near-merger-deal-wall-street-journal",
+          "source": "Dawn Technology",
+          "category": "Technology",
+          "published": "Tue, 01 Dec 2026 08:44:08 +0500",
+          "severity": "INFORMATIONAL",
+          "score": 47.58,
           "also_sources": []
         }
       ],
@@ -4939,7 +5005,7 @@
             "category": "Networking",
             "published": "Mon, 30 Nov 2026 19:37:54 GMT",
             "severity": "INFORMATIONAL",
-            "score": 51.59,
+            "score": 47.48,
             "also_sources": []
           }
         ],
@@ -4952,7 +5018,7 @@
             "category": "Cybersecurity",
             "published": "2026-11-30T20:05:54.224806+00:00",
             "severity": "CRITICAL",
-            "score": 112.06,
+            "score": 107.95,
             "also_sources": []
           },
           {
@@ -4963,7 +5029,18 @@
             "category": "Cybersecurity",
             "published": "2026-11-30 21:31:10.0",
             "severity": "HIGH",
-            "score": 88.48,
+            "score": 84.37,
+            "also_sources": []
+          },
+          {
+            "title": "USN-8611-2: GNU C Library vulnerability",
+            "summary": "USN-8611-1 fixed vulnerabilities in GNU C Library. This update provides the corresponding update for CVE-2026-4046 in Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, and Ubuntu 20.04 LTS. Original advisory details: It was discovered that the GNU C Library iconv function incorrectly handled certain IBM character sets. An attacker could possibly use this issue to cause a denial of service. (CVE-2026-4046)",
+            "url": "https://ubuntu.com/security/notices/USN-8611-2",
+            "source": "Ubuntu Security Notices",
+            "category": "Cybersecurity",
+            "published": "Tue, 01 Dec 2026 00:49:23 +0000",
+            "severity": "HIGH",
+            "score": 79.67,
             "also_sources": []
           },
           {
@@ -4974,7 +5051,7 @@
             "category": "Cybersecurity",
             "published": "Mon, 30 Nov 2026 15:18:59 -0500",
             "severity": "INFORMATIONAL",
-            "score": 69.28,
+            "score": 65.16,
             "also_sources": []
           },
           {
@@ -4985,7 +5062,7 @@
             "category": "Cybersecurity",
             "published": "Mon, 30 Nov 2026 20:10:27 +0000",
             "severity": "INFORMATIONAL",
-            "score": 44.14,
+            "score": 40.02,
             "also_sources": []
           },
           {
@@ -4996,7 +5073,18 @@
             "category": "Cybersecurity",
             "published": "2026-11-30 19:55:07.0",
             "severity": "HIGH",
-            "score": 86.88,
+            "score": 82.77,
+            "also_sources": []
+          },
+          {
+            "title": "USN-9290-1: ZNC vulnerabilities",
+            "summary": "It was discovered that ZNC incorrectly handled certain invalid encodings. An authenticated remote user could use this issue to cause ZNC to crash, resulting in a denial of service, or possibly execute arbitrary code. This issue only affected Ubuntu 16.04 LTS and Ubuntu 18.04 LTS. (CVE-2019-9917) It was discovered that ZNC incorrectly handled unloading modules while their hooks were still running, leading to a use-after-free. An authenticated remote user could possibly use this issue to cause ZNC",
+            "url": "https://ubuntu.com/security/notices/USN-9290-1",
+            "source": "Ubuntu Security Notices",
+            "category": "Cybersecurity",
+            "published": "Tue, 01 Dec 2026 00:40:25 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 44.52,
             "also_sources": []
           },
           {
@@ -5007,22 +5095,11 @@
             "category": "Cybersecurity",
             "published": "Mon, 30 Nov 2026 18:16:29 -0500",
             "severity": "INFORMATIONAL",
-            "score": 55.24,
+            "score": 51.12,
             "also_sources": []
           }
         ],
         "Cloud": [
-          {
-            "title": "AWS Interconnect - last mile is now generally available with AT&T",
-            "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with AT&T. You can now connect your data center, branch office, or colocation facility to AWS through AT&T's network. AWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you don't have to order cross-connects or configure routers. Every connection is provisioned by default across two physically diverse locations with four redundant links. It is backed by a 99.99% availability SLA u",
-            "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
-            "source": "AWS What's New",
-            "category": "Cloud",
-            "published": "Mon, 30 Nov 2026 19:30:00 GMT",
-            "severity": "INFORMATIONAL",
-            "score": 51.46,
-            "also_sources": []
-          },
           {
             "title": "Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents",
             "summary": "Enterprise Natural Language to SQL (NL2SQL) systems have evolved from single-shot query translators into autonomous data agents. Built with frameworks like Google's Agent Development Kit (ADK) and connected to cloud data warehouses like BigQuery, these agents inspect schemas, validate queries, and synthesize answers from live data. While ADK makes it straightforward to build an NL2SQL data agent, you need metrics that are tailored to SQL semantics to prove that the agent is accurate, reliable, a",
@@ -5031,7 +5108,18 @@
             "category": "Cloud",
             "published": "Tue, 01 Dec 2026 03:44:00 +0000",
             "severity": "INFORMATIONAL",
-            "score": 48.0,
+            "score": 47.58,
+            "also_sources": []
+          },
+          {
+            "title": "AWS Interconnect - last mile is now generally available with AT&T",
+            "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with AT&T. You can now connect your data center, branch office, or colocation facility to AWS through AT&T's network. AWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you don't have to order cross-connects or configure routers. Every connection is provisioned by default across two physically diverse locations with four redundant links. It is backed by a 99.99% availability SLA u",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
+            "source": "AWS What's New",
+            "category": "Cloud",
+            "published": "Mon, 30 Nov 2026 19:30:00 GMT",
+            "severity": "INFORMATIONAL",
+            "score": 47.35,
             "also_sources": []
           },
           {
@@ -5042,7 +5130,7 @@
             "category": "Cloud",
             "published": "Mon, 30 Nov 2026 22:16:45 Z",
             "severity": "INFORMATIONAL",
-            "score": 46.24,
+            "score": 42.13,
             "also_sources": []
           },
           {
@@ -5053,7 +5141,57 @@
             "category": "Cloud",
             "published": "Mon, 30 Nov 2026 21:03:47 Z",
             "severity": "INFORMATIONAL",
-            "score": 45.02,
+            "score": 40.91,
+            "also_sources": []
+          }
+        ],
+        "Productivity": [
+          {
+            "title": "AWS builds new paths from idea to app for developers",
+            "summary": "AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, shared Kiro Crew for teams, AWS Emulator, Lambda Web Functions, and more.",
+            "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+            "source": "AWS News Blog",
+            "category": "Productivity",
+            "published": "Tue, 01 Dec 2026 03:30:48 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 47.36,
+            "also_sources": []
+          }
+        ],
+        "AI": [
+          {
+            "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+            "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no",
+            "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+            "source": "The Hacker News",
+            "category": "AI",
+            "published": "Tue, 01 Dec 2026 07:59:47 +0530",
+            "severity": "INFORMATIONAL",
+            "score": 54.34,
+            "also_sources": []
+          }
+        ],
+        "Technology": [
+          {
+            "title": "Founder blames hack on Binance ‘complacency’",
+            "summary": "• Changpeng Zhao calls for companies to shore up security systems, share information on cyber-threats • Reveals hack came from Zoom upgrade that was a ‘Trojan horse’ designed to compromise their systems • Takes issue with portrayal in Netflix series The Altruists, hints at taking legal action BANGKOK: Binance founder Changpeng Zhao — popularly known as CZ — has acknowledged that the cryptocurrency exchange’s recent security breach could have been prevented, blaming organisational complacency and",
+            "url": "https://www.dawn.com/news/2048243/founder-blames-hack-on-binance-complacency",
+            "source": "Dawn Technology",
+            "category": "Technology",
+            "published": "Tue, 01 Dec 2026 07:53:34 +0500",
+            "severity": "HIGH",
+            "score": 81.74,
+            "also_sources": []
+          },
+          {
+            "title": "SpaceX, Tesla near merger deal: Wall Street Journal",
+            "summary": "WASHINGTON: Elon Musk-led SpaceX and Tesla could reach a merger agreement before the end of the year, the Wall Street Journal reported on Sunday. The combination of the tech billionaire’s two biggest companies could be the largest corporate deal in history. The two companies “have been discussing an all-stock merger and could come to an agreement before the end of the year or soon after,” the Wall Street Journal said, citing people familiar with the matter. But the talks could drag on longer, th",
+            "url": "https://www.dawn.com/news/2048236/spacex-tesla-near-merger-deal-wall-street-journal",
+            "source": "Dawn Technology",
+            "category": "Technology",
+            "published": "Tue, 01 Dec 2026 08:44:08 +0500",
+            "severity": "INFORMATIONAL",
+            "score": 47.58,
             "also_sources": []
           }
         ]

@@ -1,6 +1,28 @@
 {
-  "updated_utc": "2026-12-01T15:10:37.398853+00:00",
+  "updated_utc": "2026-12-02T13:17:58.966785+00:00",
   "alerts": [
+    {
+      "title": "Nextgen Healthcare Mirth Connect",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect are affected: BridgeLink <26.3.1 (CVE-2026-128050, CVE-2026-128061, CVE-2026-128062) CVSS Vendor Equipment v3 9.8 Innovar Healthcare BridgeLink 3 Vulnerabilities Use of Default Credentials, Insufficiently Protected Credentia",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+      "source": "CISA Advisories",
+      "category": "Cybersecurity",
+      "published": "Tue, 01 Dec 26 12:00:00 +0000",
+      "severity": "HIGH",
+      "score": 57.8,
+      "also_sources": []
+    },
+    {
+      "title": "WAGO OS Linux",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following versions of WAGO OS Linux are affected: custom wago_os_linux <4.10.0 (70) installed on CC100 0751-9x01 (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux <4.10.0 (70) installed on Edge Controller 0752-8303-8000-0002 (CVE-2026-80466",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+      "source": "CISA Advisories",
+      "category": "Cybersecurity",
+      "published": "Tue, 01 Dec 26 12:00:00 +0000",
+      "severity": "HIGH",
+      "score": 57.8,
+      "also_sources": []
+    },
     {
       "title": "CVE-2023-35373 Mono Authenticode Validation Spoofing Vulnerability",
       "summary": "Information published.",
@@ -1072,28 +1094,6 @@
       "title": "CVE-2026-58649 .NET Information Disclosure Vulnerability",
       "summary": "Updated an acknowledgement. This is an informational change only.",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-58649",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-77911 Microsoft Office Word Information Disclosure Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-77911",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-78455 Xbox Information Disclosure Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-78455",
       "source": "Microsoft Security Update Guide",
       "category": "Cybersecurity",
       "published": "Thu, 19 Nov 2026 08:00:00 -0800",

@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-02T12:00:11.769362+00:00",
+  "generated_utc": "2026-12-02T13:17:59.004333+00:00",
   "latest_date": "2026-12-02",
   "available_dates": [
     "2026-12-02",
@@ -5265,9 +5265,9 @@
     },
     "2026-12-02": {
       "date": "2026-12-02",
-      "generated_utc": "2026-12-02T12:00:11.769353+00:00",
-      "story_count": 13,
-      "source_count": 8,
+      "generated_utc": "2026-12-02T13:17:59.004318+00:00",
+      "story_count": 15,
+      "source_count": 10,
       "stories": [
         {
           "title": "Beta Channel Update for ChromeOS / ChromeOS Flex",
@@ -5277,7 +5277,7 @@
           "category": "Networking",
           "published": "2026-12-01T11:44:01.208-08:00",
           "severity": "INFORMATIONAL",
-          "score": 31.73,
+          "score": 30.43,
           "also_sources": []
         },
         {
@@ -5288,7 +5288,7 @@
           "category": "Cybersecurity",
           "published": "2026-12-01 19:55:40.0",
           "severity": "HIGH",
-          "score": 74.92,
+          "score": 73.63,
           "also_sources": []
         },
         {
@@ -5299,7 +5299,7 @@
           "category": "Cybersecurity",
           "published": "2026-12-01T22:30:00.000Z",
           "severity": "HIGH",
-          "score": 69.5,
+          "score": 68.2,
           "also_sources": []
         },
         {
@@ -5310,7 +5310,7 @@
           "category": "Cybersecurity",
           "published": "Wed, 02 Dec 2026 06:31:04 -0500",
           "severity": "INFORMATIONAL",
-          "score": 55.51,
+          "score": 54.22,
           "also_sources": []
         },
         {
@@ -5321,7 +5321,7 @@
           "category": "Cybersecurity",
           "published": "Wed, 02 Dec 2026 14:56:17 +0530",
           "severity": "INFORMATIONAL",
-          "score": 45.43,
+          "score": 44.14,
           "also_sources": []
         },
         {
@@ -5332,7 +5332,7 @@
           "category": "Cybersecurity",
           "published": "Tue, 01 Dec 2026 21:13:47 +0000",
           "severity": "INFORMATIONAL",
-          "score": 33.23,
+          "score": 31.93,
           "also_sources": []
         },
         {
@@ -5343,18 +5343,18 @@
           "category": "Cybersecurity",
           "published": "Tue, 01 Dec 2026 21:12:05 +0000",
           "severity": "INFORMATIONAL",
-          "score": 33.2,
+          "score": 31.9,
           "also_sources": []
         },
         {
-          "title": "FBI warns of scammers impersonating European venture capitalists",
-          "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
-          "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+          "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+          "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
           "source": "BleepingComputer",
           "category": "Cybersecurity",
-          "published": "Wed, 02 Dec 2026 05:16:28 -0500",
+          "published": "Wed, 02 Dec 2026 08:05:42 -0500",
           "severity": "INFORMATIONAL",
-          "score": 46.27,
+          "score": 47.8,
           "also_sources": []
         },
         {
@@ -5365,7 +5365,7 @@
           "category": "Cybersecurity",
           "published": "Tue, 01 Dec 2026 21:13:37 +0000",
           "severity": "INFORMATIONAL",
-          "score": 33.22,
+          "score": 31.93,
           "also_sources": []
         },
         {
@@ -5376,7 +5376,7 @@
           "category": "Cybersecurity",
           "published": "Tue, 01 Dec 2026 19:45:30 +0000",
           "severity": "INFORMATIONAL",
-          "score": 31.76,
+          "score": 30.46,
           "also_sources": []
         },
         {
@@ -5387,7 +5387,7 @@
           "category": "Microsoft",
           "published": "2026-12-01T12:13:53.914-08:00",
           "severity": "INFORMATIONAL",
-          "score": 32.23,
+          "score": 30.93,
           "also_sources": []
         },
         {
@@ -5398,7 +5398,7 @@
           "category": "Linux",
           "published": "Tue, 01 Dec 2026 22:34:57 +0000",
           "severity": "INFORMATIONAL",
-          "score": 34.58,
+          "score": 33.28,
           "also_sources": []
         },
         {
@@ -5409,7 +5409,29 @@
           "category": "Productivity",
           "published": "Wed, 02 Dec 2026 17:00:00 +0530",
           "severity": "INFORMATIONAL",
-          "score": 47.5,
+          "score": 46.2,
+          "also_sources": []
+        },
+        {
+          "title": "December 02, 2026",
+          "summary": "API Gateway Feature API Gateway agent skills API Gateway agent skills are available in the public google/skills repository: api-gateway-openapi-spec-authoring , api-gateway-backend-security-and-rate-limiting , api-gateway-mcp-server , and api-gateway-troubleshooting . AI coding agents that use these skills can help you write OpenAPI documents for API Gateway, require API keys or JSON Web Tokens (JWTs), set quotas, expose your REST APIs as Model Context Protocol (MCP) tools (Preview), and trouble",
+          "url": "https://docs.cloud.google.com/release-notes#December_02_2026",
+          "source": "Google Cloud Release Notes",
+          "category": "AI",
+          "published": "2026-12-02T00:00:00-08:00",
+          "severity": "INFORMATIONAL",
+          "score": 42.7,
+          "also_sources": []
+        },
+        {
+          "title": "Nvidia chief accused of ‘willful blindness’ after US Congress grilling",
+          "summary": "A top Republican lawmaker accused Nvidia chief Jensen Huang of “willful blindness” to national security on Tuesday, after a marathon closed-door session in which the CEO denied giving away secrets during an affair with a suspected Chinese spy . Brian Mast, chairman of the House Foreign Affairs Committee, told reporters after the session that Huang had shown “a willful blindness to the crossroads of national security and his chips very specifically, which he has the purview over.” “I think there’",
+          "url": "https://www.dawn.com/news/2048536/nvidia-chief-accused-of-willful-blindness-after-us-congress-grilling",
+          "source": "Dawn Technology",
+          "category": "Technology",
+          "published": "Wed, 02 Dec 2026 14:18:30 +0500",
+          "severity": "INFORMATIONAL",
+          "score": 44.01,
           "also_sources": []
         }
       ],
@@ -5423,7 +5445,7 @@
             "category": "Networking",
             "published": "2026-12-01T11:44:01.208-08:00",
             "severity": "INFORMATIONAL",
-            "score": 31.73,
+            "score": 30.43,
             "also_sources": []
           }
         ],
@@ -5436,7 +5458,7 @@
             "category": "Cybersecurity",
             "published": "2026-12-01 19:55:40.0",
             "severity": "HIGH",
-            "score": 74.92,
+            "score": 73.63,
             "also_sources": []
           },
           {
@@ -5447,7 +5469,7 @@
             "category": "Cybersecurity",
             "published": "2026-12-01T22:30:00.000Z",
             "severity": "HIGH",
-            "score": 69.5,
+            "score": 68.2,
             "also_sources": []
           },
           {
@@ -5458,7 +5480,7 @@
             "category": "Cybersecurity",
             "published": "Wed, 02 Dec 2026 06:31:04 -0500",
             "severity": "INFORMATIONAL",
-            "score": 55.51,
+            "score": 54.22,
             "also_sources": []
           },
           {
@@ -5469,7 +5491,7 @@
             "category": "Cybersecurity",
             "published": "Wed, 02 Dec 2026 14:56:17 +0530",
             "severity": "INFORMATIONAL",
-            "score": 45.43,
+            "score": 44.14,
             "also_sources": []
           },
           {
@@ -5480,7 +5502,7 @@
             "category": "Cybersecurity",
             "published": "Tue, 01 Dec 2026 21:13:47 +0000",
             "severity": "INFORMATIONAL",
-            "score": 33.23,
+            "score": 31.93,
             "also_sources": []
           },
           {
@@ -5491,18 +5513,18 @@
             "category": "Cybersecurity",
             "published": "Tue, 01 Dec 2026 21:12:05 +0000",
             "severity": "INFORMATIONAL",
-            "score": 33.2,
+            "score": 31.9,
             "also_sources": []
           },
           {
-            "title": "FBI warns of scammers impersonating European venture capitalists",
-            "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
-            "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+            "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+            "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
             "source": "BleepingComputer",
             "category": "Cybersecurity",
-            "published": "Wed, 02 Dec 2026 05:16:28 -0500",
+            "published": "Wed, 02 Dec 2026 08:05:42 -0500",
             "severity": "INFORMATIONAL",
-            "score": 46.27,
+            "score": 47.8,
             "also_sources": []
           },
           {
@@ -5513,7 +5535,7 @@
             "category": "Cybersecurity",
             "published": "Tue, 01 Dec 2026 21:13:37 +0000",
             "severity": "INFORMATIONAL",
-            "score": 33.22,
+            "score": 31.93,
             "also_sources": []
           },
           {
@@ -5524,7 +5546,7 @@
             "category": "Cybersecurity",
             "published": "Tue, 01 Dec 2026 19:45:30 +0000",
             "severity": "INFORMATIONAL",
-            "score": 31.76,
+            "score": 30.46,
             "also_sources": []
           }
         ],
@@ -5537,7 +5559,7 @@
             "category": "Microsoft",
             "published": "2026-12-01T12:13:53.914-08:00",
             "severity": "INFORMATIONAL",
-            "score": 32.23,
+            "score": 30.93,
             "also_sources": []
           }
         ],
@@ -5550,7 +5572,7 @@
             "category": "Linux",
             "published": "Tue, 01 Dec 2026 22:34:57 +0000",
             "severity": "INFORMATIONAL",
-            "score": 34.58,
+            "score": 33.28,
             "also_sources": []
           }
         ],
@@ -5563,14 +5585,38 @@
             "category": "Productivity",
             "published": "Wed, 02 Dec 2026 17:00:00 +0530",
             "severity": "INFORMATIONAL",
-            "score": 47.5,
+            "score": 46.2,
+            "also_sources": []
+          }
+        ],
+        "AI": [
+          {
+            "title": "December 02, 2026",
+            "summary": "API Gateway Feature API Gateway agent skills API Gateway agent skills are available in the public google/skills repository: api-gateway-openapi-spec-authoring , api-gateway-backend-security-and-rate-limiting , api-gateway-mcp-server , and api-gateway-troubleshooting . AI coding agents that use these skills can help you write OpenAPI documents for API Gateway, require API keys or JSON Web Tokens (JWTs), set quotas, expose your REST APIs as Model Context Protocol (MCP) tools (Preview), and trouble",
+            "url": "https://docs.cloud.google.com/release-notes#December_02_2026",
+            "source": "Google Cloud Release Notes",
+            "category": "AI",
+            "published": "2026-12-02T00:00:00-08:00",
+            "severity": "INFORMATIONAL",
+            "score": 42.7,
+            "also_sources": []
+          }
+        ],
+        "Technology": [
+          {
+            "title": "Nvidia chief accused of ‘willful blindness’ after US Congress grilling",
+            "summary": "A top Republican lawmaker accused Nvidia chief Jensen Huang of “willful blindness” to national security on Tuesday, after a marathon closed-door session in which the CEO denied giving away secrets during an affair with a suspected Chinese spy . Brian Mast, chairman of the House Foreign Affairs Committee, told reporters after the session that Huang had shown “a willful blindness to the crossroads of national security and his chips very specifically, which he has the purview over.” “I think there’",
+            "url": "https://www.dawn.com/news/2048536/nvidia-chief-accused-of-willful-blindness-after-us-congress-grilling",
+            "source": "Dawn Technology",
+            "category": "Technology",
+            "published": "Wed, 02 Dec 2026 14:18:30 +0500",
+            "severity": "INFORMATIONAL",
+            "score": 44.01,
             "also_sources": []
           }
         ]
       },
-      "source_failures": [
-        "Dawn Technology"
-      ]
+      "source_failures": []
     }
   }
 }

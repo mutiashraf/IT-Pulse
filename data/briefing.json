@@ -1,7 +1,8 @@
 {
-  "generated_utc": "2026-12-01T15:10:37.481098+00:00",
-  "latest_date": "2026-12-01",
+  "generated_utc": "2026-12-02T12:00:11.769362+00:00",
+  "latest_date": "2026-12-02",
   "available_dates": [
+    "2026-12-02",
     "2026-12-01",
     "2026-11-30",
     "2026-11-29",
@@ -5261,6 +5262,315 @@
         ]
       },
       "source_failures": []
+    },
+    "2026-12-02": {
+      "date": "2026-12-02",
+      "generated_utc": "2026-12-02T12:00:11.769353+00:00",
+      "story_count": 13,
+      "source_count": 8,
+      "stories": [
+        {
+          "title": "Beta Channel Update for ChromeOS / ChromeOS Flex",
+          "summary": "The Beta channel is being updated to OS version 16883.23.0 (Browser version 159.0.8154.54) for most ChromeOS devices. If you find new issues, please let us know one of the following ways: File a bug Visit our ChromeOS communities General: Chromebook Help Community Beta Specific: ChromeOS Beta Help Community Report an issue or send feedback on Chrome Interested in switching channels? Find out how. Alon Bajayo Google ChromeOS",
+          "url": "http://chromereleases.googleblog.com/feeds/1676614476133365501/comments/default",
+          "source": "Google Chrome Releases",
+          "category": "Networking",
+          "published": "2026-12-01T11:44:01.208-08:00",
+          "severity": "INFORMATIONAL",
+          "score": 31.73,
+          "also_sources": []
+        },
+        {
+          "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+          "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable). These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module ",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+          "source": "Cisco Security Advisories",
+          "category": "Cybersecurity",
+          "published": "2026-12-01 19:55:40.0",
+          "severity": "HIGH",
+          "score": 74.92,
+          "also_sources": []
+        },
+        {
+          "title": "CVE-2026-114938 Portfolio Status: Impact of Java Vulnerability (CVE-2026-114938) on Palo Alto Networks Products (Severity: CRITICAL)",
+          "summary": "",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-114938",
+          "source": "Palo Alto Security Advisories",
+          "category": "Cybersecurity",
+          "published": "2026-12-01T22:30:00.000Z",
+          "severity": "HIGH",
+          "score": 69.5,
+          "also_sources": []
+        },
+        {
+          "title": "HPE warns of hardcoded credentials in Networking COP platform",
+          "summary": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+          "source": "BleepingComputer",
+          "category": "Cybersecurity",
+          "published": "Wed, 02 Dec 2026 06:31:04 -0500",
+          "severity": "INFORMATIONAL",
+          "score": 55.51,
+          "also_sources": []
+        },
+        {
+          "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+          "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and beginning of October 2026, according to Slovak cybersecurity",
+          "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+          "source": "The Hacker News",
+          "category": "Cybersecurity",
+          "published": "Wed, 02 Dec 2026 14:56:17 +0530",
+          "severity": "INFORMATIONAL",
+          "score": 45.43,
+          "also_sources": []
+        },
+        {
+          "title": "USN-9367-1: zvbi vulnerabilities",
+          "summary": "It was discovered that zvbi incorrectly handled memory when processing user input. An attacker could possibly use this issue to cause a denial of service or execute arbitrary code. (CVE-2025-2173, CVE-2025-2174, CVE-2025-2175, CVE-2025-2176, CVE-2025-2177)",
+          "url": "https://ubuntu.com/security/notices/USN-9367-1",
+          "source": "Ubuntu Security Notices",
+          "category": "Cybersecurity",
+          "published": "Tue, 01 Dec 2026 21:13:47 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 33.23,
+          "also_sources": []
+        },
+        {
+          "title": "Issue with Language Servers for AWS - MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-2026-137933, CVE-2026-137934, CVE-2026-137935)",
+          "summary": "Bulletin ID: 2026-206-AWS Publication Date: 12/01/2026 12:00 PM PST Description: AWS identified five issues in Language Servers for AWS, the runtime behind the AI coding help in its IDE plugins (npm: @aws/lsp-codewhisperer) for Amazon Q Developer. Two affect the MCP server consent check, one affects the code review tool, and two affect workspace boundary checks for symbolic links. All five are fixed in Language Servers for AWS 1.81.0 (npm @aws/lsp-codewhisperer 0.0.130). We recommend you upgrade",
+          "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/",
+          "source": "AWS Security Bulletins",
+          "category": "Cybersecurity",
+          "published": "Tue, 01 Dec 2026 21:12:05 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 33.2,
+          "also_sources": []
+        },
+        {
+          "title": "FBI warns of scammers impersonating European venture capitalists",
+          "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+          "source": "BleepingComputer",
+          "category": "Cybersecurity",
+          "published": "Wed, 02 Dec 2026 05:16:28 -0500",
+          "severity": "INFORMATIONAL",
+          "score": 46.27,
+          "also_sources": []
+        },
+        {
+          "title": "USN-9366-1: USBGuard vulnerability",
+          "summary": "It was discovered that USBGuard did not properly restrict access to its D-Bus interface. On systems running the usbguard-dbus daemon, a local attacker could possibly use this issue to allow all USB devices to be connected.",
+          "url": "https://ubuntu.com/security/notices/USN-9366-1",
+          "source": "Ubuntu Security Notices",
+          "category": "Cybersecurity",
+          "published": "Tue, 01 Dec 2026 21:13:37 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 33.22,
+          "also_sources": []
+        },
+        {
+          "title": "CVE-2026-139820 - Relative path traversal in AWS postgresql-logfdw",
+          "summary": "Bulletin ID: 2026-205-AWS Publication Date: 12/01/2026 11:30 AM PST Description: postgresql-logfdw (log_fdw) is an open source PostgreSQL foreign data wrapper extension that exposes PostgreSQL log files as foreign tables that can be queried with SQL. We identified CVE-2026-139820, an issue in the foreign table file name validation in postgresql-logfdw (log_fdw) before version 1.5. A non-superuser role that has been granted log_fdw privileges might be able to read files outside the configured log",
+          "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-205-aws/",
+          "source": "AWS Security Bulletins",
+          "category": "Cybersecurity",
+          "published": "Tue, 01 Dec 2026 19:45:30 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 31.76,
+          "also_sources": []
+        },
+        {
+          "title": "Extended Stable Update for Desktop",
+          "summary": "The Extended Stable channel has been updated to 156.0.8078.129 for Windows and Mac, which will roll out over the coming days/weeks. A full list of changes in this build is available in the Log . Security Fixes Note: Access to bug details and links may be kept restricted until a majority of users are updated with a fix. We will also retain restrictions if the bug exists in a third party library that other projects similarly depend on, but haven’t yet fixed. This update includes 151 security fixes",
+          "url": "http://chromereleases.googleblog.com/feeds/9019052891926842030/comments/default",
+          "source": "Google Chrome Releases",
+          "category": "Microsoft",
+          "published": "2026-12-01T12:13:53.914-08:00",
+          "severity": "INFORMATIONAL",
+          "score": 32.23,
+          "also_sources": []
+        },
+        {
+          "title": "Threat actors use AI-assisted framework to target Linux systems",
+          "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog .",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+          "source": "Microsoft Security Blog",
+          "category": "Linux",
+          "published": "Tue, 01 Dec 2026 22:34:57 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 34.58,
+          "also_sources": []
+        },
+        {
+          "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+          "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security. People get so wrapped up in the complexity of these technologies that they",
+          "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+          "source": "The Hacker News",
+          "category": "Productivity",
+          "published": "Wed, 02 Dec 2026 17:00:00 +0530",
+          "severity": "INFORMATIONAL",
+          "score": 47.5,
+          "also_sources": []
+        }
+      ],
+      "sections": {
+        "Networking": [
+          {
+            "title": "Beta Channel Update for ChromeOS / ChromeOS Flex",
+            "summary": "The Beta channel is being updated to OS version 16883.23.0 (Browser version 159.0.8154.54) for most ChromeOS devices. If you find new issues, please let us know one of the following ways: File a bug Visit our ChromeOS communities General: Chromebook Help Community Beta Specific: ChromeOS Beta Help Community Report an issue or send feedback on Chrome Interested in switching channels? Find out how. Alon Bajayo Google ChromeOS",
+            "url": "http://chromereleases.googleblog.com/feeds/1676614476133365501/comments/default",
+            "source": "Google Chrome Releases",
+            "category": "Networking",
+            "published": "2026-12-01T11:44:01.208-08:00",
+            "severity": "INFORMATIONAL",
+            "score": 31.73,
+            "also_sources": []
+          }
+        ],
+        "Cybersecurity": [
+          {
+            "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+            "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable). These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module ",
+            "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+            "source": "Cisco Security Advisories",
+            "category": "Cybersecurity",
+            "published": "2026-12-01 19:55:40.0",
+            "severity": "HIGH",
+            "score": 74.92,
+            "also_sources": []
+          },
+          {
+            "title": "CVE-2026-114938 Portfolio Status: Impact of Java Vulnerability (CVE-2026-114938) on Palo Alto Networks Products (Severity: CRITICAL)",
+            "summary": "",
+            "url": "https://security.paloaltonetworks.com/CVE-2026-114938",
+            "source": "Palo Alto Security Advisories",
+            "category": "Cybersecurity",
+            "published": "2026-12-01T22:30:00.000Z",
+            "severity": "HIGH",
+            "score": 69.5,
+            "also_sources": []
+          },
+          {
+            "title": "HPE warns of hardcoded credentials in Networking COP platform",
+            "summary": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+            "source": "BleepingComputer",
+            "category": "Cybersecurity",
+            "published": "Wed, 02 Dec 2026 06:31:04 -0500",
+            "severity": "INFORMATIONAL",
+            "score": 55.51,
+            "also_sources": []
+          },
+          {
+            "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+            "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and beginning of October 2026, according to Slovak cybersecurity",
+            "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+            "source": "The Hacker News",
+            "category": "Cybersecurity",
+            "published": "Wed, 02 Dec 2026 14:56:17 +0530",
+            "severity": "INFORMATIONAL",
+            "score": 45.43,
+            "also_sources": []
+          },
+          {
+            "title": "USN-9367-1: zvbi vulnerabilities",
+            "summary": "It was discovered that zvbi incorrectly handled memory when processing user input. An attacker could possibly use this issue to cause a denial of service or execute arbitrary code. (CVE-2025-2173, CVE-2025-2174, CVE-2025-2175, CVE-2025-2176, CVE-2025-2177)",
+            "url": "https://ubuntu.com/security/notices/USN-9367-1",
+            "source": "Ubuntu Security Notices",
+            "category": "Cybersecurity",
+            "published": "Tue, 01 Dec 2026 21:13:47 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 33.23,
+            "also_sources": []
+          },
+          {
+            "title": "Issue with Language Servers for AWS - MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-2026-137933, CVE-2026-137934, CVE-2026-137935)",
+            "summary": "Bulletin ID: 2026-206-AWS Publication Date: 12/01/2026 12:00 PM PST Description: AWS identified five issues in Language Servers for AWS, the runtime behind the AI coding help in its IDE plugins (npm: @aws/lsp-codewhisperer) for Amazon Q Developer. Two affect the MCP server consent check, one affects the code review tool, and two affect workspace boundary checks for symbolic links. All five are fixed in Language Servers for AWS 1.81.0 (npm @aws/lsp-codewhisperer 0.0.130). We recommend you upgrade",
+            "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/",
+            "source": "AWS Security Bulletins",
+            "category": "Cybersecurity",
+            "published": "Tue, 01 Dec 2026 21:12:05 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 33.2,
+            "also_sources": []
+          },
+          {
+            "title": "FBI warns of scammers impersonating European venture capitalists",
+            "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+            "source": "BleepingComputer",
+            "category": "Cybersecurity",
+            "published": "Wed, 02 Dec 2026 05:16:28 -0500",
+            "severity": "INFORMATIONAL",
+            "score": 46.27,
+            "also_sources": []
+          },
+          {
+            "title": "USN-9366-1: USBGuard vulnerability",
+            "summary": "It was discovered that USBGuard did not properly restrict access to its D-Bus interface. On systems running the usbguard-dbus daemon, a local attacker could possibly use this issue to allow all USB devices to be connected.",
+            "url": "https://ubuntu.com/security/notices/USN-9366-1",
+            "source": "Ubuntu Security Notices",
+            "category": "Cybersecurity",
+            "published": "Tue, 01 Dec 2026 21:13:37 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 33.22,
+            "also_sources": []
+          },
+          {
+            "title": "CVE-2026-139820 - Relative path traversal in AWS postgresql-logfdw",
+            "summary": "Bulletin ID: 2026-205-AWS Publication Date: 12/01/2026 11:30 AM PST Description: postgresql-logfdw (log_fdw) is an open source PostgreSQL foreign data wrapper extension that exposes PostgreSQL log files as foreign tables that can be queried with SQL. We identified CVE-2026-139820, an issue in the foreign table file name validation in postgresql-logfdw (log_fdw) before version 1.5. A non-superuser role that has been granted log_fdw privileges might be able to read files outside the configured log",
+            "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-205-aws/",
+            "source": "AWS Security Bulletins",
+            "category": "Cybersecurity",
+            "published": "Tue, 01 Dec 2026 19:45:30 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 31.76,
+            "also_sources": []
+          }
+        ],
+        "Microsoft": [
+          {
+            "title": "Extended Stable Update for Desktop",
+            "summary": "The Extended Stable channel has been updated to 156.0.8078.129 for Windows and Mac, which will roll out over the coming days/weeks. A full list of changes in this build is available in the Log . Security Fixes Note: Access to bug details and links may be kept restricted until a majority of users are updated with a fix. We will also retain restrictions if the bug exists in a third party library that other projects similarly depend on, but haven’t yet fixed. This update includes 151 security fixes",
+            "url": "http://chromereleases.googleblog.com/feeds/9019052891926842030/comments/default",
+            "source": "Google Chrome Releases",
+            "category": "Microsoft",
+            "published": "2026-12-01T12:13:53.914-08:00",
+            "severity": "INFORMATIONAL",
+            "score": 32.23,
+            "also_sources": []
+          }
+        ],
+        "Linux": [
+          {
+            "title": "Threat actors use AI-assisted framework to target Linux systems",
+            "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog .",
+            "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+            "source": "Microsoft Security Blog",
+            "category": "Linux",
+            "published": "Tue, 01 Dec 2026 22:34:57 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 34.58,
+            "also_sources": []
+          }
+        ],
+        "Productivity": [
+          {
+            "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+            "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security. People get so wrapped up in the complexity of these technologies that they",
+            "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+            "source": "The Hacker News",
+            "category": "Productivity",
+            "published": "Wed, 02 Dec 2026 17:00:00 +0530",
+            "severity": "INFORMATIONAL",
+            "score": 47.5,
+            "also_sources": []
+          }
+        ]
+      },
+      "source_failures": [
+        "Dawn Technology"
+      ]
     }
   }
 }

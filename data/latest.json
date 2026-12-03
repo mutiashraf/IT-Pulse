@@ -1,6 +1,83 @@
 {
-  "updated_utc": "2026-12-02T13:17:58.966785+00:00",
+  "updated_utc": "2026-12-03T16:20:34.623011+00:00",
   "alerts": [
+    {
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "source": "BleepingComputer",
+      "category": "Cybersecurity",
+      "published": "Thu, 03 Dec 2026 06:33:14 -0500",
+      "severity": "CRITICAL",
+      "score": 128.28,
+      "also_sources": []
+    },
+    {
+      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
+      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "source": "The Hacker News",
+      "category": "Cybersecurity",
+      "published": "Thu, 03 Dec 2026 15:03:45 +0530",
+      "severity": "HIGH",
+      "score": 76.29,
+      "also_sources": []
+    },
+    {
+      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0. \"If exploited, this vulnerability may allow an unauthenticated attacker who can reach a TeamCity server",
+      "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "source": "The Hacker News",
+      "category": "Cybersecurity",
+      "published": "Thu, 03 Dec 2026 12:14:42 +0530",
+      "severity": "HIGH",
+      "score": 73.48,
+      "also_sources": []
+    },
+    {
+      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+      "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+      "source": "BleepingComputer",
+      "category": "Cybersecurity",
+      "published": "Wed, 02 Dec 2026 17:32:39 -0500",
+      "severity": "HIGH",
+      "score": 90.27,
+      "also_sources": []
+    },
+    {
+      "title": "Foxconn confirms security breach after hackers demand $15 million",
+      "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+      "source": "BleepingComputer",
+      "category": "Cybersecurity",
+      "published": "Wed, 02 Dec 2026 14:28:48 -0500",
+      "severity": "HIGH",
+      "score": 62.21,
+      "also_sources": []
+    },
+    {
+      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+      "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. The vulnerabilities are listed below - CVE-2026-137285 (CVSS score: 10.0) - A hard-coded credentials vulnerability that",
+      "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+      "source": "The Hacker News",
+      "category": "Cybersecurity",
+      "published": "Wed, 02 Dec 2026 20:27:04 +0530",
+      "severity": "HIGH",
+      "score": 65.68,
+      "also_sources": []
+    },
+    {
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix",
+      "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "source": "The Hacker News",
+      "category": "Cybersecurity",
+      "published": "Wed, 02 Dec 2026 19:00:23 +0530",
+      "severity": "CRITICAL",
+      "score": 89.24,
+      "also_sources": []
+    },
     {
       "title": "Nextgen Healthcare Mirth Connect",
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect are affected: BridgeLink <26.3.1 (CVE-2026-128050, CVE-2026-128061, CVE-2026-128062) CVSS Vendor Equipment v3 9.8 Innovar Healthcare BridgeLink 3 Vulnerabilities Use of Default Credentials, Insufficiently Protected Credentia",
@@ -1023,84 +1100,9 @@
       "severity": "HIGH",
       "score": 74.17,
       "also_sources": []
-    },
-    {
-      "title": "CVE-2026-70035 .NET Framework Remote Code Execution Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70035",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-97743 Microsoft Office Excel Information Disclosure Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97743",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-55007 Microsoft Exchange Server Remote Code Execution Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-55007",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-69544 Windows SMB Client Elevation of Privilege Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69544",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-78505 Microsoft Office Remote Code Execution Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-78505",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-69360 Microsoft Office Word Remote Code Execution Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69360",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-58649 .NET Information Disclosure Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-58649",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
     }
   ],
-  "source_failures": []
+  "source_failures": [
+    "Dawn Technology"
+  ]
 }

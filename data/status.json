@@ -1,8 +1,10 @@
 {
-  "last_monitor_utc": "2026-12-02T13:17:59.011032+00:00",
-  "source_failures": [],
-  "stories_checked": 4596,
-  "new_alerts_sent": 2,
-  "daily_stories": 15,
-  "daily_sources": 10
+  "last_monitor_utc": "2026-12-03T16:20:34.667173+00:00",
+  "source_failures": [
+    "Dawn Technology"
+  ],
+  "stories_checked": 4556,
+  "new_alerts_sent": 7,
+  "daily_stories": 16,
+  "daily_sources": 9
 }

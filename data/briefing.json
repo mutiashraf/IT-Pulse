@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-04T09:04:24.381863+00:00",
+  "generated_utc": "2026-12-04T17:56:53.607213+00:00",
   "latest_date": "2026-12-04",
   "available_dates": [
     "2026-12-04",
@@ -5997,8 +5997,8 @@
     },
     "2026-12-04": {
       "date": "2026-12-04",
-      "generated_utc": "2026-12-04T09:04:24.381851+00:00",
-      "story_count": 14,
+      "generated_utc": "2026-12-04T17:56:53.607200+00:00",
+      "story_count": 17,
       "source_count": 9,
       "stories": [
         {
@@ -6009,18 +6009,18 @@
           "category": "Networking",
           "published": "2026-12-03T14:44:55.353-08:00",
           "severity": "INFORMATIONAL",
-          "score": 37.68,
+          "score": 28.8,
           "also_sources": []
         },
         {
-          "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-          "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-          "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+          "title": "Hackers now exploiting critical Veeam flaws patched in August",
+          "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
           "source": "BleepingComputer",
           "category": "Cybersecurity",
-          "published": "Fri, 04 Dec 2026 02:37:14 -0500",
+          "published": "Fri, 04 Dec 2026 05:50:25 -0500",
           "severity": "CRITICAL",
-          "score": 139.55,
+          "score": 133.89,
           "also_sources": []
         },
         {
@@ -6031,7 +6031,18 @@
           "category": "Cybersecurity",
           "published": "Fri, 04 Dec 2026 12:38:57 +0530",
           "severity": "CRITICAL",
-          "score": 131.08,
+          "score": 122.2,
+          "also_sources": []
+        },
+        {
+          "title": "ClamAV Vulnerabilities Affecting Cisco Products: November 2026",
+          "summary": "Multiple vulnerabilities in ClamAV could allow a remote attacker to bypass configured file and scan time limits and cause a denial of service (DoS) condition, interrupting scanning operations. For more information about these vulnerabilities, see the Details section of this advisory. For additional information on these vulnerabilities in ClamAV, see the ClamAV blog . Cisco has released software updates that address these vulnerabilities in affected Cisco platforms. There are no workarounds that ",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=ClamAV%20Vulnerabilities%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+          "source": "Cisco Security Advisories",
+          "category": "Cybersecurity",
+          "published": "2026-12-04 17:26:50.0",
+          "severity": "INFORMATIONAL",
+          "score": 55.5,
           "also_sources": []
         },
         {
@@ -6042,18 +6053,7 @@
           "category": "Cybersecurity",
           "published": "Fri, 04 Dec 2026 04:31:49 +0000",
           "severity": "INFORMATIONAL",
-          "score": 43.46,
-          "also_sources": []
-        },
-        {
-          "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
-          "summary": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x. These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate validation. The vulnerabilities pose risks for remote code execution and traffic interception. For more information, see Node.js Security Release . The following vulnerabilities have a Security Impact Rating (SIR) of High and",
-          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1",
-          "source": "Cisco Security Advisories",
-          "category": "Cybersecurity",
-          "published": "2026-12-03 20:23:42.0",
-          "severity": "INFORMATIONAL",
-          "score": 43.32,
+          "score": 34.58,
           "also_sources": []
         },
         {
@@ -6064,18 +6064,18 @@
           "category": "Cybersecurity",
           "published": "Thu, 03 Dec 2026 22:14:57 +0000",
           "severity": "INFORMATIONAL",
-          "score": 37.18,
+          "score": 28.3,
           "also_sources": []
         },
         {
-          "title": "Woolworths discloses data breach affecting 14 million Australians",
-          "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",
-          "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+          "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+          "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
           "source": "BleepingComputer",
           "category": "Cybersecurity",
-          "published": "Fri, 04 Dec 2026 03:38:40 -0500",
-          "severity": "INFORMATIONAL",
-          "score": 72.57,
+          "published": "Fri, 04 Dec 2026 02:37:14 -0500",
+          "severity": "CRITICAL",
+          "score": 130.67,
           "also_sources": []
         },
         {
@@ -6086,7 +6086,18 @@
           "category": "Cybersecurity",
           "published": "Fri, 04 Dec 2026 09:49:14 +0530",
           "severity": "CRITICAL",
-          "score": 128.25,
+          "score": 119.37,
+          "also_sources": []
+        },
+        {
+          "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
+          "summary": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x. These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate validation. The vulnerabilities pose risks for remote code execution and traffic interception. For more information, see Node.js Security Release . The following vulnerabilities have a Security Impact Rating (SIR) of High and",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1",
+          "source": "Cisco Security Advisories",
+          "category": "Cybersecurity",
+          "published": "2026-12-03 20:23:42.0",
+          "severity": "INFORMATIONAL",
+          "score": 34.45,
           "also_sources": []
         },
         {
@@ -6097,7 +6108,7 @@
           "category": "Cybersecurity",
           "published": "Thu, 03 Dec 2026 23:09:51 +0000",
           "severity": "INFORMATIONAL",
-          "score": 38.09,
+          "score": 29.22,
           "also_sources": []
         },
         {
@@ -6108,18 +6119,18 @@
           "category": "Cybersecurity",
           "published": "Thu, 03 Dec 2026 19:20:07 +0000",
           "severity": "INFORMATIONAL",
-          "score": 34.26,
+          "score": 25.39,
           "also_sources": []
         },
         {
-          "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
-          "summary": "On December 2, the National Security Agency (NSA) issued new cybersecurity guidance urging organizations to speed up their transition to post-quantum cryptography (PQC). While there is no immediate crisis, recent progress in human and agentic cryptanalysis underscores that organizations need practical, proven defenses to protect enterprise systems — like hybrid PQC deployments, cryptographic agility, and key rotation. Google has long championed this work. In fact, since 2015, Google has been tak",
-          "url": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
+          "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+          "summary": "With Gemini , you can bring third-party agents from leading enterprise applications into one place and use them together to answer complex questions. But those agents don't know how the entities in one system relate to the entities in another. In this post, we show how adding the Neo4j Agent gives Gemini a knowledge and context layer: a graph of your accounts, people and systems that helps multi-agent workflows resolve cross-system questions accurately. The Google Cloud Marketplace lists many AI",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
           "source": "Google Cloud Blog",
           "category": "Cloud",
-          "published": "Thu, 03 Dec 2026 23:55:00 +0000",
+          "published": "Fri, 04 Dec 2026 17:00:00 +0000",
           "severity": "INFORMATIONAL",
-          "score": 38.84,
+          "score": 47.05,
           "also_sources": []
         },
         {
@@ -6130,7 +6141,18 @@
           "category": "Cloud",
           "published": "Thu, 03 Dec 2026 19:21:32 Z",
           "severity": "INFORMATIONAL",
-          "score": 34.29,
+          "score": 25.41,
+          "also_sources": []
+        },
+        {
+          "title": "A guide to improve your brand safety",
+          "summary": "As part of Google Cloud's forward deployed engineering (FDE) team, we build and launch consumer-facing AI agents with our enterprise customers. Across these deployments, we consistently see customers face hurdles across industries. That’s why we’ve compiled this guide to help you identify ways to get ahead of potential issues. Ultimately, it comes down to: Defining brand guidelines early: Agree on priority risks early, not at the end of the project. Acknowledging system limits: Deterministic con",
+          "url": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/",
+          "source": "Google Cloud Blog",
+          "category": "Cloud",
+          "published": "Fri, 04 Dec 2026 17:00:00 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 47.05,
           "also_sources": []
         },
         {
@@ -6141,18 +6163,29 @@
           "category": "Microsoft",
           "published": "Fri, 04 Dec 2026 10:30:01 +0500",
           "severity": "INFORMATIONAL",
-          "score": 52.43,
+          "score": 43.55,
           "also_sources": []
         },
         {
-          "title": "New app offers women, transgender community safer rides in Lahore",
-          "summary": "Motorbikes, tuk-tuks and minibuses zipped down a tree-lined thoroughfare in Lahore as transgender driver Fari Ayaz received a call through a specialised ride-hailing app in Pakistan, where women often struggle to find safe transport. The app SheDrives connects women drivers with women passengers, including those who are transgender, offering them greater freedom and security. Ayaz, 28, is one of around 20 transgender drivers working with SheDrives in Lahore, alongside more than 600 women drivers",
-          "url": "https://www.dawn.com/news/2048972/new-app-offers-women-transgender-community-safer-rides-in-lahore",
+          "title": "Chrome Dev for Android Update",
+          "summary": "Hi everyone! We've just released Chrome Dev 161 (161.0.8198.0) for Android. It's now available on Google Play . You can see a partial list of the changes in the Git log . For details on new features, check out the Chromium blog , and for details on web platform updates, check here . If you find a new issue, please let us know by filing a bug . Chrome Release Team Google Chrome",
+          "url": "http://chromereleases.googleblog.com/feeds/3299427117680686369/comments/default",
+          "source": "Google Chrome Releases",
+          "category": "Technology",
+          "published": "2026-12-04T04:13:32.330-08:00",
+          "severity": "INFORMATIONAL",
+          "score": 50.28,
+          "also_sources": []
+        },
+        {
+          "title": "Trump says 'saw nothing criminal' in Jensen Huang's actions",
+          "summary": "US President Donald Trump said Friday he saw “nothing criminal” in Jensen Huang’s actions after the Nvidia boss endured a Senate grilling in which he admitted the company’s powerful chips were being smuggled abroad. Trump added that he did not want to “lose” Huang as head of the company. The US leader pushed for Nvidia to reinstate Huang after he resigned over the scandal last month. “I think he had the toughest questions I’ve seen in a long time,” Trump told reporters at the White House when as",
+          "url": "https://www.dawn.com/news/2049018/trump-says-saw-nothing-criminal-in-jensen-huangs-actions",
           "source": "Dawn Technology",
           "category": "Technology",
-          "published": "Fri, 04 Dec 2026 10:18:01 +0500",
+          "published": "Fri, 04 Dec 2026 21:15:32 +0500",
           "severity": "INFORMATIONAL",
-          "score": 44.23,
+          "score": 46.31,
           "also_sources": []
         }
       ],
@@ -6166,20 +6199,20 @@
             "category": "Networking",
             "published": "2026-12-03T14:44:55.353-08:00",
             "severity": "INFORMATIONAL",
-            "score": 37.68,
+            "score": 28.8,
             "also_sources": []
           }
         ],
         "Cybersecurity": [
           {
-            "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-            "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-            "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+            "title": "Hackers now exploiting critical Veeam flaws patched in August",
+            "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
             "source": "BleepingComputer",
             "category": "Cybersecurity",
-            "published": "Fri, 04 Dec 2026 02:37:14 -0500",
+            "published": "Fri, 04 Dec 2026 05:50:25 -0500",
             "severity": "CRITICAL",
-            "score": 139.55,
+            "score": 133.89,
             "also_sources": []
           },
           {
@@ -6190,7 +6223,18 @@
             "category": "Cybersecurity",
             "published": "Fri, 04 Dec 2026 12:38:57 +0530",
             "severity": "CRITICAL",
-            "score": 131.08,
+            "score": 122.2,
+            "also_sources": []
+          },
+          {
+            "title": "ClamAV Vulnerabilities Affecting Cisco Products: November 2026",
+            "summary": "Multiple vulnerabilities in ClamAV could allow a remote attacker to bypass configured file and scan time limits and cause a denial of service (DoS) condition, interrupting scanning operations. For more information about these vulnerabilities, see the Details section of this advisory. For additional information on these vulnerabilities in ClamAV, see the ClamAV blog . Cisco has released software updates that address these vulnerabilities in affected Cisco platforms. There are no workarounds that ",
+            "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=ClamAV%20Vulnerabilities%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+            "source": "Cisco Security Advisories",
+            "category": "Cybersecurity",
+            "published": "2026-12-04 17:26:50.0",
+            "severity": "INFORMATIONAL",
+            "score": 55.5,
             "also_sources": []
           },
           {
@@ -6201,18 +6245,7 @@
             "category": "Cybersecurity",
             "published": "Fri, 04 Dec 2026 04:31:49 +0000",
             "severity": "INFORMATIONAL",
-            "score": 43.46,
-            "also_sources": []
-          },
-          {
-            "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
-            "summary": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x. These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate validation. The vulnerabilities pose risks for remote code execution and traffic interception. For more information, see Node.js Security Release . The following vulnerabilities have a Security Impact Rating (SIR) of High and",
-            "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1",
-            "source": "Cisco Security Advisories",
-            "category": "Cybersecurity",
-            "published": "2026-12-03 20:23:42.0",
-            "severity": "INFORMATIONAL",
-            "score": 43.32,
+            "score": 34.58,
             "also_sources": []
           },
           {
@@ -6223,18 +6256,18 @@
             "category": "Cybersecurity",
             "published": "Thu, 03 Dec 2026 22:14:57 +0000",
             "severity": "INFORMATIONAL",
-            "score": 37.18,
+            "score": 28.3,
             "also_sources": []
           },
           {
-            "title": "Woolworths discloses data breach affecting 14 million Australians",
-            "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",
-            "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+            "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+            "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
             "source": "BleepingComputer",
             "category": "Cybersecurity",
-            "published": "Fri, 04 Dec 2026 03:38:40 -0500",
-            "severity": "INFORMATIONAL",
-            "score": 72.57,
+            "published": "Fri, 04 Dec 2026 02:37:14 -0500",
+            "severity": "CRITICAL",
+            "score": 130.67,
             "also_sources": []
           },
           {
@@ -6245,7 +6278,18 @@
             "category": "Cybersecurity",
             "published": "Fri, 04 Dec 2026 09:49:14 +0530",
             "severity": "CRITICAL",
-            "score": 128.25,
+            "score": 119.37,
+            "also_sources": []
+          },
+          {
+            "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
+            "summary": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x. These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate validation. The vulnerabilities pose risks for remote code execution and traffic interception. For more information, see Node.js Security Release . The following vulnerabilities have a Security Impact Rating (SIR) of High and",
+            "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1",
+            "source": "Cisco Security Advisories",
+            "category": "Cybersecurity",
+            "published": "2026-12-03 20:23:42.0",
+            "severity": "INFORMATIONAL",
+            "score": 34.45,
             "also_sources": []
           },
           {
@@ -6256,7 +6300,7 @@
             "category": "Cybersecurity",
             "published": "Thu, 03 Dec 2026 23:09:51 +0000",
             "severity": "INFORMATIONAL",
-            "score": 38.09,
+            "score": 29.22,
             "also_sources": []
           },
           {
@@ -6267,20 +6311,20 @@
             "category": "Cybersecurity",
             "published": "Thu, 03 Dec 2026 19:20:07 +0000",
             "severity": "INFORMATIONAL",
-            "score": 34.26,
+            "score": 25.39,
             "also_sources": []
           }
         ],
         "Cloud": [
           {
-            "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
-            "summary": "On December 2, the National Security Agency (NSA) issued new cybersecurity guidance urging organizations to speed up their transition to post-quantum cryptography (PQC). While there is no immediate crisis, recent progress in human and agentic cryptanalysis underscores that organizations need practical, proven defenses to protect enterprise systems — like hybrid PQC deployments, cryptographic agility, and key rotation. Google has long championed this work. In fact, since 2015, Google has been tak",
-            "url": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
+            "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+            "summary": "With Gemini , you can bring third-party agents from leading enterprise applications into one place and use them together to answer complex questions. But those agents don't know how the entities in one system relate to the entities in another. In this post, we show how adding the Neo4j Agent gives Gemini a knowledge and context layer: a graph of your accounts, people and systems that helps multi-agent workflows resolve cross-system questions accurately. The Google Cloud Marketplace lists many AI",
+            "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
             "source": "Google Cloud Blog",
             "category": "Cloud",
-            "published": "Thu, 03 Dec 2026 23:55:00 +0000",
+            "published": "Fri, 04 Dec 2026 17:00:00 +0000",
             "severity": "INFORMATIONAL",
-            "score": 38.84,
+            "score": 47.05,
             "also_sources": []
           },
           {
@@ -6291,7 +6335,18 @@
             "category": "Cloud",
             "published": "Thu, 03 Dec 2026 19:21:32 Z",
             "severity": "INFORMATIONAL",
-            "score": 34.29,
+            "score": 25.41,
+            "also_sources": []
+          },
+          {
+            "title": "A guide to improve your brand safety",
+            "summary": "As part of Google Cloud's forward deployed engineering (FDE) team, we build and launch consumer-facing AI agents with our enterprise customers. Across these deployments, we consistently see customers face hurdles across industries. That’s why we’ve compiled this guide to help you identify ways to get ahead of potential issues. Ultimately, it comes down to: Defining brand guidelines early: Agree on priority risks early, not at the end of the project. Acknowledging system limits: Deterministic con",
+            "url": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/",
+            "source": "Google Cloud Blog",
+            "category": "Cloud",
+            "published": "Fri, 04 Dec 2026 17:00:00 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 47.05,
             "also_sources": []
           }
         ],
@@ -6304,20 +6359,31 @@
             "category": "Microsoft",
             "published": "Fri, 04 Dec 2026 10:30:01 +0500",
             "severity": "INFORMATIONAL",
-            "score": 52.43,
+            "score": 43.55,
             "also_sources": []
           }
         ],
         "Technology": [
           {
-            "title": "New app offers women, transgender community safer rides in Lahore",
-            "summary": "Motorbikes, tuk-tuks and minibuses zipped down a tree-lined thoroughfare in Lahore as transgender driver Fari Ayaz received a call through a specialised ride-hailing app in Pakistan, where women often struggle to find safe transport. The app SheDrives connects women drivers with women passengers, including those who are transgender, offering them greater freedom and security. Ayaz, 28, is one of around 20 transgender drivers working with SheDrives in Lahore, alongside more than 600 women drivers",
-            "url": "https://www.dawn.com/news/2048972/new-app-offers-women-transgender-community-safer-rides-in-lahore",
+            "title": "Chrome Dev for Android Update",
+            "summary": "Hi everyone! We've just released Chrome Dev 161 (161.0.8198.0) for Android. It's now available on Google Play . You can see a partial list of the changes in the Git log . For details on new features, check out the Chromium blog , and for details on web platform updates, check here . If you find a new issue, please let us know by filing a bug . Chrome Release Team Google Chrome",
+            "url": "http://chromereleases.googleblog.com/feeds/3299427117680686369/comments/default",
+            "source": "Google Chrome Releases",
+            "category": "Technology",
+            "published": "2026-12-04T04:13:32.330-08:00",
+            "severity": "INFORMATIONAL",
+            "score": 50.28,
+            "also_sources": []
+          },
+          {
+            "title": "Trump says 'saw nothing criminal' in Jensen Huang's actions",
+            "summary": "US President Donald Trump said Friday he saw “nothing criminal” in Jensen Huang’s actions after the Nvidia boss endured a Senate grilling in which he admitted the company’s powerful chips were being smuggled abroad. Trump added that he did not want to “lose” Huang as head of the company. The US leader pushed for Nvidia to reinstate Huang after he resigned over the scandal last month. “I think he had the toughest questions I’ve seen in a long time,” Trump told reporters at the White House when as",
+            "url": "https://www.dawn.com/news/2049018/trump-says-saw-nothing-criminal-in-jensen-huangs-actions",
             "source": "Dawn Technology",
             "category": "Technology",
-            "published": "Fri, 04 Dec 2026 10:18:01 +0500",
+            "published": "Fri, 04 Dec 2026 21:15:32 +0500",
             "severity": "INFORMATIONAL",
-            "score": 44.23,
+            "score": 46.31,
             "also_sources": []
           }
         ]

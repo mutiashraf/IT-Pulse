@@ -1,6 +1,17 @@
 {
-  "updated_utc": "2026-12-04T09:04:24.345814+00:00",
+  "updated_utc": "2026-12-04T17:56:53.532417+00:00",
   "alerts": [
+    {
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "source": "BleepingComputer",
+      "category": "Cybersecurity",
+      "published": "Fri, 04 Dec 2026 05:50:25 -0500",
+      "severity": "CRITICAL",
+      "score": 134.03,
+      "also_sources": []
+    },
     {
       "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
       "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
@@ -1083,17 +1094,6 @@
       "title": "CVE-2026-85846 Web Account Manager Elevation of Privilege Vulnerability",
       "summary": "Updated an acknowledgement. This is an informational change only.",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85846",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-70174 .NET Remote Code Execution Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70174",
       "source": "Microsoft Security Update Guide",
       "category": "Cybersecurity",
       "published": "Thu, 19 Nov 2026 08:00:00 -0800",

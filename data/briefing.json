@@ -1,7 +1,8 @@
 {
-  "generated_utc": "2026-12-04T17:56:53.607213+00:00",
-  "latest_date": "2026-12-04",
+  "generated_utc": "2026-12-04T21:38:08.284492+00:00",
+  "latest_date": "2026-12-05",
   "available_dates": [
+    "2026-12-05",
     "2026-12-04",
     "2026-12-03",
     "2026-12-02",
@@ -6384,6 +6385,63 @@
             "published": "Fri, 04 Dec 2026 21:15:32 +0500",
             "severity": "INFORMATIONAL",
             "score": 46.31,
+            "also_sources": []
+          }
+        ]
+      },
+      "source_failures": []
+    },
+    "2026-12-05": {
+      "date": "2026-12-05",
+      "generated_utc": "2026-12-04T21:38:08.284483+00:00",
+      "story_count": 2,
+      "source_count": 2,
+      "stories": [
+        {
+          "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+          "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+          "source": "BleepingComputer",
+          "category": "Cybersecurity",
+          "published": "Fri, 04 Dec 2026 14:18:19 -0500",
+          "severity": "CRITICAL",
+          "score": 105.67,
+          "also_sources": []
+        },
+        {
+          "title": "Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities",
+          "summary": "Between October 17 and October 20, 2026, a critical security compromise involving Certificate Authorities that are managed by eMudhra was uncovered. A security researcher demonstrated that the private keys for eight eMudhra intermediate certificates were fundamentally broken due to an unprecedented error in their Key Generation Ceremony (KGC) in April 2025. This allows anyone to brute-force acquire these private keys within seconds. For more information, see eMudhra Intermediate CA Compromise an",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-emudhra-info-ScS22A1r?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Informational%20for%20Emergency%20Distrust%20of%20eMudhra%20Root%20and%20Intermediate%20Certificate%20Authorities%26vs_k=1",
+          "source": "Cisco Security Advisories",
+          "category": "Cybersecurity",
+          "published": "2026-12-04 21:28:40.0",
+          "severity": "HIGH",
+          "score": 82.84,
+          "also_sources": []
+        }
+      ],
+      "sections": {
+        "Cybersecurity": [
+          {
+            "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+            "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+            "source": "BleepingComputer",
+            "category": "Cybersecurity",
+            "published": "Fri, 04 Dec 2026 14:18:19 -0500",
+            "severity": "CRITICAL",
+            "score": 105.67,
+            "also_sources": []
+          },
+          {
+            "title": "Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities",
+            "summary": "Between October 17 and October 20, 2026, a critical security compromise involving Certificate Authorities that are managed by eMudhra was uncovered. A security researcher demonstrated that the private keys for eight eMudhra intermediate certificates were fundamentally broken due to an unprecedented error in their Key Generation Ceremony (KGC) in April 2025. This allows anyone to brute-force acquire these private keys within seconds. For more information, see eMudhra Intermediate CA Compromise an",
+            "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-emudhra-info-ScS22A1r?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Informational%20for%20Emergency%20Distrust%20of%20eMudhra%20Root%20and%20Intermediate%20Certificate%20Authorities%26vs_k=1",
+            "source": "Cisco Security Advisories",
+            "category": "Cybersecurity",
+            "published": "2026-12-04 21:28:40.0",
+            "severity": "HIGH",
+            "score": 82.84,
             "also_sources": []
           }
         ]

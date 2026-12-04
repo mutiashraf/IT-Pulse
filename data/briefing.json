@@ -1,7 +1,8 @@
 {
-  "generated_utc": "2026-12-03T16:20:34.661301+00:00",
-  "latest_date": "2026-12-03",
+  "generated_utc": "2026-12-04T09:04:24.381863+00:00",
+  "latest_date": "2026-12-04",
   "available_dates": [
+    "2026-12-04",
     "2026-12-03",
     "2026-12-02",
     "2026-12-01",
@@ -5993,6 +5994,335 @@
       "source_failures": [
         "Dawn Technology"
       ]
+    },
+    "2026-12-04": {
+      "date": "2026-12-04",
+      "generated_utc": "2026-12-04T09:04:24.381851+00:00",
+      "story_count": 14,
+      "source_count": 9,
+      "stories": [
+        {
+          "title": "Dev Channel Update for ChromeOS / ChromeOS Flex",
+          "summary": "The ChromeOS Dev channel is being updated to OS version 16905.5.0 (Browser version 160.0.8195.11) for most ChromeOS devices. If you find new issues, please let us know one of the following ways: File a bug Visit our ChromeOS communities General: Chromebook Help Community Beta Specific: ChromeOS Beta Help Community Report an issue or send feedback on Chrome Interested in switching channels? Find out how. Alon Bajayo Google ChromeOS",
+          "url": "http://chromereleases.googleblog.com/feeds/3617615831819871627/comments/default",
+          "source": "Google Chrome Releases",
+          "category": "Networking",
+          "published": "2026-12-03T14:44:55.353-08:00",
+          "severity": "INFORMATIONAL",
+          "score": 37.68,
+          "also_sources": []
+        },
+        {
+          "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+          "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+          "source": "BleepingComputer",
+          "category": "Cybersecurity",
+          "published": "Fri, 04 Dec 2026 02:37:14 -0500",
+          "severity": "CRITICAL",
+          "score": 139.55,
+          "also_sources": []
+        },
+        {
+          "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+          "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
+          "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+          "source": "The Hacker News",
+          "category": "Cybersecurity",
+          "published": "Fri, 04 Dec 2026 12:38:57 +0530",
+          "severity": "CRITICAL",
+          "score": 131.08,
+          "also_sources": []
+        },
+        {
+          "title": "USN-9527-1: rsyslog vulnerabilities",
+          "summary": "Rainer Gerhards discovered that rsyslog did not correctly handle sanitizing certain log messages. An attacker could possibly use this issue to perform log injections. This issue only affected Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, Ubuntu 26.04 LTS and Ubuntu 26.10. (GHSA-3w8v-2pjp-5r8p) It was discovered that rsyslog did not correctly handle sanitizing certain control characters in kernel log messages. An attacker could possibly use this issue t",
+          "url": "https://ubuntu.com/security/notices/USN-9527-1",
+          "source": "Ubuntu Security Notices",
+          "category": "Cybersecurity",
+          "published": "Fri, 04 Dec 2026 04:31:49 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 43.46,
+          "also_sources": []
+        },
+        {
+          "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
+          "summary": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x. These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate validation. The vulnerabilities pose risks for remote code execution and traffic interception. For more information, see Node.js Security Release . The following vulnerabilities have a Security Impact Rating (SIR) of High and",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1",
+          "source": "Cisco Security Advisories",
+          "category": "Cybersecurity",
+          "published": "2026-12-03 20:23:42.0",
+          "severity": "INFORMATIONAL",
+          "score": 43.32,
+          "also_sources": []
+        },
+        {
+          "title": "CVE-2026-144226 - Incorrect default permissions on local data stores in Kiro Crew",
+          "summary": "Bulletin ID: 2026-209-AWS Publication Date: 12/03/2026 12:00 PM PST Description: We identified CVE-2026-144226, an issue in Kiro Crew before 0.9.0 on macOS and Linux where local data stores were created with permissions that allowed all local users to read them. Another local user on the same host might read a user's agent session transcripts, memory and knowledge databases, logs, and configuration, including any credentials or source code they contain. Windows is not affected. Impacted versions",
+          "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-209-aws/",
+          "source": "AWS Security Bulletins",
+          "category": "Cybersecurity",
+          "published": "Thu, 03 Dec 2026 22:14:57 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 37.18,
+          "also_sources": []
+        },
+        {
+          "title": "Woolworths discloses data breach affecting 14 million Australians",
+          "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+          "source": "BleepingComputer",
+          "category": "Cybersecurity",
+          "published": "Fri, 04 Dec 2026 03:38:40 -0500",
+          "severity": "INFORMATIONAL",
+          "score": 72.57,
+          "also_sources": []
+        },
+        {
+          "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
+          "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+          "source": "The Hacker News",
+          "category": "Cybersecurity",
+          "published": "Fri, 04 Dec 2026 09:49:14 +0530",
+          "severity": "CRITICAL",
+          "score": 128.25,
+          "also_sources": []
+        },
+        {
+          "title": "USN-9526-1: libwebp vulnerability",
+          "summary": "It was discovered that libwebp incorrectly handled memory when reading certain image files. If a user or automated system were tricked into opening a specially crafted image file, a remote attacker could use this issue to cause libwebp to consume excessive amounts of memory, resulting in a denial of service.",
+          "url": "https://ubuntu.com/security/notices/USN-9526-1",
+          "source": "Ubuntu Security Notices",
+          "category": "Cybersecurity",
+          "published": "Thu, 03 Dec 2026 23:09:51 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 38.09,
+          "also_sources": []
+        },
+        {
+          "title": "CORRECTION: CVE-2026-141517 - Improper resolution of path equivalence in the containment of Strands Box on macOS",
+          "summary": "Bulletin ID: 2026-207-AWS Publication Date: 12/02/2026 11:30 AM PST Description: We identified CVE-2026-141517, an issue in the private state protection of Strands Box on macOS. Box's check that refuses filesystem grants overlapping its own private state compared paths as text, so a grant that reaches that state through an alternate path spelling was accepted. Combined with replacement of the containment helper when a later launch rebuilds it, this might allow a local actor who controls a sandbo",
+          "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-207-1-aws/",
+          "source": "AWS Security Bulletins",
+          "category": "Cybersecurity",
+          "published": "Thu, 03 Dec 2026 19:20:07 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 34.26,
+          "also_sources": []
+        },
+        {
+          "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
+          "summary": "On December 2, the National Security Agency (NSA) issued new cybersecurity guidance urging organizations to speed up their transition to post-quantum cryptography (PQC). While there is no immediate crisis, recent progress in human and agentic cryptanalysis underscores that organizations need practical, proven defenses to protect enterprise systems — like hybrid PQC deployments, cryptographic agility, and key rotation. Google has long championed this work. In fact, since 2015, Google has been tak",
+          "url": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
+          "source": "Google Cloud Blog",
+          "category": "Cloud",
+          "published": "Thu, 03 Dec 2026 23:55:00 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 38.84,
+          "also_sources": []
+        },
+        {
+          "title": "[Launched] Generally Available: Configure server information exposure in Azure Application Gateway",
+          "summary": "Azure Application Gateway now lets you disable gateway-identifying information in the Server HTTP response header and default error pages. This capability gives customers greater control over the infrastructure details exposed to clients, helping align Ap",
+          "url": "https://azure.microsoft.com/updates?id=582734",
+          "source": "Azure Updates",
+          "category": "Cloud",
+          "published": "Thu, 03 Dec 2026 19:21:32 Z",
+          "severity": "INFORMATIONAL",
+          "score": 34.29,
+          "also_sources": []
+        },
+        {
+          "title": "Game review: Dressmaker is the most fun I've ever had with a cosy game",
+          "summary": "TL;DR Pros: Vast and beautiful selection of materials Stunning attention to fabric texture, colour and drape Approachable and simple premise Fun characters with a lot of personality Inspires boundless creativity Cons: …The creativity does have bounds Constant clipping and slow manual processes get tiring fast Scoring mechanics rub up against common sense Score: 5.5/7 — Delightful, if mechanically a little irritating Reviewed on: PC. Available on: Windows and macOS; releases planned for mobile an",
+          "url": "https://www.dawn.com/news/2048704/game-review-dressmaker-is-the-most-fun-ive-ever-had-with-a-cosy-game",
+          "source": "Dawn Technology",
+          "category": "Microsoft",
+          "published": "Fri, 04 Dec 2026 10:30:01 +0500",
+          "severity": "INFORMATIONAL",
+          "score": 52.43,
+          "also_sources": []
+        },
+        {
+          "title": "New app offers women, transgender community safer rides in Lahore",
+          "summary": "Motorbikes, tuk-tuks and minibuses zipped down a tree-lined thoroughfare in Lahore as transgender driver Fari Ayaz received a call through a specialised ride-hailing app in Pakistan, where women often struggle to find safe transport. The app SheDrives connects women drivers with women passengers, including those who are transgender, offering them greater freedom and security. Ayaz, 28, is one of around 20 transgender drivers working with SheDrives in Lahore, alongside more than 600 women drivers",
+          "url": "https://www.dawn.com/news/2048972/new-app-offers-women-transgender-community-safer-rides-in-lahore",
+          "source": "Dawn Technology",
+          "category": "Technology",
+          "published": "Fri, 04 Dec 2026 10:18:01 +0500",
+          "severity": "INFORMATIONAL",
+          "score": 44.23,
+          "also_sources": []
+        }
+      ],
+      "sections": {
+        "Networking": [
+          {
+            "title": "Dev Channel Update for ChromeOS / ChromeOS Flex",
+            "summary": "The ChromeOS Dev channel is being updated to OS version 16905.5.0 (Browser version 160.0.8195.11) for most ChromeOS devices. If you find new issues, please let us know one of the following ways: File a bug Visit our ChromeOS communities General: Chromebook Help Community Beta Specific: ChromeOS Beta Help Community Report an issue or send feedback on Chrome Interested in switching channels? Find out how. Alon Bajayo Google ChromeOS",
+            "url": "http://chromereleases.googleblog.com/feeds/3617615831819871627/comments/default",
+            "source": "Google Chrome Releases",
+            "category": "Networking",
+            "published": "2026-12-03T14:44:55.353-08:00",
+            "severity": "INFORMATIONAL",
+            "score": 37.68,
+            "also_sources": []
+          }
+        ],
+        "Cybersecurity": [
+          {
+            "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+            "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+            "source": "BleepingComputer",
+            "category": "Cybersecurity",
+            "published": "Fri, 04 Dec 2026 02:37:14 -0500",
+            "severity": "CRITICAL",
+            "score": 139.55,
+            "also_sources": []
+          },
+          {
+            "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+            "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
+            "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+            "source": "The Hacker News",
+            "category": "Cybersecurity",
+            "published": "Fri, 04 Dec 2026 12:38:57 +0530",
+            "severity": "CRITICAL",
+            "score": 131.08,
+            "also_sources": []
+          },
+          {
+            "title": "USN-9527-1: rsyslog vulnerabilities",
+            "summary": "Rainer Gerhards discovered that rsyslog did not correctly handle sanitizing certain log messages. An attacker could possibly use this issue to perform log injections. This issue only affected Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, Ubuntu 26.04 LTS and Ubuntu 26.10. (GHSA-3w8v-2pjp-5r8p) It was discovered that rsyslog did not correctly handle sanitizing certain control characters in kernel log messages. An attacker could possibly use this issue t",
+            "url": "https://ubuntu.com/security/notices/USN-9527-1",
+            "source": "Ubuntu Security Notices",
+            "category": "Cybersecurity",
+            "published": "Fri, 04 Dec 2026 04:31:49 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 43.46,
+            "also_sources": []
+          },
+          {
+            "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
+            "summary": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x. These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate validation. The vulnerabilities pose risks for remote code execution and traffic interception. For more information, see Node.js Security Release . The following vulnerabilities have a Security Impact Rating (SIR) of High and",
+            "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1",
+            "source": "Cisco Security Advisories",
+            "category": "Cybersecurity",
+            "published": "2026-12-03 20:23:42.0",
+            "severity": "INFORMATIONAL",
+            "score": 43.32,
+            "also_sources": []
+          },
+          {
+            "title": "CVE-2026-144226 - Incorrect default permissions on local data stores in Kiro Crew",
+            "summary": "Bulletin ID: 2026-209-AWS Publication Date: 12/03/2026 12:00 PM PST Description: We identified CVE-2026-144226, an issue in Kiro Crew before 0.9.0 on macOS and Linux where local data stores were created with permissions that allowed all local users to read them. Another local user on the same host might read a user's agent session transcripts, memory and knowledge databases, logs, and configuration, including any credentials or source code they contain. Windows is not affected. Impacted versions",
+            "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-209-aws/",
+            "source": "AWS Security Bulletins",
+            "category": "Cybersecurity",
+            "published": "Thu, 03 Dec 2026 22:14:57 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 37.18,
+            "also_sources": []
+          },
+          {
+            "title": "Woolworths discloses data breach affecting 14 million Australians",
+            "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+            "source": "BleepingComputer",
+            "category": "Cybersecurity",
+            "published": "Fri, 04 Dec 2026 03:38:40 -0500",
+            "severity": "INFORMATIONAL",
+            "score": 72.57,
+            "also_sources": []
+          },
+          {
+            "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+            "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
+            "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+            "source": "The Hacker News",
+            "category": "Cybersecurity",
+            "published": "Fri, 04 Dec 2026 09:49:14 +0530",
+            "severity": "CRITICAL",
+            "score": 128.25,
+            "also_sources": []
+          },
+          {
+            "title": "USN-9526-1: libwebp vulnerability",
+            "summary": "It was discovered that libwebp incorrectly handled memory when reading certain image files. If a user or automated system were tricked into opening a specially crafted image file, a remote attacker could use this issue to cause libwebp to consume excessive amounts of memory, resulting in a denial of service.",
+            "url": "https://ubuntu.com/security/notices/USN-9526-1",
+            "source": "Ubuntu Security Notices",
+            "category": "Cybersecurity",
+            "published": "Thu, 03 Dec 2026 23:09:51 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 38.09,
+            "also_sources": []
+          },
+          {
+            "title": "CORRECTION: CVE-2026-141517 - Improper resolution of path equivalence in the containment of Strands Box on macOS",
+            "summary": "Bulletin ID: 2026-207-AWS Publication Date: 12/02/2026 11:30 AM PST Description: We identified CVE-2026-141517, an issue in the private state protection of Strands Box on macOS. Box's check that refuses filesystem grants overlapping its own private state compared paths as text, so a grant that reaches that state through an alternate path spelling was accepted. Combined with replacement of the containment helper when a later launch rebuilds it, this might allow a local actor who controls a sandbo",
+            "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-207-1-aws/",
+            "source": "AWS Security Bulletins",
+            "category": "Cybersecurity",
+            "published": "Thu, 03 Dec 2026 19:20:07 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 34.26,
+            "also_sources": []
+          }
+        ],
+        "Cloud": [
+          {
+            "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
+            "summary": "On December 2, the National Security Agency (NSA) issued new cybersecurity guidance urging organizations to speed up their transition to post-quantum cryptography (PQC). While there is no immediate crisis, recent progress in human and agentic cryptanalysis underscores that organizations need practical, proven defenses to protect enterprise systems — like hybrid PQC deployments, cryptographic agility, and key rotation. Google has long championed this work. In fact, since 2015, Google has been tak",
+            "url": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
+            "source": "Google Cloud Blog",
+            "category": "Cloud",
+            "published": "Thu, 03 Dec 2026 23:55:00 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 38.84,
+            "also_sources": []
+          },
+          {
+            "title": "[Launched] Generally Available: Configure server information exposure in Azure Application Gateway",
+            "summary": "Azure Application Gateway now lets you disable gateway-identifying information in the Server HTTP response header and default error pages. This capability gives customers greater control over the infrastructure details exposed to clients, helping align Ap",
+            "url": "https://azure.microsoft.com/updates?id=582734",
+            "source": "Azure Updates",
+            "category": "Cloud",
+            "published": "Thu, 03 Dec 2026 19:21:32 Z",
+            "severity": "INFORMATIONAL",
+            "score": 34.29,
+            "also_sources": []
+          }
+        ],
+        "Microsoft": [
+          {
+            "title": "Game review: Dressmaker is the most fun I've ever had with a cosy game",
+            "summary": "TL;DR Pros: Vast and beautiful selection of materials Stunning attention to fabric texture, colour and drape Approachable and simple premise Fun characters with a lot of personality Inspires boundless creativity Cons: …The creativity does have bounds Constant clipping and slow manual processes get tiring fast Scoring mechanics rub up against common sense Score: 5.5/7 — Delightful, if mechanically a little irritating Reviewed on: PC. Available on: Windows and macOS; releases planned for mobile an",
+            "url": "https://www.dawn.com/news/2048704/game-review-dressmaker-is-the-most-fun-ive-ever-had-with-a-cosy-game",
+            "source": "Dawn Technology",
+            "category": "Microsoft",
+            "published": "Fri, 04 Dec 2026 10:30:01 +0500",
+            "severity": "INFORMATIONAL",
+            "score": 52.43,
+            "also_sources": []
+          }
+        ],
+        "Technology": [
+          {
+            "title": "New app offers women, transgender community safer rides in Lahore",
+            "summary": "Motorbikes, tuk-tuks and minibuses zipped down a tree-lined thoroughfare in Lahore as transgender driver Fari Ayaz received a call through a specialised ride-hailing app in Pakistan, where women often struggle to find safe transport. The app SheDrives connects women drivers with women passengers, including those who are transgender, offering them greater freedom and security. Ayaz, 28, is one of around 20 transgender drivers working with SheDrives in Lahore, alongside more than 600 women drivers",
+            "url": "https://www.dawn.com/news/2048972/new-app-offers-women-transgender-community-safer-rides-in-lahore",
+            "source": "Dawn Technology",
+            "category": "Technology",
+            "published": "Fri, 04 Dec 2026 10:18:01 +0500",
+            "severity": "INFORMATIONAL",
+            "score": 44.23,
+            "also_sources": []
+          }
+        ]
+      },
+      "source_failures": []
     }
   }
 }

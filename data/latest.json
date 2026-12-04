@@ -1,6 +1,94 @@
 {
-  "updated_utc": "2026-12-03T16:20:34.623011+00:00",
+  "updated_utc": "2026-12-04T09:04:24.345814+00:00",
   "alerts": [
+    {
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "Cybersecurity",
+      "published": "Fri, 04 Dec 2026 02:37:14 -0500",
+      "severity": "CRITICAL",
+      "score": 139.65,
+      "also_sources": []
+    },
+    {
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
+      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "source": "The Hacker News",
+      "category": "Cybersecurity",
+      "published": "Fri, 04 Dec 2026 12:38:57 +0530",
+      "severity": "CRITICAL",
+      "score": 131.17,
+      "also_sources": []
+    },
+    {
+      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
+      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+      "source": "The Hacker News",
+      "category": "Cybersecurity",
+      "published": "Fri, 04 Dec 2026 09:49:14 +0530",
+      "severity": "CRITICAL",
+      "score": 128.35,
+      "also_sources": []
+    },
+    {
+      "title": "CVE-2026-69515 Azure Portal Elevation of Privilege Vulnerability",
+      "summary": "Improper input validation in Azure Portal allows an authorized attacker to elevate privileges over a network.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515",
+      "source": "Microsoft Security Update Guide",
+      "category": "Cybersecurity",
+      "published": "Thu, 03 Dec 2026 08:00:00 -0800",
+      "severity": "HIGH",
+      "score": 66.03,
+      "also_sources": []
+    },
+    {
+      "title": "CVE-2026-133300 Azure Center for SAP Solutions Remote Code Execution Vulnerability",
+      "summary": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300",
+      "source": "Microsoft Security Update Guide",
+      "category": "Cybersecurity",
+      "published": "Thu, 03 Dec 2026 08:00:00 -0800",
+      "severity": "HIGH",
+      "score": 66.03,
+      "also_sources": []
+    },
+    {
+      "title": "CVE-2026-118743 Microsoft Copilot Elevation of Privilege Vulnerability",
+      "summary": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743",
+      "source": "Microsoft Security Update Guide",
+      "category": "Cybersecurity",
+      "published": "Thu, 03 Dec 2026 08:00:00 -0800",
+      "severity": "HIGH",
+      "score": 66.03,
+      "also_sources": []
+    },
+    {
+      "title": "CVE-2026-139934 Azure API Management Elevation of Privilege Vulnerability",
+      "summary": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+      "source": "Microsoft Security Update Guide",
+      "category": "Cybersecurity",
+      "published": "Thu, 03 Dec 2026 08:00:00 -0800",
+      "severity": "HIGH",
+      "score": 66.03,
+      "also_sources": []
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Exe",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "CISA Advisories",
+      "category": "Cybersecurity",
+      "published": "Thu, 03 Dec 26 12:00:00 +0000",
+      "severity": "CRITICAL",
+      "score": 120.03,
+      "also_sources": []
+    },
     {
       "title": "UK announces ransomware payment ban for public sector orgs",
       "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
@@ -1012,97 +1100,7 @@
       "severity": "HIGH",
       "score": 74.17,
       "also_sources": []
-    },
-    {
-      "title": "CVE-2026-70197 .NET and Visual Studio Remote Code Execution Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70197",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-88151 Microsoft Office Excel Information Disclosure Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88151",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-97749 Microsoft Office Outlook Remote Code Execution Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97749",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-85910 Windows StateRepository API Information Disclosure Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85910",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-87698 Windows Remote Access Service Infrastructure Information Disclosure Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87698",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-88130 Role: DNS Server Denial of Service Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88130",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-88207 Microsoft Office PowerPoint Remote Code Execution Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88207",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-70007 .NET Framework Remote Code Execution Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70007",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
     }
   ],
-  "source_failures": [
-    "Dawn Technology"
-  ]
+  "source_failures": []
 }

@@ -1,7 +1,8 @@
 {
-  "generated_utc": "2026-12-05T17:48:29.189700+00:00",
-  "latest_date": "2026-12-05",
+  "generated_utc": "2026-12-05T21:26:47.762448+00:00",
+  "latest_date": "2026-12-06",
   "available_dates": [
+    "2026-12-06",
     "2026-12-05",
     "2026-12-04",
     "2026-12-03",
@@ -6624,6 +6625,65 @@
             "published": "Sat, 05 Dec 2026 17:03:28 +0500",
             "severity": "INFORMATIONAL",
             "score": 42.25,
+            "also_sources": []
+          }
+        ]
+      },
+      "source_failures": []
+    },
+    "2026-12-06": {
+      "date": "2026-12-06",
+      "generated_utc": "2026-12-05T21:26:47.762440+00:00",
+      "story_count": 2,
+      "source_count": 1,
+      "stories": [
+        {
+          "title": "Mixpanel discloses new security breach impacting customers",
+          "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+          "source": "BleepingComputer",
+          "category": "Cybersecurity",
+          "published": "Sat, 05 Dec 2026 15:33:30 -0500",
+          "severity": "HIGH",
+          "score": 90.11,
+          "also_sources": []
+        },
+        {
+          "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+          "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+          "source": "BleepingComputer",
+          "category": "Cloud",
+          "published": "Sat, 05 Dec 2026 14:29:11 -0500",
+          "severity": "INFORMATIONAL",
+          "score": 46.04,
+          "also_sources": []
+        }
+      ],
+      "sections": {
+        "Cybersecurity": [
+          {
+            "title": "Mixpanel discloses new security breach impacting customers",
+            "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+            "source": "BleepingComputer",
+            "category": "Cybersecurity",
+            "published": "Sat, 05 Dec 2026 15:33:30 -0500",
+            "severity": "HIGH",
+            "score": 90.11,
+            "also_sources": []
+          }
+        ],
+        "Cloud": [
+          {
+            "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+            "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+            "source": "BleepingComputer",
+            "category": "Cloud",
+            "published": "Sat, 05 Dec 2026 14:29:11 -0500",
+            "severity": "INFORMATIONAL",
+            "score": 46.04,
             "also_sources": []
           }
         ]

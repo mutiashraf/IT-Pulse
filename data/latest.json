@@ -1,6 +1,17 @@
 {
-  "updated_utc": "2026-12-05T17:48:29.155629+00:00",
+  "updated_utc": "2026-12-05T23:54:43.001610+00:00",
   "alerts": [
+    {
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "source": "BleepingComputer",
+      "category": "Cybersecurity",
+      "published": "Sat, 05 Dec 2026 15:33:30 -0500",
+      "severity": "HIGH",
+      "score": 87.78,
+      "also_sources": []
+    },
     {
       "title": "GL.iNet admits using reverse shells on routers during breach response",
       "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
@@ -1083,17 +1094,6 @@
       "title": "CVE-2026-83753 Windows Camera Frame Server Monitor Elevation of Privilege Vulnerability",
       "summary": "Updated an acknowledgement. This is an informational change only.",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83753",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-83760 Microsoft Bluetooth Driver Information Disclosure Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83760",
       "source": "Microsoft Security Update Guide",
       "category": "Cybersecurity",
       "published": "Thu, 19 Nov 2026 08:00:00 -0800",

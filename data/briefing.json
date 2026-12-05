@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-04T21:38:08.284492+00:00",
+  "generated_utc": "2026-12-05T00:43:48.861757+00:00",
   "latest_date": "2026-12-05",
   "available_dates": [
     "2026-12-05",
@@ -6393,9 +6393,9 @@
     },
     "2026-12-05": {
       "date": "2026-12-05",
-      "generated_utc": "2026-12-04T21:38:08.284483+00:00",
-      "story_count": 2,
-      "source_count": 2,
+      "generated_utc": "2026-12-05T00:43:48.861745+00:00",
+      "story_count": 4,
+      "source_count": 3,
       "stories": [
         {
           "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
@@ -6405,7 +6405,7 @@
           "category": "Cybersecurity",
           "published": "Fri, 04 Dec 2026 14:18:19 -0500",
           "severity": "CRITICAL",
-          "score": 105.67,
+          "score": 102.58,
           "also_sources": []
         },
         {
@@ -6416,7 +6416,29 @@
           "category": "Cybersecurity",
           "published": "2026-12-04 21:28:40.0",
           "severity": "HIGH",
-          "score": 82.84,
+          "score": 79.75,
+          "also_sources": []
+        },
+        {
+          "title": "G.SKILL website hacked to distribute malware in software downloads",
+          "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+          "source": "BleepingComputer",
+          "category": "Cybersecurity",
+          "published": "Fri, 04 Dec 2026 16:56:42 -0500",
+          "severity": "INFORMATIONAL",
+          "score": 45.21,
+          "also_sources": []
+        },
+        {
+          "title": "AWS Interconnect - last mile is now generally available with Megaport",
+          "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with Megaport. You can now connect your data center, branch office, or colocation facility to AWS through Megaport's network of more than 1,200 enabled data centers across 31 countries. AWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you don't have to order cross-connects or configure routers. Every connection is provisioned by default across two physically diverse locations wi",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
+          "source": "AWS What's New",
+          "category": "Cloud",
+          "published": "Fri, 04 Dec 2026 22:55:00 GMT",
+          "severity": "INFORMATIONAL",
+          "score": 54.19,
           "also_sources": []
         }
       ],
@@ -6430,7 +6452,7 @@
             "category": "Cybersecurity",
             "published": "Fri, 04 Dec 2026 14:18:19 -0500",
             "severity": "CRITICAL",
-            "score": 105.67,
+            "score": 102.58,
             "also_sources": []
           },
           {
@@ -6441,7 +6463,31 @@
             "category": "Cybersecurity",
             "published": "2026-12-04 21:28:40.0",
             "severity": "HIGH",
-            "score": 82.84,
+            "score": 79.75,
+            "also_sources": []
+          },
+          {
+            "title": "G.SKILL website hacked to distribute malware in software downloads",
+            "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+            "source": "BleepingComputer",
+            "category": "Cybersecurity",
+            "published": "Fri, 04 Dec 2026 16:56:42 -0500",
+            "severity": "INFORMATIONAL",
+            "score": 45.21,
+            "also_sources": []
+          }
+        ],
+        "Cloud": [
+          {
+            "title": "AWS Interconnect - last mile is now generally available with Megaport",
+            "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with Megaport. You can now connect your data center, branch office, or colocation facility to AWS through Megaport's network of more than 1,200 enabled data centers across 31 countries. AWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you don't have to order cross-connects or configure routers. Every connection is provisioned by default across two physically diverse locations wi",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
+            "source": "AWS What's New",
+            "category": "Cloud",
+            "published": "Fri, 04 Dec 2026 22:55:00 GMT",
+            "severity": "INFORMATIONAL",
+            "score": 54.19,
             "also_sources": []
           }
         ]

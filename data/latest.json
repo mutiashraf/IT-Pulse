@@ -1,6 +1,28 @@
 {
-  "updated_utc": "2026-12-04T17:56:53.532417+00:00",
+  "updated_utc": "2026-12-05T00:43:48.828451+00:00",
   "alerts": [
+    {
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "source": "BleepingComputer",
+      "category": "Cybersecurity",
+      "published": "Fri, 04 Dec 2026 14:18:19 -0500",
+      "severity": "CRITICAL",
+      "score": 102.71,
+      "also_sources": []
+    },
+    {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM Improper Preservation of Permissions Vulnerability CVE-2026-139934 Microsoft Azure API Management Incorrect Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber acto",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "category": "Cybersecurity",
+      "published": "Fri, 04 Dec 26 12:00:00 +0000",
+      "severity": "CRITICAL",
+      "score": 120.4,
+      "also_sources": []
+    },
     {
       "title": "Hackers now exploiting critical Veeam flaws patched in August",
       "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
@@ -1072,28 +1094,6 @@
       "title": "CVE-2026-84020 Windows Routing and Remote Access Service (RRAS) Elevation of Privilege Vulnerability",
       "summary": "Updated an acknowledgement. This is an informational change only.",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-84020",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-85794 Windows Routing and Remote Access Service (RRAS) Information Disclosure Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85794",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-85846 Web Account Manager Elevation of Privilege Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85846",
       "source": "Microsoft Security Update Guide",
       "category": "Cybersecurity",
       "published": "Thu, 19 Nov 2026 08:00:00 -0800",

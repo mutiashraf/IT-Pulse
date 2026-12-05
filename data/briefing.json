@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-05T00:43:48.861757+00:00",
+  "generated_utc": "2026-12-05T08:52:59.670561+00:00",
   "latest_date": "2026-12-05",
   "available_dates": [
     "2026-12-05",
@@ -6393,10 +6393,32 @@
     },
     "2026-12-05": {
       "date": "2026-12-05",
-      "generated_utc": "2026-12-05T00:43:48.861745+00:00",
-      "story_count": 4,
-      "source_count": 3,
+      "generated_utc": "2026-12-05T08:52:59.670551+00:00",
+      "story_count": 10,
+      "source_count": 6,
       "stories": [
+        {
+          "title": "TikTok, PTA renew safety partnership",
+          "summary": "ISLAMABAD: TikTok and the Pakistan Telecommunication Authority (PTA) have signed an extension to their existing memorandum of understanding, reaffirming their shared commitment to advancing digital literacy and fostering a safer online environment in Pakistan, particularly for young people. Building on their existing collaboration, the extended partnership marks the launch of Phase III of the Digital Safety Programme, titled the “Digital Futures Programme”, aimed at further strengthening digital",
+          "url": "https://www.dawn.com/news/2049088/tiktok-pta-renew-safety-partnership",
+          "source": "Dawn Technology",
+          "category": "Networking",
+          "published": "Sat, 05 Dec 2026 05:20:43 +0500",
+          "severity": "INFORMATIONAL",
+          "score": 39.46,
+          "also_sources": []
+        },
+        {
+          "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+          "source": "The Hacker News",
+          "category": "Cybersecurity",
+          "published": "Sat, 05 Dec 2026 11:21:09 +0530",
+          "severity": "CRITICAL",
+          "score": 137.97,
+          "also_sources": []
+        },
         {
           "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
           "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
@@ -6405,7 +6427,7 @@
           "category": "Cybersecurity",
           "published": "Fri, 04 Dec 2026 14:18:19 -0500",
           "severity": "CRITICAL",
-          "score": 102.58,
+          "score": 94.42,
           "also_sources": []
         },
         {
@@ -6416,7 +6438,29 @@
           "category": "Cybersecurity",
           "published": "2026-12-04 21:28:40.0",
           "severity": "HIGH",
-          "score": 79.75,
+          "score": 71.59,
+          "also_sources": []
+        },
+        {
+          "title": "Chromium: CVE-2025-10502 Heap buffer overflow in ANGLE",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-10502",
+          "source": "Microsoft Security Update Guide",
+          "category": "Cybersecurity",
+          "published": "Sat, 05 Dec 2026 01:17:18 -0800",
+          "severity": "INFORMATIONAL",
+          "score": 48.0,
+          "also_sources": []
+        },
+        {
+          "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+          "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
+          "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+          "source": "The Hacker News",
+          "category": "Cybersecurity",
+          "published": "Sat, 05 Dec 2026 11:25:22 +0530",
+          "severity": "INFORMATIONAL",
+          "score": 45.04,
           "also_sources": []
         },
         {
@@ -6427,7 +6471,18 @@
           "category": "Cybersecurity",
           "published": "Fri, 04 Dec 2026 16:56:42 -0500",
           "severity": "INFORMATIONAL",
-          "score": 45.21,
+          "score": 37.06,
+          "also_sources": []
+        },
+        {
+          "title": "Chromium: CVE-2024-7533 Use after free in Sharing",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-7532",
+          "source": "Microsoft Security Update Guide",
+          "category": "Cybersecurity",
+          "published": "Sat, 05 Dec 2026 01:17:09 -0800",
+          "severity": "INFORMATIONAL",
+          "score": 48.0,
           "also_sources": []
         },
         {
@@ -6438,12 +6493,47 @@
           "category": "Cloud",
           "published": "Fri, 04 Dec 2026 22:55:00 GMT",
           "severity": "INFORMATIONAL",
-          "score": 54.19,
+          "score": 46.03,
+          "also_sources": []
+        },
+        {
+          "title": "AI fears hit crypto markets",
+          "summary": "LONDON: Bitcoin slumped again on Friday on fears that AI advances threaten the encryption underpinning cryptocurrencies, adding to growing uncertainty about the prospects for technology stocks after several volatile weeks of trading. After dropping 12pc on Thursday, the world’s most popular cryptocurrency fell a further 4pc after US authorities urged firms to urgently update their cybersecurity protocols. The digital token has plunged since reaching a record high above $126,000 in October 2025. ",
+          "url": "https://www.dawn.com/news/2049151/ai-fears-hit-crypto-markets",
+          "source": "Dawn Technology",
+          "category": "AI",
+          "published": "Sat, 05 Dec 2026 05:16:20 +0500",
+          "severity": "INFORMATIONAL",
+          "score": 39.39,
           "also_sources": []
         }
       ],
       "sections": {
+        "Networking": [
+          {
+            "title": "TikTok, PTA renew safety partnership",
+            "summary": "ISLAMABAD: TikTok and the Pakistan Telecommunication Authority (PTA) have signed an extension to their existing memorandum of understanding, reaffirming their shared commitment to advancing digital literacy and fostering a safer online environment in Pakistan, particularly for young people. Building on their existing collaboration, the extended partnership marks the launch of Phase III of the Digital Safety Programme, titled the “Digital Futures Programme”, aimed at further strengthening digital",
+            "url": "https://www.dawn.com/news/2049088/tiktok-pta-renew-safety-partnership",
+            "source": "Dawn Technology",
+            "category": "Networking",
+            "published": "Sat, 05 Dec 2026 05:20:43 +0500",
+            "severity": "INFORMATIONAL",
+            "score": 39.46,
+            "also_sources": []
+          }
+        ],
         "Cybersecurity": [
+          {
+            "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+            "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
+            "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+            "source": "The Hacker News",
+            "category": "Cybersecurity",
+            "published": "Sat, 05 Dec 2026 11:21:09 +0530",
+            "severity": "CRITICAL",
+            "score": 137.97,
+            "also_sources": []
+          },
           {
             "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
             "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
@@ -6452,7 +6542,7 @@
             "category": "Cybersecurity",
             "published": "Fri, 04 Dec 2026 14:18:19 -0500",
             "severity": "CRITICAL",
-            "score": 102.58,
+            "score": 94.42,
             "also_sources": []
           },
           {
@@ -6463,7 +6553,29 @@
             "category": "Cybersecurity",
             "published": "2026-12-04 21:28:40.0",
             "severity": "HIGH",
-            "score": 79.75,
+            "score": 71.59,
+            "also_sources": []
+          },
+          {
+            "title": "Chromium: CVE-2025-10502 Heap buffer overflow in ANGLE",
+            "summary": "Information published.",
+            "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-10502",
+            "source": "Microsoft Security Update Guide",
+            "category": "Cybersecurity",
+            "published": "Sat, 05 Dec 2026 01:17:18 -0800",
+            "severity": "INFORMATIONAL",
+            "score": 48.0,
+            "also_sources": []
+          },
+          {
+            "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+            "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
+            "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+            "source": "The Hacker News",
+            "category": "Cybersecurity",
+            "published": "Sat, 05 Dec 2026 11:25:22 +0530",
+            "severity": "INFORMATIONAL",
+            "score": 45.04,
             "also_sources": []
           },
           {
@@ -6474,7 +6586,18 @@
             "category": "Cybersecurity",
             "published": "Fri, 04 Dec 2026 16:56:42 -0500",
             "severity": "INFORMATIONAL",
-            "score": 45.21,
+            "score": 37.06,
+            "also_sources": []
+          },
+          {
+            "title": "Chromium: CVE-2024-7533 Use after free in Sharing",
+            "summary": "Information published.",
+            "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-7532",
+            "source": "Microsoft Security Update Guide",
+            "category": "Cybersecurity",
+            "published": "Sat, 05 Dec 2026 01:17:09 -0800",
+            "severity": "INFORMATIONAL",
+            "score": 48.0,
             "also_sources": []
           }
         ],
@@ -6487,7 +6610,20 @@
             "category": "Cloud",
             "published": "Fri, 04 Dec 2026 22:55:00 GMT",
             "severity": "INFORMATIONAL",
-            "score": 54.19,
+            "score": 46.03,
+            "also_sources": []
+          }
+        ],
+        "AI": [
+          {
+            "title": "AI fears hit crypto markets",
+            "summary": "LONDON: Bitcoin slumped again on Friday on fears that AI advances threaten the encryption underpinning cryptocurrencies, adding to growing uncertainty about the prospects for technology stocks after several volatile weeks of trading. After dropping 12pc on Thursday, the world’s most popular cryptocurrency fell a further 4pc after US authorities urged firms to urgently update their cybersecurity protocols. The digital token has plunged since reaching a record high above $126,000 in October 2025. ",
+            "url": "https://www.dawn.com/news/2049151/ai-fears-hit-crypto-markets",
+            "source": "Dawn Technology",
+            "category": "AI",
+            "published": "Sat, 05 Dec 2026 05:16:20 +0500",
+            "severity": "INFORMATIONAL",
+            "score": 39.39,
             "also_sources": []
           }
         ]

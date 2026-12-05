@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-05T08:52:59.670561+00:00",
+  "generated_utc": "2026-12-05T17:48:29.189700+00:00",
   "latest_date": "2026-12-05",
   "available_dates": [
     "2026-12-05",
@@ -6393,10 +6393,21 @@
     },
     "2026-12-05": {
       "date": "2026-12-05",
-      "generated_utc": "2026-12-05T08:52:59.670551+00:00",
+      "generated_utc": "2026-12-05T17:48:29.189691+00:00",
       "story_count": 10,
       "source_count": 6,
       "stories": [
+        {
+          "title": "GL.iNet admits using reverse shells on routers during breach response",
+          "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+          "source": "BleepingComputer",
+          "category": "Networking",
+          "published": "Sat, 05 Dec 2026 10:05:15 -0500",
+          "severity": "HIGH",
+          "score": 80.28,
+          "also_sources": []
+        },
         {
           "title": "TikTok, PTA renew safety partnership",
           "summary": "ISLAMABAD: TikTok and the Pakistan Telecommunication Authority (PTA) have signed an extension to their existing memorandum of understanding, reaffirming their shared commitment to advancing digital literacy and fostering a safer online environment in Pakistan, particularly for young people. Building on their existing collaboration, the extended partnership marks the launch of Phase III of the Digital Safety Programme, titled the “Digital Futures Programme”, aimed at further strengthening digital",
@@ -6405,7 +6416,7 @@
           "category": "Networking",
           "published": "Sat, 05 Dec 2026 05:20:43 +0500",
           "severity": "INFORMATIONAL",
-          "score": 39.46,
+          "score": 30.54,
           "also_sources": []
         },
         {
@@ -6416,7 +6427,7 @@
           "category": "Cybersecurity",
           "published": "Sat, 05 Dec 2026 11:21:09 +0530",
           "severity": "CRITICAL",
-          "score": 137.97,
+          "score": 129.04,
           "also_sources": []
         },
         {
@@ -6427,7 +6438,7 @@
           "category": "Cybersecurity",
           "published": "Fri, 04 Dec 2026 14:18:19 -0500",
           "severity": "CRITICAL",
-          "score": 94.42,
+          "score": 85.5,
           "also_sources": []
         },
         {
@@ -6438,7 +6449,7 @@
           "category": "Cybersecurity",
           "published": "2026-12-04 21:28:40.0",
           "severity": "HIGH",
-          "score": 71.59,
+          "score": 62.67,
           "also_sources": []
         },
         {
@@ -6449,29 +6460,18 @@
           "category": "Cybersecurity",
           "published": "Sat, 05 Dec 2026 01:17:18 -0800",
           "severity": "INFORMATIONAL",
-          "score": 48.0,
+          "score": 39.48,
           "also_sources": []
         },
         {
-          "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-          "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
-          "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+          "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+          "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
           "source": "The Hacker News",
           "category": "Cybersecurity",
-          "published": "Sat, 05 Dec 2026 11:25:22 +0530",
-          "severity": "INFORMATIONAL",
-          "score": 45.04,
-          "also_sources": []
-        },
-        {
-          "title": "G.SKILL website hacked to distribute malware in software downloads",
-          "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
-          "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-          "source": "BleepingComputer",
-          "category": "Cybersecurity",
-          "published": "Fri, 04 Dec 2026 16:56:42 -0500",
-          "severity": "INFORMATIONAL",
-          "score": 37.06,
+          "published": "Sat, 05 Dec 2026 16:34:59 +0530",
+          "severity": "CRITICAL",
+          "score": 109.27,
           "also_sources": []
         },
         {
@@ -6482,7 +6482,7 @@
           "category": "Cybersecurity",
           "published": "Sat, 05 Dec 2026 01:17:09 -0800",
           "severity": "INFORMATIONAL",
-          "score": 48.0,
+          "score": 39.48,
           "also_sources": []
         },
         {
@@ -6493,23 +6493,34 @@
           "category": "Cloud",
           "published": "Fri, 04 Dec 2026 22:55:00 GMT",
           "severity": "INFORMATIONAL",
-          "score": 46.03,
+          "score": 37.11,
           "also_sources": []
         },
         {
-          "title": "AI fears hit crypto markets",
-          "summary": "LONDON: Bitcoin slumped again on Friday on fears that AI advances threaten the encryption underpinning cryptocurrencies, adding to growing uncertainty about the prospects for technology stocks after several volatile weeks of trading. After dropping 12pc on Thursday, the world’s most popular cryptocurrency fell a further 4pc after US authorities urged firms to urgently update their cybersecurity protocols. The digital token has plunged since reaching a record high above $126,000 in October 2025. ",
-          "url": "https://www.dawn.com/news/2049151/ai-fears-hit-crypto-markets",
+          "title": "'Potentially catastrophic risks': UK MI6 spy chief warns of AI peril",
+          "summary": "The head of Britain’s MI6 spy agency warned on Saturday of the “potentially catastrophic risks” AI posed and called for cooperation between the West and China to ensure humans remain in control of the fast-evolving technology. In only her second public remarks since she became MI6 chief, the head of Britain’s Secret Intelligence Service, Blaise Metreweli, told a conference in Doha the peril from AI was real, and set against a backdrop of global tensions, might confront the world with “unpreceden",
+          "url": "https://www.dawn.com/news/2049217/potentially-catastrophic-risks-uk-mi6-spy-chief-warns-of-ai-peril",
           "source": "Dawn Technology",
           "category": "AI",
-          "published": "Sat, 05 Dec 2026 05:16:20 +0500",
+          "published": "Sat, 05 Dec 2026 17:03:28 +0500",
           "severity": "INFORMATIONAL",
-          "score": 39.39,
+          "score": 42.25,
           "also_sources": []
         }
       ],
       "sections": {
         "Networking": [
+          {
+            "title": "GL.iNet admits using reverse shells on routers during breach response",
+            "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+            "source": "BleepingComputer",
+            "category": "Networking",
+            "published": "Sat, 05 Dec 2026 10:05:15 -0500",
+            "severity": "HIGH",
+            "score": 80.28,
+            "also_sources": []
+          },
           {
             "title": "TikTok, PTA renew safety partnership",
             "summary": "ISLAMABAD: TikTok and the Pakistan Telecommunication Authority (PTA) have signed an extension to their existing memorandum of understanding, reaffirming their shared commitment to advancing digital literacy and fostering a safer online environment in Pakistan, particularly for young people. Building on their existing collaboration, the extended partnership marks the launch of Phase III of the Digital Safety Programme, titled the “Digital Futures Programme”, aimed at further strengthening digital",
@@ -6518,7 +6529,7 @@
             "category": "Networking",
             "published": "Sat, 05 Dec 2026 05:20:43 +0500",
             "severity": "INFORMATIONAL",
-            "score": 39.46,
+            "score": 30.54,
             "also_sources": []
           }
         ],
@@ -6531,7 +6542,7 @@
             "category": "Cybersecurity",
             "published": "Sat, 05 Dec 2026 11:21:09 +0530",
             "severity": "CRITICAL",
-            "score": 137.97,
+            "score": 129.04,
             "also_sources": []
           },
           {
@@ -6542,7 +6553,7 @@
             "category": "Cybersecurity",
             "published": "Fri, 04 Dec 2026 14:18:19 -0500",
             "severity": "CRITICAL",
-            "score": 94.42,
+            "score": 85.5,
             "also_sources": []
           },
           {
@@ -6553,7 +6564,7 @@
             "category": "Cybersecurity",
             "published": "2026-12-04 21:28:40.0",
             "severity": "HIGH",
-            "score": 71.59,
+            "score": 62.67,
             "also_sources": []
           },
           {
@@ -6564,29 +6575,18 @@
             "category": "Cybersecurity",
             "published": "Sat, 05 Dec 2026 01:17:18 -0800",
             "severity": "INFORMATIONAL",
-            "score": 48.0,
+            "score": 39.48,
             "also_sources": []
           },
           {
-            "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-            "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
-            "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+            "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+            "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
+            "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
             "source": "The Hacker News",
             "category": "Cybersecurity",
-            "published": "Sat, 05 Dec 2026 11:25:22 +0530",
-            "severity": "INFORMATIONAL",
-            "score": 45.04,
-            "also_sources": []
-          },
-          {
-            "title": "G.SKILL website hacked to distribute malware in software downloads",
-            "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
-            "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-            "source": "BleepingComputer",
-            "category": "Cybersecurity",
-            "published": "Fri, 04 Dec 2026 16:56:42 -0500",
-            "severity": "INFORMATIONAL",
-            "score": 37.06,
+            "published": "Sat, 05 Dec 2026 16:34:59 +0530",
+            "severity": "CRITICAL",
+            "score": 109.27,
             "also_sources": []
           },
           {
@@ -6597,7 +6597,7 @@
             "category": "Cybersecurity",
             "published": "Sat, 05 Dec 2026 01:17:09 -0800",
             "severity": "INFORMATIONAL",
-            "score": 48.0,
+            "score": 39.48,
             "also_sources": []
           }
         ],
@@ -6610,20 +6610,20 @@
             "category": "Cloud",
             "published": "Fri, 04 Dec 2026 22:55:00 GMT",
             "severity": "INFORMATIONAL",
-            "score": 46.03,
+            "score": 37.11,
             "also_sources": []
           }
         ],
         "AI": [
           {
-            "title": "AI fears hit crypto markets",
-            "summary": "LONDON: Bitcoin slumped again on Friday on fears that AI advances threaten the encryption underpinning cryptocurrencies, adding to growing uncertainty about the prospects for technology stocks after several volatile weeks of trading. After dropping 12pc on Thursday, the world’s most popular cryptocurrency fell a further 4pc after US authorities urged firms to urgently update their cybersecurity protocols. The digital token has plunged since reaching a record high above $126,000 in October 2025. ",
-            "url": "https://www.dawn.com/news/2049151/ai-fears-hit-crypto-markets",
+            "title": "'Potentially catastrophic risks': UK MI6 spy chief warns of AI peril",
+            "summary": "The head of Britain’s MI6 spy agency warned on Saturday of the “potentially catastrophic risks” AI posed and called for cooperation between the West and China to ensure humans remain in control of the fast-evolving technology. In only her second public remarks since she became MI6 chief, the head of Britain’s Secret Intelligence Service, Blaise Metreweli, told a conference in Doha the peril from AI was real, and set against a backdrop of global tensions, might confront the world with “unpreceden",
+            "url": "https://www.dawn.com/news/2049217/potentially-catastrophic-risks-uk-mi6-spy-chief-warns-of-ai-peril",
             "source": "Dawn Technology",
             "category": "AI",
-            "published": "Sat, 05 Dec 2026 05:16:20 +0500",
+            "published": "Sat, 05 Dec 2026 17:03:28 +0500",
             "severity": "INFORMATIONAL",
-            "score": 39.39,
+            "score": 42.25,
             "also_sources": []
           }
         ]

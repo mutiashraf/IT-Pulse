@@ -1,6 +1,39 @@
 {
-  "updated_utc": "2026-12-05T23:54:43.001610+00:00",
+  "updated_utc": "2026-12-06T15:17:15.124452+00:00",
   "alerts": [
+    {
+      "title": "CVE-2021-24112 .NET Core Remote Code Execution Vulnerability",
+      "summary": "Information published.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112",
+      "source": "Microsoft Security Update Guide",
+      "category": "Cybersecurity",
+      "published": "Sun, 06 Dec 2026 01:18:01 -0800",
+      "severity": "HIGH",
+      "score": 77.15,
+      "also_sources": []
+    },
+    {
+      "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
+      "summary": "Information published.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
+      "source": "Microsoft Security Update Guide",
+      "category": "Cybersecurity",
+      "published": "Sun, 06 Dec 2026 01:07:57 -0800",
+      "severity": "HIGH",
+      "score": 76.98,
+      "also_sources": []
+    },
+    {
+      "title": "CVE-2026-21413 Raw Image Extension Remote Code Execution Vulnerability",
+      "summary": "Information published.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21413",
+      "source": "Microsoft Security Update Guide",
+      "category": "Cybersecurity",
+      "published": "Sun, 06 Dec 2026 01:06:57 -0800",
+      "severity": "HIGH",
+      "score": 76.96,
+      "also_sources": []
+    },
     {
       "title": "Mixpanel discloses new security breach impacting customers",
       "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
@@ -1061,39 +1094,6 @@
       "title": "CVE-2026-69918 Windows Core Messaging Elevation of Privilege Vulnerability",
       "summary": "Updated an acknowledgement. This is an informational change only.",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69918",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-70223 Windows Console Driver Elevation of Privilege Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70223",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-83722 Microsoft Local Security Authority (LSA) Server Elevation of Privilege Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83722",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-83753 Windows Camera Frame Server Monitor Elevation of Privilege Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83753",
       "source": "Microsoft Security Update Guide",
       "category": "Cybersecurity",
       "published": "Thu, 19 Nov 2026 08:00:00 -0800",

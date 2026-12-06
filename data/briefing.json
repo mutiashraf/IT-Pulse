@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-06T05:40:45.880528+00:00",
+  "generated_utc": "2026-12-06T15:17:15.163489+00:00",
   "latest_date": "2026-12-06",
   "available_dates": [
     "2026-12-06",
@@ -6633,10 +6633,21 @@
     },
     "2026-12-06": {
       "date": "2026-12-06",
-      "generated_utc": "2026-12-06T05:40:45.880520+00:00",
-      "story_count": 3,
-      "source_count": 2,
+      "generated_utc": "2026-12-06T15:17:15.163479+00:00",
+      "story_count": 5,
+      "source_count": 3,
       "stories": [
+        {
+          "title": "CVE-2021-24112 .NET Core Remote Code Execution Vulnerability",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112",
+          "source": "Microsoft Security Update Guide",
+          "category": "Cybersecurity",
+          "published": "Sun, 06 Dec 2026 01:18:01 -0800",
+          "severity": "HIGH",
+          "score": 77.01,
+          "also_sources": []
+        },
         {
           "title": "Mixpanel discloses new security breach impacting customers",
           "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
@@ -6645,7 +6656,18 @@
           "category": "Cybersecurity",
           "published": "Sat, 05 Dec 2026 15:33:30 -0500",
           "severity": "HIGH",
-          "score": 81.88,
+          "score": 72.27,
+          "also_sources": []
+        },
+        {
+          "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
+          "source": "Microsoft Security Update Guide",
+          "category": "Cybersecurity",
+          "published": "Sun, 06 Dec 2026 01:07:57 -0800",
+          "severity": "HIGH",
+          "score": 76.84,
           "also_sources": []
         },
         {
@@ -6656,7 +6678,7 @@
           "category": "Cloud",
           "published": "Sat, 05 Dec 2026 14:29:11 -0500",
           "severity": "INFORMATIONAL",
-          "score": 37.81,
+          "score": 28.2,
           "also_sources": []
         },
         {
@@ -6667,12 +6689,23 @@
           "category": "Technology",
           "published": "Sun, 06 Dec 2026 08:17:55 +0500",
           "severity": "INFORMATIONAL",
-          "score": 45.62,
+          "score": 36.01,
           "also_sources": []
         }
       ],
       "sections": {
         "Cybersecurity": [
+          {
+            "title": "CVE-2021-24112 .NET Core Remote Code Execution Vulnerability",
+            "summary": "Information published.",
+            "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112",
+            "source": "Microsoft Security Update Guide",
+            "category": "Cybersecurity",
+            "published": "Sun, 06 Dec 2026 01:18:01 -0800",
+            "severity": "HIGH",
+            "score": 77.01,
+            "also_sources": []
+          },
           {
             "title": "Mixpanel discloses new security breach impacting customers",
             "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
@@ -6681,7 +6714,18 @@
             "category": "Cybersecurity",
             "published": "Sat, 05 Dec 2026 15:33:30 -0500",
             "severity": "HIGH",
-            "score": 81.88,
+            "score": 72.27,
+            "also_sources": []
+          },
+          {
+            "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
+            "summary": "Information published.",
+            "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
+            "source": "Microsoft Security Update Guide",
+            "category": "Cybersecurity",
+            "published": "Sun, 06 Dec 2026 01:07:57 -0800",
+            "severity": "HIGH",
+            "score": 76.84,
             "also_sources": []
           }
         ],
@@ -6694,7 +6738,7 @@
             "category": "Cloud",
             "published": "Sat, 05 Dec 2026 14:29:11 -0500",
             "severity": "INFORMATIONAL",
-            "score": 37.81,
+            "score": 28.2,
             "also_sources": []
           }
         ],
@@ -6707,7 +6751,7 @@
             "category": "Technology",
             "published": "Sun, 06 Dec 2026 08:17:55 +0500",
             "severity": "INFORMATIONAL",
-            "score": 45.62,
+            "score": 36.01,
             "also_sources": []
           }
         ]

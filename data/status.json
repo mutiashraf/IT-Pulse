@@ -1,8 +1,8 @@
 {
-  "last_monitor_utc": "2026-12-06T05:40:45.885810+00:00",
+  "last_monitor_utc": "2026-12-06T15:17:15.171606+00:00",
   "source_failures": [],
-  "stories_checked": 4590,
-  "new_alerts_sent": 0,
-  "daily_stories": 3,
-  "daily_sources": 2
+  "stories_checked": 4598,
+  "new_alerts_sent": 3,
+  "daily_stories": 5,
+  "daily_sources": 3
 }

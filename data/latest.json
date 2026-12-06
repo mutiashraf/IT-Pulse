@@ -1,6 +1,17 @@
 {
-  "updated_utc": "2026-12-06T15:17:15.124452+00:00",
+  "updated_utc": "2026-12-06T22:34:24.102158+00:00",
   "alerts": [
+    {
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "source": "BleepingComputer",
+      "category": "Networking",
+      "published": "Sun, 06 Dec 2026 13:36:49 -0500",
+      "severity": "HIGH",
+      "score": 104.18,
+      "also_sources": []
+    },
     {
       "title": "CVE-2021-24112 .NET Core Remote Code Execution Vulnerability",
       "summary": "Information published.",
@@ -1083,17 +1094,6 @@
       "title": "CVE-2026-69370 Visual Studio Code Remote Code Execution Vulnerability",
       "summary": "Updated an acknowledgement. This is an informational change only.",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69370",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-69918 Windows Core Messaging Elevation of Privilege Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69918",
       "source": "Microsoft Security Update Guide",
       "category": "Cybersecurity",
       "published": "Thu, 19 Nov 2026 08:00:00 -0800",

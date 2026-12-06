@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-06T21:33:29.233653+00:00",
+  "generated_utc": "2026-12-06T22:34:24.134530+00:00",
   "latest_date": "2026-12-07",
   "available_dates": [
     "2026-12-07",
@@ -6761,8 +6761,8 @@
     },
     "2026-12-07": {
       "date": "2026-12-07",
-      "generated_utc": "2026-12-06T21:33:29.233644+00:00",
-      "story_count": 1,
+      "generated_utc": "2026-12-06T22:34:24.134522+00:00",
+      "story_count": 2,
       "source_count": 1,
       "stories": [
         {
@@ -6773,7 +6773,18 @@
           "category": "Cybersecurity",
           "published": "Sun, 06 Dec 2026 16:01:30 -0500",
           "severity": "INFORMATIONAL",
-          "score": 72.47,
+          "score": 71.45,
+          "also_sources": []
+        },
+        {
+          "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+          "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+          "source": "BleepingComputer",
+          "category": "Cloud",
+          "published": "Sun, 06 Dec 2026 16:27:55 -0500",
+          "severity": "INFORMATIONAL",
+          "score": 46.89,
           "also_sources": []
         }
       ],
@@ -6787,7 +6798,20 @@
             "category": "Cybersecurity",
             "published": "Sun, 06 Dec 2026 16:01:30 -0500",
             "severity": "INFORMATIONAL",
-            "score": 72.47,
+            "score": 71.45,
+            "also_sources": []
+          }
+        ],
+        "Cloud": [
+          {
+            "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+            "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+            "source": "BleepingComputer",
+            "category": "Cloud",
+            "published": "Sun, 06 Dec 2026 16:27:55 -0500",
+            "severity": "INFORMATIONAL",
+            "score": 46.89,
             "also_sources": []
           }
         ]

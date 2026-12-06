@@ -1,7 +1,8 @@
 {
-  "generated_utc": "2026-12-06T15:17:15.163489+00:00",
-  "latest_date": "2026-12-06",
+  "generated_utc": "2026-12-06T21:33:29.233653+00:00",
+  "latest_date": "2026-12-07",
   "available_dates": [
+    "2026-12-07",
     "2026-12-06",
     "2026-12-05",
     "2026-12-04",
@@ -6752,6 +6753,41 @@
             "published": "Sun, 06 Dec 2026 08:17:55 +0500",
             "severity": "INFORMATIONAL",
             "score": 36.01,
+            "also_sources": []
+          }
+        ]
+      },
+      "source_failures": []
+    },
+    "2026-12-07": {
+      "date": "2026-12-07",
+      "generated_utc": "2026-12-06T21:33:29.233644+00:00",
+      "story_count": 1,
+      "source_count": 1,
+      "stories": [
+        {
+          "title": "Liberty Mutual investigates data breach after hackers email customers",
+          "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+          "source": "BleepingComputer",
+          "category": "Cybersecurity",
+          "published": "Sun, 06 Dec 2026 16:01:30 -0500",
+          "severity": "INFORMATIONAL",
+          "score": 72.47,
+          "also_sources": []
+        }
+      ],
+      "sections": {
+        "Cybersecurity": [
+          {
+            "title": "Liberty Mutual investigates data breach after hackers email customers",
+            "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+            "source": "BleepingComputer",
+            "category": "Cybersecurity",
+            "published": "Sun, 06 Dec 2026 16:01:30 -0500",
+            "severity": "INFORMATIONAL",
+            "score": 72.47,
             "also_sources": []
           }
         ]

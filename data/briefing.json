@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-06T22:34:24.134530+00:00",
+  "generated_utc": "2026-12-07T03:48:24.063162+00:00",
   "latest_date": "2026-12-07",
   "available_dates": [
     "2026-12-07",
@@ -6761,9 +6761,9 @@
     },
     "2026-12-07": {
       "date": "2026-12-07",
-      "generated_utc": "2026-12-06T22:34:24.134522+00:00",
-      "story_count": 2,
-      "source_count": 1,
+      "generated_utc": "2026-12-07T03:48:24.063154+00:00",
+      "story_count": 3,
+      "source_count": 2,
       "stories": [
         {
           "title": "Liberty Mutual investigates data breach after hackers email customers",
@@ -6773,7 +6773,18 @@
           "category": "Cybersecurity",
           "published": "Sun, 06 Dec 2026 16:01:30 -0500",
           "severity": "INFORMATIONAL",
-          "score": 71.45,
+          "score": 66.22,
+          "also_sources": []
+        },
+        {
+          "title": "USN-9528-1: Redis vulnerabilities",
+          "summary": "It was discovered that Redis did not correctly handle limiting the buffer size of certain clients. An attacker could possibly use this issue to cause a denial of service. This issue only affected Ubuntu 22.04 LTS and Ubuntu 24.04 LTS. (CVE-2025-21605) Simcha Kosman discovered that Redis did not correctly handle parsing long file paths. An attacker could possibly use this issue to cause a denial of service. This issue only affected Ubuntu 24.04 LTS. (CVE-2025-27151) Seunghyun Lee discovered that ",
+          "url": "https://ubuntu.com/security/notices/USN-9528-1",
+          "source": "Ubuntu Security Notices",
+          "category": "Cybersecurity",
+          "published": "Mon, 07 Dec 2026 01:15:45 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 45.46,
           "also_sources": []
         },
         {
@@ -6784,7 +6795,7 @@
           "category": "Cloud",
           "published": "Sun, 06 Dec 2026 16:27:55 -0500",
           "severity": "INFORMATIONAL",
-          "score": 46.89,
+          "score": 41.66,
           "also_sources": []
         }
       ],
@@ -6798,7 +6809,18 @@
             "category": "Cybersecurity",
             "published": "Sun, 06 Dec 2026 16:01:30 -0500",
             "severity": "INFORMATIONAL",
-            "score": 71.45,
+            "score": 66.22,
+            "also_sources": []
+          },
+          {
+            "title": "USN-9528-1: Redis vulnerabilities",
+            "summary": "It was discovered that Redis did not correctly handle limiting the buffer size of certain clients. An attacker could possibly use this issue to cause a denial of service. This issue only affected Ubuntu 22.04 LTS and Ubuntu 24.04 LTS. (CVE-2025-21605) Simcha Kosman discovered that Redis did not correctly handle parsing long file paths. An attacker could possibly use this issue to cause a denial of service. This issue only affected Ubuntu 24.04 LTS. (CVE-2025-27151) Seunghyun Lee discovered that ",
+            "url": "https://ubuntu.com/security/notices/USN-9528-1",
+            "source": "Ubuntu Security Notices",
+            "category": "Cybersecurity",
+            "published": "Mon, 07 Dec 2026 01:15:45 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 45.46,
             "also_sources": []
           }
         ],
@@ -6811,7 +6833,7 @@
             "category": "Cloud",
             "published": "Sun, 06 Dec 2026 16:27:55 -0500",
             "severity": "INFORMATIONAL",
-            "score": 46.89,
+            "score": 41.66,
             "also_sources": []
           }
         ]

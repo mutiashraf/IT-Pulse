@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-07T03:48:24.063162+00:00",
+  "generated_utc": "2026-12-07T14:42:57.837046+00:00",
   "latest_date": "2026-12-07",
   "available_dates": [
     "2026-12-07",
@@ -6761,19 +6761,96 @@
     },
     "2026-12-07": {
       "date": "2026-12-07",
-      "generated_utc": "2026-12-07T03:48:24.063154+00:00",
-      "story_count": 3,
-      "source_count": 2,
+      "generated_utc": "2026-12-07T14:42:57.837035+00:00",
+      "story_count": 12,
+      "source_count": 7,
       "stories": [
         {
-          "title": "Liberty Mutual investigates data breach after hackers email customers",
-          "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
-          "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+          "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+          "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
+          "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+          "source": "The Hacker News",
+          "category": "Cybersecurity",
+          "published": "Mon, 07 Dec 2026 11:46:21 +0530",
+          "severity": "CRITICAL",
+          "score": 132.56,
+          "also_sources": []
+        },
+        {
+          "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+          "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
           "source": "BleepingComputer",
           "category": "Cybersecurity",
-          "published": "Sun, 06 Dec 2026 16:01:30 -0500",
+          "published": "Mon, 07 Dec 2026 04:34:17 -0500",
+          "severity": "CRITICAL",
+          "score": 127.86,
+          "also_sources": []
+        },
+        {
+          "title": "GCP-2026-090",
+          "summary": "Published: 2026-11-20 Description Description Severity Notes 2026-11-23 Update: Added details on patched PHP versions on App Engine, Cloud Run, and Cloud Run functions and noted additional details on CVEs addressed by the updated PHP versions. A critical vulnerability was discovered in PHP's default file-based session handler. This impacts the following PHP versions: PHP 8.5 < 8.5.13 PHP 8.4 < 8.4.28 PHP 8.3 < 8.3.37 PHP 8.2 < 8.2.36 PHP 8.1, PHP 7.2 (end of life, no fix available) The following",
+          "url": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-090",
+          "source": "Google Cloud Security Bulletins",
+          "category": "Cybersecurity",
+          "published": "2026-12-07T12:49:59.134966+00:00",
+          "severity": "CRITICAL",
+          "score": 114.12,
+          "also_sources": []
+        },
+        {
+          "title": "CVE-2024-39684 Github: CVE-2024-39684 TenCent RapidJSON Elevation of Privilege Vulnerability",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-39684",
+          "source": "Microsoft Security Update Guide",
+          "category": "Cybersecurity",
+          "published": "Mon, 07 Dec 2026 01:19:52 -0800",
+          "severity": "HIGH",
+          "score": 77.62,
+          "also_sources": []
+        },
+        {
+          "title": "USN-9530-1: Expat vulnerability",
+          "summary": "It was discovered that Expat used insufficient entropy when generating hash salt values for its internal hash tables. An attacker could possibly use this issue with a crafted XML document to trigger hash flooding and cause Expat to consume resources, leading to a denial of service.",
+          "url": "https://ubuntu.com/security/notices/USN-9530-1",
+          "source": "Ubuntu Security Notices",
+          "category": "Cybersecurity",
+          "published": "Mon, 07 Dec 2026 11:14:21 +0000",
           "severity": "INFORMATIONAL",
-          "score": 66.22,
+          "score": 44.52,
+          "also_sources": []
+        },
+        {
+          "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+          "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
+          "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+          "source": "The Hacker News",
+          "category": "Cybersecurity",
+          "published": "Mon, 07 Dec 2026 11:12:14 +0530",
+          "severity": "HIGH",
+          "score": 81.99,
+          "also_sources": []
+        },
+        {
+          "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+          "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+          "source": "BleepingComputer",
+          "category": "Cybersecurity",
+          "published": "Mon, 07 Dec 2026 03:30:41 -0500",
+          "severity": "CRITICAL",
+          "score": 126.8,
+          "also_sources": []
+        },
+        {
+          "title": "CVE-2024-38517 Github: CVE-2024-38517 TenCent RapidJSON Elevation of Privilege Vulnerability",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-38517",
+          "source": "Microsoft Security Update Guide",
+          "category": "Cybersecurity",
+          "published": "Mon, 07 Dec 2026 01:19:43 -0800",
+          "severity": "HIGH",
+          "score": 77.61,
           "also_sources": []
         },
         {
@@ -6784,32 +6861,131 @@
           "category": "Cybersecurity",
           "published": "Mon, 07 Dec 2026 01:15:45 +0000",
           "severity": "INFORMATIONAL",
-          "score": 45.46,
+          "score": 34.55,
           "also_sources": []
         },
         {
-          "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-          "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
-          "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-          "source": "BleepingComputer",
+          "title": "December 07, 2026",
+          "summary": "Application Integration Announcement Template share, unshare, and use permissions require an editor role Starting December 7, 2026, the following roles no longer include the integrations.templates.share , integrations.templates.unshare , and integrations.templates.use permissions: Viewer ( roles/viewer ) Reader ( roles/reader ) Integrations Viewer ( roles/integrations.viewer ) Support User ( roles/iam.supportUser ) Principals with only these roles receive a PERMISSION_DENIED error when performin",
+          "url": "https://docs.cloud.google.com/release-notes#December_07_2026",
+          "source": "Google Cloud Release Notes",
           "category": "Cloud",
-          "published": "Sun, 06 Dec 2026 16:27:55 -0500",
+          "published": "2026-12-07T00:00:00-08:00",
           "severity": "INFORMATIONAL",
-          "score": 41.66,
+          "score": 41.28,
+          "also_sources": []
+        },
+        {
+          "title": "Tesla, SpaceX call off merger talks over valuation deadlock",
+          "summary": "Tesla said on Monday it had ended merger talks with SpaceX after the two companies failed to agree on terms including valuation, dealing a potential blow to billionaire Elon Musk’s plans to unify his business empire and accelerate his AI ambitions. Tesla’s shares fell more than nine per cent in premarket trading, while SpaceX gained more than 2pc. A successful deal would have ranked among the largest in history and unified Tesla’s energy, robotics and manufacturing operations and SpaceX’s rocket",
+          "url": "https://www.dawn.com/news/2049658/tesla-spacex-call-off-merger-talks-over-valuation-deadlock",
+          "source": "Dawn Technology",
+          "category": "AI",
+          "published": "Mon, 07 Dec 2026 17:29:20 +0500",
+          "severity": "INFORMATIONAL",
+          "score": 45.77,
+          "also_sources": []
+        },
+        {
+          "title": "Bitcoin steadies above near-3-year low, but worries over AI risks persist",
+          "summary": "Bitcoin recouped some of its losses on Monday after a plunge to its lowest level in nearly three years, as the crypto world reels from fears that AI advances could help crack current encryption systems. Bitcoin, the biggest cryptocurrency by market value, was last up about four per cent at $48,300 in choppy trading after slumping over the weekend to $40,952.89, its lowest since January 2024. Ether was 4pc higher at $1,495. Crypto markets began to tank on Thursday after warnings from authorities ",
+          "url": "https://www.dawn.com/news/2049640/bitcoin-steadies-above-near-3-year-low-but-worries-over-ai-risks-persist",
+          "source": "Dawn Technology",
+          "category": "AI",
+          "published": "Mon, 07 Dec 2026 13:13:26 +0500",
+          "severity": "INFORMATIONAL",
+          "score": 41.51,
           "also_sources": []
         }
       ],
       "sections": {
         "Cybersecurity": [
           {
-            "title": "Liberty Mutual investigates data breach after hackers email customers",
-            "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
-            "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+            "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+            "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
+            "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+            "source": "The Hacker News",
+            "category": "Cybersecurity",
+            "published": "Mon, 07 Dec 2026 11:46:21 +0530",
+            "severity": "CRITICAL",
+            "score": 132.56,
+            "also_sources": []
+          },
+          {
+            "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+            "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
             "source": "BleepingComputer",
             "category": "Cybersecurity",
-            "published": "Sun, 06 Dec 2026 16:01:30 -0500",
+            "published": "Mon, 07 Dec 2026 04:34:17 -0500",
+            "severity": "CRITICAL",
+            "score": 127.86,
+            "also_sources": []
+          },
+          {
+            "title": "GCP-2026-090",
+            "summary": "Published: 2026-11-20 Description Description Severity Notes 2026-11-23 Update: Added details on patched PHP versions on App Engine, Cloud Run, and Cloud Run functions and noted additional details on CVEs addressed by the updated PHP versions. A critical vulnerability was discovered in PHP's default file-based session handler. This impacts the following PHP versions: PHP 8.5 < 8.5.13 PHP 8.4 < 8.4.28 PHP 8.3 < 8.3.37 PHP 8.2 < 8.2.36 PHP 8.1, PHP 7.2 (end of life, no fix available) The following",
+            "url": "https://docs.cloud.google.com/support/bulletins/index#gcp-2026-090",
+            "source": "Google Cloud Security Bulletins",
+            "category": "Cybersecurity",
+            "published": "2026-12-07T12:49:59.134966+00:00",
+            "severity": "CRITICAL",
+            "score": 114.12,
+            "also_sources": []
+          },
+          {
+            "title": "CVE-2024-39684 Github: CVE-2024-39684 TenCent RapidJSON Elevation of Privilege Vulnerability",
+            "summary": "Information published.",
+            "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-39684",
+            "source": "Microsoft Security Update Guide",
+            "category": "Cybersecurity",
+            "published": "Mon, 07 Dec 2026 01:19:52 -0800",
+            "severity": "HIGH",
+            "score": 77.62,
+            "also_sources": []
+          },
+          {
+            "title": "USN-9530-1: Expat vulnerability",
+            "summary": "It was discovered that Expat used insufficient entropy when generating hash salt values for its internal hash tables. An attacker could possibly use this issue with a crafted XML document to trigger hash flooding and cause Expat to consume resources, leading to a denial of service.",
+            "url": "https://ubuntu.com/security/notices/USN-9530-1",
+            "source": "Ubuntu Security Notices",
+            "category": "Cybersecurity",
+            "published": "Mon, 07 Dec 2026 11:14:21 +0000",
             "severity": "INFORMATIONAL",
-            "score": 66.22,
+            "score": 44.52,
+            "also_sources": []
+          },
+          {
+            "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+            "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
+            "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+            "source": "The Hacker News",
+            "category": "Cybersecurity",
+            "published": "Mon, 07 Dec 2026 11:12:14 +0530",
+            "severity": "HIGH",
+            "score": 81.99,
+            "also_sources": []
+          },
+          {
+            "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+            "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+            "source": "BleepingComputer",
+            "category": "Cybersecurity",
+            "published": "Mon, 07 Dec 2026 03:30:41 -0500",
+            "severity": "CRITICAL",
+            "score": 126.8,
+            "also_sources": []
+          },
+          {
+            "title": "CVE-2024-38517 Github: CVE-2024-38517 TenCent RapidJSON Elevation of Privilege Vulnerability",
+            "summary": "Information published.",
+            "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-38517",
+            "source": "Microsoft Security Update Guide",
+            "category": "Cybersecurity",
+            "published": "Mon, 07 Dec 2026 01:19:43 -0800",
+            "severity": "HIGH",
+            "score": 77.61,
             "also_sources": []
           },
           {
@@ -6820,20 +6996,44 @@
             "category": "Cybersecurity",
             "published": "Mon, 07 Dec 2026 01:15:45 +0000",
             "severity": "INFORMATIONAL",
-            "score": 45.46,
+            "score": 34.55,
             "also_sources": []
           }
         ],
         "Cloud": [
           {
-            "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-            "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
-            "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-            "source": "BleepingComputer",
+            "title": "December 07, 2026",
+            "summary": "Application Integration Announcement Template share, unshare, and use permissions require an editor role Starting December 7, 2026, the following roles no longer include the integrations.templates.share , integrations.templates.unshare , and integrations.templates.use permissions: Viewer ( roles/viewer ) Reader ( roles/reader ) Integrations Viewer ( roles/integrations.viewer ) Support User ( roles/iam.supportUser ) Principals with only these roles receive a PERMISSION_DENIED error when performin",
+            "url": "https://docs.cloud.google.com/release-notes#December_07_2026",
+            "source": "Google Cloud Release Notes",
             "category": "Cloud",
-            "published": "Sun, 06 Dec 2026 16:27:55 -0500",
+            "published": "2026-12-07T00:00:00-08:00",
             "severity": "INFORMATIONAL",
-            "score": 41.66,
+            "score": 41.28,
+            "also_sources": []
+          }
+        ],
+        "AI": [
+          {
+            "title": "Tesla, SpaceX call off merger talks over valuation deadlock",
+            "summary": "Tesla said on Monday it had ended merger talks with SpaceX after the two companies failed to agree on terms including valuation, dealing a potential blow to billionaire Elon Musk’s plans to unify his business empire and accelerate his AI ambitions. Tesla’s shares fell more than nine per cent in premarket trading, while SpaceX gained more than 2pc. A successful deal would have ranked among the largest in history and unified Tesla’s energy, robotics and manufacturing operations and SpaceX’s rocket",
+            "url": "https://www.dawn.com/news/2049658/tesla-spacex-call-off-merger-talks-over-valuation-deadlock",
+            "source": "Dawn Technology",
+            "category": "AI",
+            "published": "Mon, 07 Dec 2026 17:29:20 +0500",
+            "severity": "INFORMATIONAL",
+            "score": 45.77,
+            "also_sources": []
+          },
+          {
+            "title": "Bitcoin steadies above near-3-year low, but worries over AI risks persist",
+            "summary": "Bitcoin recouped some of its losses on Monday after a plunge to its lowest level in nearly three years, as the crypto world reels from fears that AI advances could help crack current encryption systems. Bitcoin, the biggest cryptocurrency by market value, was last up about four per cent at $48,300 in choppy trading after slumping over the weekend to $40,952.89, its lowest since January 2024. Ether was 4pc higher at $1,495. Crypto markets began to tank on Thursday after warnings from authorities ",
+            "url": "https://www.dawn.com/news/2049640/bitcoin-steadies-above-near-3-year-low-but-worries-over-ai-risks-persist",
+            "source": "Dawn Technology",
+            "category": "AI",
+            "published": "Mon, 07 Dec 2026 13:13:26 +0500",
+            "severity": "INFORMATIONAL",
+            "score": 41.51,
             "also_sources": []
           }
         ]

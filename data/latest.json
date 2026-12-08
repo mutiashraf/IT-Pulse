@@ -1,6 +1,50 @@
 {
-  "updated_utc": "2026-12-08T04:03:24.361482+00:00",
+  "updated_utc": "2026-12-08T15:22:37.182144+00:00",
   "alerts": [
+    {
+      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+      "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "category": "Cybersecurity",
+      "published": "Tue, 08 Dec 2026 10:01:11 -0500",
+      "severity": "CRITICAL",
+      "score": 140.74,
+      "also_sources": []
+    },
+    {
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+      "source": "BleepingComputer",
+      "category": "Cybersecurity",
+      "published": "Tue, 08 Dec 2026 06:35:20 -0500",
+      "severity": "CRITICAL",
+      "score": 129.31,
+      "also_sources": []
+    },
+    {
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+      "source": "BleepingComputer",
+      "category": "Cybersecurity",
+      "published": "Tue, 08 Dec 2026 03:38:40 -0500",
+      "severity": "HIGH",
+      "score": 76.37,
+      "also_sources": []
+    },
+    {
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server. \"Microsoft Exchange Server",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "source": "The Hacker News",
+      "category": "Cybersecurity",
+      "published": "Tue, 08 Dec 2026 11:40:57 +0530",
+      "severity": "CRITICAL",
+      "score": 123.91,
+      "also_sources": []
+    },
     {
       "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
       "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
@@ -1055,50 +1099,6 @@
       "published": "Fri, 20 Nov 2026 16:02:50 +0530",
       "severity": "CRITICAL",
       "score": 103.29,
-      "also_sources": []
-    },
-    {
-      "title": "NGINX vulnerabilities",
-      "summary": "CVSSv3 Score: 8.1 CVE-2026-123007 (high)This vulnerability affects NGINX OSS versions 1.31.0 - 1.31.8, 1.9.5 - 1.30.6. NGINX Plus 37.1.0 - 37.2.0.1, 37.0.0 - 37.0.7.1.CVE-2026-123633 (high)This vulnerability affects NGINX OSS versions 1.31.0 - 1.31.8, 1.19.7 - 1.30.6. NGINX Plus 37.1.0 - 37.1.1, 37.0.0 - 37.0.6.1.CVE-2026-121810 (high)This vulnerability affects NGINX OSS versions 1.31.0 - 1.31.8, 1.25.0 - 1.30.6. NGINX Plus 37.1.0 - 37.2.0.1, 37.0.0 - 37.0.7.1.CVE-2026-123634 (high)This vulnerab",
-      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-279",
-      "source": "Fortinet PSIRT",
-      "category": "Cybersecurity",
-      "published": "Fri, 20 Nov 2026 00:00:00 -0800",
-      "severity": "HIGH",
-      "score": 67.74,
-      "also_sources": []
-    },
-    {
-      "title": "China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data",
-      "summary": "The suspected China-nexus cyber espionage group known as Armory Castle (formerly UNC5221) has been attributed to the zero-day exploitation of a critical security flaw in VMware vCenter Server in early September 2026. The vulnerability, tracked as CVE-2026-123890 (CVSS score: 9.8), is a case of authentication bypass in the VMware Directory Service that could be exploited to gain unauthorized",
-      "url": "https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html",
-      "source": "The Hacker News",
-      "category": "Cybersecurity",
-      "published": "Fri, 20 Nov 2026 12:03:31 +0530",
-      "severity": "CRITICAL",
-      "score": 131.55,
-      "also_sources": []
-    },
-    {
-      "title": "New Unpatched Windows 0-Day FastUnlock Lets Someone Holding a Locked PC Run Programs on It",
-      "summary": "A newly disclosed unpatched zero-day technique called FastUnlock lets someone with physical access to a locked Windows computer start programs without signing in. Whoever uses it gets only a limited account, not administrator control of the machine. The method was posted yesterday by a researcher who uses the handles MSNightmare and Nightmare Eclipse, and the endpoint-security firm ThreatLocker",
-      "url": "https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html",
-      "source": "The Hacker News",
-      "category": "Cybersecurity",
-      "published": "Fri, 20 Nov 2026 11:00:01 +0530",
-      "severity": "CRITICAL",
-      "score": 138.49,
-      "also_sources": []
-    },
-    {
-      "title": "VMware patches vCenter zero-day exploited in attacks since September",
-      "summary": "Broadcom has released security updates to fix a critical VMware vCenter Server authentication bypass vulnerability that Chinese-linked hackers have exploited in zero-day attacks since September 2026. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/",
-      "source": "BleepingComputer",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 19:26:25 -0500",
-      "severity": "CRITICAL",
-      "score": 140.61,
       "also_sources": []
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-08T04:03:24.390277+00:00",
+  "generated_utc": "2026-12-08T15:22:37.230068+00:00",
   "latest_date": "2026-12-08",
   "available_dates": [
     "2026-12-08",
@@ -7043,10 +7043,76 @@
     },
     "2026-12-08": {
       "date": "2026-12-08",
-      "generated_utc": "2026-12-08T04:03:24.390269+00:00",
-      "story_count": 8,
-      "source_count": 5,
+      "generated_utc": "2026-12-08T15:22:37.230049+00:00",
+      "story_count": 11,
+      "source_count": 6,
       "stories": [
+        {
+          "title": "‘Slow internet’ from today as cable maintenance begins",
+          "summary": "ISLAMABAD: Trans­w­orld Associates (TWA) cu­­stomers may experience slo­wer internet speeds from Dec 8 to 19 due to repair and maintenance work on one of the company’s submarine internet cables. The company has info­r­med its customers that the maintenance work will be­­gin on Dec 8. To minimise the impact on connectivity, TWA has arranged ad­­ditional cap­acity and will closely monitor network performance throughout the repair period. “During this period, you may experience slow­­er int­­ernet ",
+          "url": "https://www.dawn.com/news/2049781/slow-internet-from-today-as-cable-maintenance-begins",
+          "source": "Dawn Technology",
+          "category": "Networking",
+          "published": "Tue, 08 Dec 2026 09:59:10 +0500",
+          "severity": "INFORMATIONAL",
+          "score": 45.61,
+          "also_sources": []
+        },
+        {
+          "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+          "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+          "source": "BleepingComputer",
+          "category": "Cybersecurity",
+          "published": "Tue, 08 Dec 2026 10:01:11 -0500",
+          "severity": "CRITICAL",
+          "score": 140.64,
+          "also_sources": []
+        },
+        {
+          "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server. \"Microsoft Exchange Server",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+          "source": "The Hacker News",
+          "category": "Cybersecurity",
+          "published": "Tue, 08 Dec 2026 11:40:57 +0530",
+          "severity": "CRITICAL",
+          "score": 123.81,
+          "also_sources": []
+        },
+        {
+          "title": "USN-9220-1: libsndfile vulnerabilities",
+          "summary": "It was discovered that libsndfile did not properly sanitize floating-point audio samples before passing them to the LAME MP3 encoder. An attacker could possibly use this issue to cause libsndfile to crash, resulting in a denial of service. This issue only affected Ubuntu 24.04 LTS, Ubuntu 26.04 LTS, and Ubuntu 26.10. (CVE-2024-50613) It was discovered that libsndfile did not properly release memory when initializing the MP3 encoder. An attacker could possibly use this issue to cause libsndfile t",
+          "url": "https://ubuntu.com/security/notices/USN-9220-1",
+          "source": "Ubuntu Security Notices",
+          "category": "Cybersecurity",
+          "published": "Tue, 08 Dec 2026 11:40:33 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 52.3,
+          "also_sources": []
+        },
+        {
+          "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+          "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+          "source": "BleepingComputer",
+          "category": "Cybersecurity",
+          "published": "Tue, 08 Dec 2026 06:35:20 -0500",
+          "severity": "CRITICAL",
+          "score": 129.21,
+          "also_sources": []
+        },
+        {
+          "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+          "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
+          "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+          "source": "The Hacker News",
+          "category": "Cybersecurity",
+          "published": "Tue, 08 Dec 2026 16:19:13 +0530",
+          "severity": "INFORMATIONAL",
+          "score": 51.44,
+          "also_sources": []
+        },
         {
           "title": "USN-9584-1: ICU vulnerability",
           "summary": "It was discovered that the genrb tool in ICU incorrectly handled fixed-size buffers when parsing certain resource bundle files, leading to a stack buffer overflow. An attacker could possibly use this issue to cause ICU to crash, resulting in a denial of service, or possibly execute arbitrary code. The default compiler options for affected releases should reduce the vulnerability to a denial of service. This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, and Ubuntu 20.0",
@@ -7055,40 +7121,7 @@
           "category": "Cybersecurity",
           "published": "Mon, 07 Dec 2026 19:47:56 +0000",
           "severity": "INFORMATIONAL",
-          "score": 47.74,
-          "also_sources": []
-        },
-        {
-          "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-          "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-          "source": "BleepingComputer",
-          "category": "Cybersecurity",
-          "published": "Mon, 07 Dec 2026 17:32:02 -0500",
-          "severity": "INFORMATIONAL",
-          "score": 42.48,
-          "also_sources": []
-        },
-        {
-          "title": "USN-9723-1: Git LFS vulnerabilities",
-          "summary": "It was discovered that Git LFS incorrectly parsed certain Git configuration values defined for a submodule. A malicious repository could possibly use this issue to execute arbitrary commands or binaries while fetching or adding objects. (CVE-2026-105802) It was discovered that Git LFS incorrectly filtered the options permitted in a repository .lfsconfig file. A malicious repository could possibly use this issue to execute arbitrary commands or binaries while fetching objects. (CVE-2026-105803) I",
-          "url": "https://ubuntu.com/security/notices/USN-9723-1",
-          "source": "Ubuntu Security Notices",
-          "category": "Cybersecurity",
-          "published": "Mon, 07 Dec 2026 22:45:46 +0000",
-          "severity": "INFORMATIONAL",
-          "score": 42.71,
-          "also_sources": []
-        },
-        {
-          "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-          "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-          "source": "BleepingComputer",
-          "category": "Cybersecurity",
-          "published": "Mon, 07 Dec 2026 17:15:18 -0500",
-          "severity": "INFORMATIONAL",
-          "score": 42.2,
+          "score": 36.42,
           "also_sources": []
         },
         {
@@ -7099,7 +7132,7 @@
           "category": "Cloud",
           "published": "Mon, 07 Dec 2026 23:00:00 +0000",
           "severity": "INFORMATIONAL",
-          "score": 42.94,
+          "score": 31.62,
           "also_sources": []
         },
         {
@@ -7110,7 +7143,7 @@
           "category": "Cloud",
           "published": "Mon, 07 Dec 2026 22:21:00 GMT",
           "severity": "INFORMATIONAL",
-          "score": 42.29,
+          "score": 30.97,
           "also_sources": []
         },
         {
@@ -7121,23 +7154,91 @@
           "category": "Cloud",
           "published": "Mon, 07 Dec 2026 20:00:00 GMT",
           "severity": "INFORMATIONAL",
-          "score": 39.94,
+          "score": 28.62,
           "also_sources": []
         },
         {
-          "title": "Cyberattacks hit global companies from factory floors to IPO",
-          "summary": "TOKYO: Cyberattacks disrupted businesses across the world on Monday, forcing a South Korean battery maker to halt production, a Japanese software firm to scrap its listing plans and a South African logistics operator to suspend port operations. The incidents underscore how cyberattacks are increasingly moving beyond data theft and unauthorised access to corporate systems, disrupting manufacturing, financial services and fundraising plans. Companies have been forced to spend more time and money r",
-          "url": "https://www.dawn.com/news/2049802/cyberattacks-hit-global-companies-from-factory-floors-to-ipo",
+          "title": "Bank of Khyber suspends digital banking services after cyber attack",
+          "summary": "PESHAWAR: The Bank of Khyber (BOK) on Monday suspended digital banking services after a cyber attack on its systems. “The bank’s security systems detected malicious activity and immediate steps were taken to contain it,” said a statement issued here. It said that the bank had strong security controls in place. “The bank’s technical teams are working with the relevant authorities to restore all services safely and as soon as possible,” it added. Earlier, in a statement posted on social media, the",
+          "url": "https://www.dawn.com/news/2049731/bank-of-khyber-suspends-digital-banking-services-after-cyber-attack",
           "source": "Dawn Technology",
-          "category": "Technology",
-          "published": "Tue, 08 Dec 2026 08:46:08 +0500",
+          "category": "Productivity",
+          "published": "Tue, 08 Dec 2026 10:38:56 +0500",
           "severity": "INFORMATIONAL",
-          "score": 55.71,
+          "score": 38.27,
           "also_sources": []
         }
       ],
       "sections": {
+        "Networking": [
+          {
+            "title": "‘Slow internet’ from today as cable maintenance begins",
+            "summary": "ISLAMABAD: Trans­w­orld Associates (TWA) cu­­stomers may experience slo­wer internet speeds from Dec 8 to 19 due to repair and maintenance work on one of the company’s submarine internet cables. The company has info­r­med its customers that the maintenance work will be­­gin on Dec 8. To minimise the impact on connectivity, TWA has arranged ad­­ditional cap­acity and will closely monitor network performance throughout the repair period. “During this period, you may experience slow­­er int­­ernet ",
+            "url": "https://www.dawn.com/news/2049781/slow-internet-from-today-as-cable-maintenance-begins",
+            "source": "Dawn Technology",
+            "category": "Networking",
+            "published": "Tue, 08 Dec 2026 09:59:10 +0500",
+            "severity": "INFORMATIONAL",
+            "score": 45.61,
+            "also_sources": []
+          }
+        ],
         "Cybersecurity": [
+          {
+            "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+            "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+            "source": "BleepingComputer",
+            "category": "Cybersecurity",
+            "published": "Tue, 08 Dec 2026 10:01:11 -0500",
+            "severity": "CRITICAL",
+            "score": 140.64,
+            "also_sources": []
+          },
+          {
+            "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+            "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server. \"Microsoft Exchange Server",
+            "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+            "source": "The Hacker News",
+            "category": "Cybersecurity",
+            "published": "Tue, 08 Dec 2026 11:40:57 +0530",
+            "severity": "CRITICAL",
+            "score": 123.81,
+            "also_sources": []
+          },
+          {
+            "title": "USN-9220-1: libsndfile vulnerabilities",
+            "summary": "It was discovered that libsndfile did not properly sanitize floating-point audio samples before passing them to the LAME MP3 encoder. An attacker could possibly use this issue to cause libsndfile to crash, resulting in a denial of service. This issue only affected Ubuntu 24.04 LTS, Ubuntu 26.04 LTS, and Ubuntu 26.10. (CVE-2024-50613) It was discovered that libsndfile did not properly release memory when initializing the MP3 encoder. An attacker could possibly use this issue to cause libsndfile t",
+            "url": "https://ubuntu.com/security/notices/USN-9220-1",
+            "source": "Ubuntu Security Notices",
+            "category": "Cybersecurity",
+            "published": "Tue, 08 Dec 2026 11:40:33 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 52.3,
+            "also_sources": []
+          },
+          {
+            "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+            "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+            "source": "BleepingComputer",
+            "category": "Cybersecurity",
+            "published": "Tue, 08 Dec 2026 06:35:20 -0500",
+            "severity": "CRITICAL",
+            "score": 129.21,
+            "also_sources": []
+          },
+          {
+            "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+            "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
+            "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+            "source": "The Hacker News",
+            "category": "Cybersecurity",
+            "published": "Tue, 08 Dec 2026 16:19:13 +0530",
+            "severity": "INFORMATIONAL",
+            "score": 51.44,
+            "also_sources": []
+          },
           {
             "title": "USN-9584-1: ICU vulnerability",
             "summary": "It was discovered that the genrb tool in ICU incorrectly handled fixed-size buffers when parsing certain resource bundle files, leading to a stack buffer overflow. An attacker could possibly use this issue to cause ICU to crash, resulting in a denial of service, or possibly execute arbitrary code. The default compiler options for affected releases should reduce the vulnerability to a denial of service. This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, and Ubuntu 20.0",
@@ -7146,40 +7247,7 @@
             "category": "Cybersecurity",
             "published": "Mon, 07 Dec 2026 19:47:56 +0000",
             "severity": "INFORMATIONAL",
-            "score": 47.74,
-            "also_sources": []
-          },
-          {
-            "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-            "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
-            "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-            "source": "BleepingComputer",
-            "category": "Cybersecurity",
-            "published": "Mon, 07 Dec 2026 17:32:02 -0500",
-            "severity": "INFORMATIONAL",
-            "score": 42.48,
-            "also_sources": []
-          },
-          {
-            "title": "USN-9723-1: Git LFS vulnerabilities",
-            "summary": "It was discovered that Git LFS incorrectly parsed certain Git configuration values defined for a submodule. A malicious repository could possibly use this issue to execute arbitrary commands or binaries while fetching or adding objects. (CVE-2026-105802) It was discovered that Git LFS incorrectly filtered the options permitted in a repository .lfsconfig file. A malicious repository could possibly use this issue to execute arbitrary commands or binaries while fetching objects. (CVE-2026-105803) I",
-            "url": "https://ubuntu.com/security/notices/USN-9723-1",
-            "source": "Ubuntu Security Notices",
-            "category": "Cybersecurity",
-            "published": "Mon, 07 Dec 2026 22:45:46 +0000",
-            "severity": "INFORMATIONAL",
-            "score": 42.71,
-            "also_sources": []
-          },
-          {
-            "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-            "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
-            "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-            "source": "BleepingComputer",
-            "category": "Cybersecurity",
-            "published": "Mon, 07 Dec 2026 17:15:18 -0500",
-            "severity": "INFORMATIONAL",
-            "score": 42.2,
+            "score": 36.42,
             "also_sources": []
           }
         ],
@@ -7192,7 +7260,7 @@
             "category": "Cloud",
             "published": "Mon, 07 Dec 2026 23:00:00 +0000",
             "severity": "INFORMATIONAL",
-            "score": 42.94,
+            "score": 31.62,
             "also_sources": []
           },
           {
@@ -7203,7 +7271,7 @@
             "category": "Cloud",
             "published": "Mon, 07 Dec 2026 22:21:00 GMT",
             "severity": "INFORMATIONAL",
-            "score": 42.29,
+            "score": 30.97,
             "also_sources": []
           },
           {
@@ -7214,20 +7282,20 @@
             "category": "Cloud",
             "published": "Mon, 07 Dec 2026 20:00:00 GMT",
             "severity": "INFORMATIONAL",
-            "score": 39.94,
+            "score": 28.62,
             "also_sources": []
           }
         ],
-        "Technology": [
+        "Productivity": [
           {
-            "title": "Cyberattacks hit global companies from factory floors to IPO",
-            "summary": "TOKYO: Cyberattacks disrupted businesses across the world on Monday, forcing a South Korean battery maker to halt production, a Japanese software firm to scrap its listing plans and a South African logistics operator to suspend port operations. The incidents underscore how cyberattacks are increasingly moving beyond data theft and unauthorised access to corporate systems, disrupting manufacturing, financial services and fundraising plans. Companies have been forced to spend more time and money r",
-            "url": "https://www.dawn.com/news/2049802/cyberattacks-hit-global-companies-from-factory-floors-to-ipo",
+            "title": "Bank of Khyber suspends digital banking services after cyber attack",
+            "summary": "PESHAWAR: The Bank of Khyber (BOK) on Monday suspended digital banking services after a cyber attack on its systems. “The bank’s security systems detected malicious activity and immediate steps were taken to contain it,” said a statement issued here. It said that the bank had strong security controls in place. “The bank’s technical teams are working with the relevant authorities to restore all services safely and as soon as possible,” it added. Earlier, in a statement posted on social media, the",
+            "url": "https://www.dawn.com/news/2049731/bank-of-khyber-suspends-digital-banking-services-after-cyber-attack",
             "source": "Dawn Technology",
-            "category": "Technology",
-            "published": "Tue, 08 Dec 2026 08:46:08 +0500",
+            "category": "Productivity",
+            "published": "Tue, 08 Dec 2026 10:38:56 +0500",
             "severity": "INFORMATIONAL",
-            "score": 55.71,
+            "score": 38.27,
             "also_sources": []
           }
         ]

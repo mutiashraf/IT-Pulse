@@ -1,7 +1,8 @@
 {
-  "generated_utc": "2026-12-07T14:42:57.837046+00:00",
-  "latest_date": "2026-12-07",
+  "generated_utc": "2026-12-08T03:10:33.256467+00:00",
+  "latest_date": "2026-12-08",
   "available_dates": [
+    "2026-12-08",
     "2026-12-07",
     "2026-12-06",
     "2026-12-05",
@@ -7034,6 +7035,175 @@
             "published": "Mon, 07 Dec 2026 13:13:26 +0500",
             "severity": "INFORMATIONAL",
             "score": 41.51,
+            "also_sources": []
+          }
+        ]
+      },
+      "source_failures": []
+    },
+    "2026-12-08": {
+      "date": "2026-12-08",
+      "generated_utc": "2026-12-08T03:10:33.256457+00:00",
+      "story_count": 7,
+      "source_count": 4,
+      "stories": [
+        {
+          "title": "USN-9584-1: ICU vulnerability",
+          "summary": "It was discovered that the genrb tool in ICU incorrectly handled fixed-size buffers when parsing certain resource bundle files, leading to a stack buffer overflow. An attacker could possibly use this issue to cause ICU to crash, resulting in a denial of service, or possibly execute arbitrary code. The default compiler options for affected releases should reduce the vulnerability to a denial of service. This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, and Ubuntu 20.0",
+          "url": "https://ubuntu.com/security/notices/USN-9584-1",
+          "source": "Ubuntu Security Notices",
+          "category": "Cybersecurity",
+          "published": "Mon, 07 Dec 2026 19:47:56 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 48.62,
+          "also_sources": []
+        },
+        {
+          "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+          "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+          "source": "BleepingComputer",
+          "category": "Cybersecurity",
+          "published": "Mon, 07 Dec 2026 17:32:02 -0500",
+          "severity": "INFORMATIONAL",
+          "score": 43.36,
+          "also_sources": []
+        },
+        {
+          "title": "USN-9723-1: Git LFS vulnerabilities",
+          "summary": "It was discovered that Git LFS incorrectly parsed certain Git configuration values defined for a submodule. A malicious repository could possibly use this issue to execute arbitrary commands or binaries while fetching or adding objects. (CVE-2026-105802) It was discovered that Git LFS incorrectly filtered the options permitted in a repository .lfsconfig file. A malicious repository could possibly use this issue to execute arbitrary commands or binaries while fetching objects. (CVE-2026-105803) I",
+          "url": "https://ubuntu.com/security/notices/USN-9723-1",
+          "source": "Ubuntu Security Notices",
+          "category": "Cybersecurity",
+          "published": "Mon, 07 Dec 2026 22:45:46 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 43.59,
+          "also_sources": []
+        },
+        {
+          "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+          "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+          "source": "BleepingComputer",
+          "category": "Cybersecurity",
+          "published": "Mon, 07 Dec 2026 17:15:18 -0500",
+          "severity": "INFORMATIONAL",
+          "score": 43.08,
+          "also_sources": []
+        },
+        {
+          "title": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud",
+          "summary": "Since launching Gemini 4 Hydrogen and Gemini 4 Neon on Google Cloud, forward-looking enterprises are moving fast to bring agents to production, with launch volume more than doubling what we saw for Gemini 3 Pro. 1 Today, we’ll share how you can make the most out of Hydrogen and Neon by showing real-world examples of how customers are already putting these models to work. Four ways customers are using Hydrogen and Neon 1. Running multi-step agents Enterprise agents have to plan across multiple st",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/",
+          "source": "Google Cloud Blog",
+          "category": "Cloud",
+          "published": "Mon, 07 Dec 2026 23:00:00 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 43.82,
+          "also_sources": []
+        },
+        {
+          "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
+          "summary": "Amazon Managed Streaming for Apache Kafka ( Amazon MSK ) now supports the DeleteRecords API on Express brokers. DeleteRecords API allows applications to delete records before a specified offset in a topic partition. This allows customers to reduce storage costs by removing data that has been consumed by downstream applications. MSK Express Brokers are designed to deliver up to 3x more throughput per broker, scale up to 20x faster, and reduce recovery time by 90% compared to Standard Brokers runn",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
+          "source": "AWS What's New",
+          "category": "Cloud",
+          "published": "Mon, 07 Dec 2026 22:21:00 GMT",
+          "severity": "INFORMATIONAL",
+          "score": 43.17,
+          "also_sources": []
+        },
+        {
+          "title": "AWS Direct Connect announces new location near Columbus, Ohio",
+          "summary": "Today, AWS announced a new AWS Direct Connect location at the Edged data center near Columbus, Ohio. This is the second Direct Connect location in Ohio. From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regions, and AWS Local Zones. The site offers dedicated 10 Gbps and 100 Gbps connections, with MACsec encryption available. Direct Connect lets you establish a private, physical network connection between AWS ",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/",
+          "source": "AWS What's New",
+          "category": "Cloud",
+          "published": "Mon, 07 Dec 2026 20:00:00 GMT",
+          "severity": "INFORMATIONAL",
+          "score": 40.82,
+          "also_sources": []
+        }
+      ],
+      "sections": {
+        "Cybersecurity": [
+          {
+            "title": "USN-9584-1: ICU vulnerability",
+            "summary": "It was discovered that the genrb tool in ICU incorrectly handled fixed-size buffers when parsing certain resource bundle files, leading to a stack buffer overflow. An attacker could possibly use this issue to cause ICU to crash, resulting in a denial of service, or possibly execute arbitrary code. The default compiler options for affected releases should reduce the vulnerability to a denial of service. This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, and Ubuntu 20.0",
+            "url": "https://ubuntu.com/security/notices/USN-9584-1",
+            "source": "Ubuntu Security Notices",
+            "category": "Cybersecurity",
+            "published": "Mon, 07 Dec 2026 19:47:56 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 48.62,
+            "also_sources": []
+          },
+          {
+            "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+            "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+            "source": "BleepingComputer",
+            "category": "Cybersecurity",
+            "published": "Mon, 07 Dec 2026 17:32:02 -0500",
+            "severity": "INFORMATIONAL",
+            "score": 43.36,
+            "also_sources": []
+          },
+          {
+            "title": "USN-9723-1: Git LFS vulnerabilities",
+            "summary": "It was discovered that Git LFS incorrectly parsed certain Git configuration values defined for a submodule. A malicious repository could possibly use this issue to execute arbitrary commands or binaries while fetching or adding objects. (CVE-2026-105802) It was discovered that Git LFS incorrectly filtered the options permitted in a repository .lfsconfig file. A malicious repository could possibly use this issue to execute arbitrary commands or binaries while fetching objects. (CVE-2026-105803) I",
+            "url": "https://ubuntu.com/security/notices/USN-9723-1",
+            "source": "Ubuntu Security Notices",
+            "category": "Cybersecurity",
+            "published": "Mon, 07 Dec 2026 22:45:46 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 43.59,
+            "also_sources": []
+          },
+          {
+            "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+            "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+            "source": "BleepingComputer",
+            "category": "Cybersecurity",
+            "published": "Mon, 07 Dec 2026 17:15:18 -0500",
+            "severity": "INFORMATIONAL",
+            "score": 43.08,
+            "also_sources": []
+          }
+        ],
+        "Cloud": [
+          {
+            "title": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud",
+            "summary": "Since launching Gemini 4 Hydrogen and Gemini 4 Neon on Google Cloud, forward-looking enterprises are moving fast to bring agents to production, with launch volume more than doubling what we saw for Gemini 3 Pro. 1 Today, we’ll share how you can make the most out of Hydrogen and Neon by showing real-world examples of how customers are already putting these models to work. Four ways customers are using Hydrogen and Neon 1. Running multi-step agents Enterprise agents have to plan across multiple st",
+            "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/",
+            "source": "Google Cloud Blog",
+            "category": "Cloud",
+            "published": "Mon, 07 Dec 2026 23:00:00 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 43.82,
+            "also_sources": []
+          },
+          {
+            "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
+            "summary": "Amazon Managed Streaming for Apache Kafka ( Amazon MSK ) now supports the DeleteRecords API on Express brokers. DeleteRecords API allows applications to delete records before a specified offset in a topic partition. This allows customers to reduce storage costs by removing data that has been consumed by downstream applications. MSK Express Brokers are designed to deliver up to 3x more throughput per broker, scale up to 20x faster, and reduce recovery time by 90% compared to Standard Brokers runn",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
+            "source": "AWS What's New",
+            "category": "Cloud",
+            "published": "Mon, 07 Dec 2026 22:21:00 GMT",
+            "severity": "INFORMATIONAL",
+            "score": 43.17,
+            "also_sources": []
+          },
+          {
+            "title": "AWS Direct Connect announces new location near Columbus, Ohio",
+            "summary": "Today, AWS announced a new AWS Direct Connect location at the Edged data center near Columbus, Ohio. This is the second Direct Connect location in Ohio. From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regions, and AWS Local Zones. The site offers dedicated 10 Gbps and 100 Gbps connections, with MACsec encryption available. Direct Connect lets you establish a private, physical network connection between AWS ",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/",
+            "source": "AWS What's New",
+            "category": "Cloud",
+            "published": "Mon, 07 Dec 2026 20:00:00 GMT",
+            "severity": "INFORMATIONAL",
+            "score": 40.82,
             "also_sources": []
           }
         ]

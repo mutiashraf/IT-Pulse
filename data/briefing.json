@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-08T03:10:33.256467+00:00",
+  "generated_utc": "2026-12-08T04:03:24.390277+00:00",
   "latest_date": "2026-12-08",
   "available_dates": [
     "2026-12-08",
@@ -7043,9 +7043,9 @@
     },
     "2026-12-08": {
       "date": "2026-12-08",
-      "generated_utc": "2026-12-08T03:10:33.256457+00:00",
-      "story_count": 7,
-      "source_count": 4,
+      "generated_utc": "2026-12-08T04:03:24.390269+00:00",
+      "story_count": 8,
+      "source_count": 5,
       "stories": [
         {
           "title": "USN-9584-1: ICU vulnerability",
@@ -7055,7 +7055,7 @@
           "category": "Cybersecurity",
           "published": "Mon, 07 Dec 2026 19:47:56 +0000",
           "severity": "INFORMATIONAL",
-          "score": 48.62,
+          "score": 47.74,
           "also_sources": []
         },
         {
@@ -7066,7 +7066,7 @@
           "category": "Cybersecurity",
           "published": "Mon, 07 Dec 2026 17:32:02 -0500",
           "severity": "INFORMATIONAL",
-          "score": 43.36,
+          "score": 42.48,
           "also_sources": []
         },
         {
@@ -7077,7 +7077,7 @@
           "category": "Cybersecurity",
           "published": "Mon, 07 Dec 2026 22:45:46 +0000",
           "severity": "INFORMATIONAL",
-          "score": 43.59,
+          "score": 42.71,
           "also_sources": []
         },
         {
@@ -7088,7 +7088,7 @@
           "category": "Cybersecurity",
           "published": "Mon, 07 Dec 2026 17:15:18 -0500",
           "severity": "INFORMATIONAL",
-          "score": 43.08,
+          "score": 42.2,
           "also_sources": []
         },
         {
@@ -7099,7 +7099,7 @@
           "category": "Cloud",
           "published": "Mon, 07 Dec 2026 23:00:00 +0000",
           "severity": "INFORMATIONAL",
-          "score": 43.82,
+          "score": 42.94,
           "also_sources": []
         },
         {
@@ -7110,7 +7110,7 @@
           "category": "Cloud",
           "published": "Mon, 07 Dec 2026 22:21:00 GMT",
           "severity": "INFORMATIONAL",
-          "score": 43.17,
+          "score": 42.29,
           "also_sources": []
         },
         {
@@ -7121,7 +7121,18 @@
           "category": "Cloud",
           "published": "Mon, 07 Dec 2026 20:00:00 GMT",
           "severity": "INFORMATIONAL",
-          "score": 40.82,
+          "score": 39.94,
+          "also_sources": []
+        },
+        {
+          "title": "Cyberattacks hit global companies from factory floors to IPO",
+          "summary": "TOKYO: Cyberattacks disrupted businesses across the world on Monday, forcing a South Korean battery maker to halt production, a Japanese software firm to scrap its listing plans and a South African logistics operator to suspend port operations. The incidents underscore how cyberattacks are increasingly moving beyond data theft and unauthorised access to corporate systems, disrupting manufacturing, financial services and fundraising plans. Companies have been forced to spend more time and money r",
+          "url": "https://www.dawn.com/news/2049802/cyberattacks-hit-global-companies-from-factory-floors-to-ipo",
+          "source": "Dawn Technology",
+          "category": "Technology",
+          "published": "Tue, 08 Dec 2026 08:46:08 +0500",
+          "severity": "INFORMATIONAL",
+          "score": 55.71,
           "also_sources": []
         }
       ],
@@ -7135,7 +7146,7 @@
             "category": "Cybersecurity",
             "published": "Mon, 07 Dec 2026 19:47:56 +0000",
             "severity": "INFORMATIONAL",
-            "score": 48.62,
+            "score": 47.74,
             "also_sources": []
           },
           {
@@ -7146,7 +7157,7 @@
             "category": "Cybersecurity",
             "published": "Mon, 07 Dec 2026 17:32:02 -0500",
             "severity": "INFORMATIONAL",
-            "score": 43.36,
+            "score": 42.48,
             "also_sources": []
           },
           {
@@ -7157,7 +7168,7 @@
             "category": "Cybersecurity",
             "published": "Mon, 07 Dec 2026 22:45:46 +0000",
             "severity": "INFORMATIONAL",
-            "score": 43.59,
+            "score": 42.71,
             "also_sources": []
           },
           {
@@ -7168,7 +7179,7 @@
             "category": "Cybersecurity",
             "published": "Mon, 07 Dec 2026 17:15:18 -0500",
             "severity": "INFORMATIONAL",
-            "score": 43.08,
+            "score": 42.2,
             "also_sources": []
           }
         ],
@@ -7181,7 +7192,7 @@
             "category": "Cloud",
             "published": "Mon, 07 Dec 2026 23:00:00 +0000",
             "severity": "INFORMATIONAL",
-            "score": 43.82,
+            "score": 42.94,
             "also_sources": []
           },
           {
@@ -7192,7 +7203,7 @@
             "category": "Cloud",
             "published": "Mon, 07 Dec 2026 22:21:00 GMT",
             "severity": "INFORMATIONAL",
-            "score": 43.17,
+            "score": 42.29,
             "also_sources": []
           },
           {
@@ -7203,7 +7214,20 @@
             "category": "Cloud",
             "published": "Mon, 07 Dec 2026 20:00:00 GMT",
             "severity": "INFORMATIONAL",
-            "score": 40.82,
+            "score": 39.94,
+            "also_sources": []
+          }
+        ],
+        "Technology": [
+          {
+            "title": "Cyberattacks hit global companies from factory floors to IPO",
+            "summary": "TOKYO: Cyberattacks disrupted businesses across the world on Monday, forcing a South Korean battery maker to halt production, a Japanese software firm to scrap its listing plans and a South African logistics operator to suspend port operations. The incidents underscore how cyberattacks are increasingly moving beyond data theft and unauthorised access to corporate systems, disrupting manufacturing, financial services and fundraising plans. Companies have been forced to spend more time and money r",
+            "url": "https://www.dawn.com/news/2049802/cyberattacks-hit-global-companies-from-factory-floors-to-ipo",
+            "source": "Dawn Technology",
+            "category": "Technology",
+            "published": "Tue, 08 Dec 2026 08:46:08 +0500",
+            "severity": "INFORMATIONAL",
+            "score": 55.71,
             "also_sources": []
           }
         ]

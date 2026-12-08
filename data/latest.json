@@ -1,6 +1,39 @@
 {
-  "updated_utc": "2026-12-07T14:42:57.805809+00:00",
+  "updated_utc": "2026-12-08T04:03:24.361482+00:00",
   "alerts": [
+    {
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
+      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "source": "The Hacker News",
+      "category": "Cybersecurity",
+      "published": "Mon, 07 Dec 2026 18:26:26 +0530",
+      "severity": "CRITICAL",
+      "score": 100.97,
+      "also_sources": []
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk est",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "CISA Advisories",
+      "category": "Cybersecurity",
+      "published": "Mon, 07 Dec 26 12:00:00 +0000",
+      "severity": "CRITICAL",
+      "score": 125.03,
+      "also_sources": []
+    },
+    {
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "Cybersecurity",
+      "published": "Mon, 07 Dec 2026 04:34:17 -0500",
+      "severity": "HIGH",
+      "score": 64.6,
+      "also_sources": []
+    },
     {
       "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
       "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
@@ -1066,39 +1099,6 @@
       "published": "Thu, 19 Nov 2026 19:26:25 -0500",
       "severity": "CRITICAL",
       "score": 140.61,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-114938 Portfolio Status: Impact of Java Vulnerability (CVE-2026-114938) on Palo Alto Networks Products (Severity: CRITICAL)",
-      "summary": "",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-114938",
-      "source": "Palo Alto Security Advisories",
-      "category": "Cybersecurity",
-      "published": "2026-11-19T23:00:00.000Z",
-      "severity": "HIGH",
-      "score": 81.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-105584 Windows Inventory Backup Information Disclosure Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105584",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-95874 Xbox Gaming Services Elevation of Privilege Vulnerability",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-95874",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Thu, 19 Nov 2026 08:00:00 -0800",
-      "severity": "HIGH",
-      "score": 74.17,
       "also_sources": []
     }
   ],

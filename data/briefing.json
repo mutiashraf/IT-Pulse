@@ -1,7 +1,8 @@
 {
-  "generated_utc": "2026-12-09T00:18:45.133837+00:00",
-  "latest_date": "2026-12-09",
+  "generated_utc": "2026-12-10T20:40:39.727139+00:00",
+  "latest_date": "2026-12-11",
   "available_dates": [
+    "2026-12-11",
     "2026-12-09",
     "2026-12-08",
     "2026-12-07",
@@ -7560,6 +7561,197 @@
             "published": "Tue, 08 Dec 2026 19:31:32 +0000",
             "severity": "INFORMATIONAL",
             "score": 43.21,
+            "also_sources": []
+          }
+        ]
+      },
+      "source_failures": []
+    },
+    "2026-12-11": {
+      "date": "2026-12-11",
+      "generated_utc": "2026-12-10T20:40:39.727127+00:00",
+      "story_count": 8,
+      "source_count": 5,
+      "stories": [
+        {
+          "title": "HKG (Hong Kong) on 2026-12-11",
+          "summary": "Dec 4 , 17:28 UTC Scheduled - We will be performing scheduled maintenance in HKG (Hong Kong) datacenter on 2026-12-11 between 18:00 and 22:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network in",
+          "url": "https://www.cloudflarestatus.com/incidents/2wldzqx6yv6r",
+          "source": "Cloudflare Status",
+          "category": "Networking",
+          "published": "Fri, 11 Dec 2026 18:00:00 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 56.0,
+          "also_sources": []
+        },
+        {
+          "title": "SIN (Singapore) on 2026-12-11",
+          "summary": "Dec 4 , 17:28 UTC Scheduled - We will be performing scheduled maintenance in SIN (Singapore) datacenter on 2026-12-11 between 18:00 and 22:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network in",
+          "url": "https://www.cloudflarestatus.com/incidents/6mt7zlyxf8vf",
+          "source": "Cloudflare Status",
+          "category": "Networking",
+          "published": "Fri, 11 Dec 2026 18:00:00 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 56.0,
+          "also_sources": []
+        },
+        {
+          "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+          "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+          "source": "BleepingComputer",
+          "category": "Cybersecurity",
+          "published": "Thu, 10 Dec 2026 15:18:19 -0500",
+          "severity": "CRITICAL",
+          "score": 140.63,
+          "also_sources": []
+        },
+        {
+          "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+          "summary": "",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+          "source": "Palo Alto Security Advisories",
+          "category": "Cybersecurity",
+          "published": "2026-12-10T20:20:00.000Z",
+          "severity": "HIGH",
+          "score": 82.66,
+          "also_sources": []
+        },
+        {
+          "title": "Cisco Advance Notification for Publication of December 16, 2026, Security Advisories",
+          "summary": "On December 16, 2026, the Cisco Product Security Incident Response Team (PSIRT) will publish advisories to disclose security vulnerability information along with fixed software releases for the following Cisco products: Secure Firewall Adaptive Security Appliance (ASA) Software Secure Firewall Threat Defense (FTD) Software To remediate vulnerabilities to be disclosed on December 16, 2026, Cisco strongly recommends that customers upgrade to the fixed software indicated in the advisories. For more",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20December%2016,%202026,%20Security%20Advisories%26vs_k=1",
+          "source": "Cisco Security Advisories",
+          "category": "Cybersecurity",
+          "published": "2026-12-10 19:15:00.0",
+          "severity": "INFORMATIONAL",
+          "score": 54.57,
+          "also_sources": []
+        },
+        {
+          "title": "USN-9753-2: CUPS regression",
+          "summary": "USN-9753-1 fixed vulnerabilities in CUPS. Unfortunately, the additional validation of IPP responses in the CUPS library introduced a regression that caused applications to stop listing local printers when any printer had an invalid attribute value, such as a location that contained invalid characters. This update reverts that validation until a complete fix is available. We apologize for the inconvenience. Original advisory details: Ariel Silver discovered that CUPS incorrectly handled username ",
+          "url": "https://ubuntu.com/security/notices/USN-9753-2",
+          "source": "Ubuntu Security Notices",
+          "category": "Cybersecurity",
+          "published": "Thu, 10 Dec 2026 19:37:44 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 46.95,
+          "also_sources": []
+        },
+        {
+          "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+          "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+          "source": "BleepingComputer",
+          "category": "Cybersecurity",
+          "published": "Thu, 10 Dec 2026 14:39:59 -0500",
+          "severity": "INFORMATIONAL",
+          "score": 46.99,
+          "also_sources": []
+        },
+        {
+          "title": "USN-9785-1: Mbed TLS vulnerabilities",
+          "summary": "Younghyo Cho, Jaehun Lee, Bhabani Sankar Das, Shuaigangran Yue, Han Qiu, and Giovanni Mancino discovered that Mbed TLS did not enforce the client authentication policy of a virtual host when resuming a session that was established with a different virtual host. A remote attacker could possibly use this issue to bypass client certificate authentication. Server applications that share session caches or session ticket keys between virtual hosts with different client authentication policies must be ",
+          "url": "https://ubuntu.com/security/notices/USN-9785-1",
+          "source": "Ubuntu Security Notices",
+          "category": "Cybersecurity",
+          "published": "Thu, 10 Dec 2026 19:23:09 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 46.71,
+          "also_sources": []
+        }
+      ],
+      "sections": {
+        "Networking": [
+          {
+            "title": "HKG (Hong Kong) on 2026-12-11",
+            "summary": "Dec 4 , 17:28 UTC Scheduled - We will be performing scheduled maintenance in HKG (Hong Kong) datacenter on 2026-12-11 between 18:00 and 22:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network in",
+            "url": "https://www.cloudflarestatus.com/incidents/2wldzqx6yv6r",
+            "source": "Cloudflare Status",
+            "category": "Networking",
+            "published": "Fri, 11 Dec 2026 18:00:00 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 56.0,
+            "also_sources": []
+          },
+          {
+            "title": "SIN (Singapore) on 2026-12-11",
+            "summary": "Dec 4 , 17:28 UTC Scheduled - We will be performing scheduled maintenance in SIN (Singapore) datacenter on 2026-12-11 between 18:00 and 22:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network in",
+            "url": "https://www.cloudflarestatus.com/incidents/6mt7zlyxf8vf",
+            "source": "Cloudflare Status",
+            "category": "Networking",
+            "published": "Fri, 11 Dec 2026 18:00:00 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 56.0,
+            "also_sources": []
+          }
+        ],
+        "Cybersecurity": [
+          {
+            "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+            "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+            "source": "BleepingComputer",
+            "category": "Cybersecurity",
+            "published": "Thu, 10 Dec 2026 15:18:19 -0500",
+            "severity": "CRITICAL",
+            "score": 140.63,
+            "also_sources": []
+          },
+          {
+            "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+            "summary": "",
+            "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+            "source": "Palo Alto Security Advisories",
+            "category": "Cybersecurity",
+            "published": "2026-12-10T20:20:00.000Z",
+            "severity": "HIGH",
+            "score": 82.66,
+            "also_sources": []
+          },
+          {
+            "title": "Cisco Advance Notification for Publication of December 16, 2026, Security Advisories",
+            "summary": "On December 16, 2026, the Cisco Product Security Incident Response Team (PSIRT) will publish advisories to disclose security vulnerability information along with fixed software releases for the following Cisco products: Secure Firewall Adaptive Security Appliance (ASA) Software Secure Firewall Threat Defense (FTD) Software To remediate vulnerabilities to be disclosed on December 16, 2026, Cisco strongly recommends that customers upgrade to the fixed software indicated in the advisories. For more",
+            "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20December%2016,%202026,%20Security%20Advisories%26vs_k=1",
+            "source": "Cisco Security Advisories",
+            "category": "Cybersecurity",
+            "published": "2026-12-10 19:15:00.0",
+            "severity": "INFORMATIONAL",
+            "score": 54.57,
+            "also_sources": []
+          },
+          {
+            "title": "USN-9753-2: CUPS regression",
+            "summary": "USN-9753-1 fixed vulnerabilities in CUPS. Unfortunately, the additional validation of IPP responses in the CUPS library introduced a regression that caused applications to stop listing local printers when any printer had an invalid attribute value, such as a location that contained invalid characters. This update reverts that validation until a complete fix is available. We apologize for the inconvenience. Original advisory details: Ariel Silver discovered that CUPS incorrectly handled username ",
+            "url": "https://ubuntu.com/security/notices/USN-9753-2",
+            "source": "Ubuntu Security Notices",
+            "category": "Cybersecurity",
+            "published": "Thu, 10 Dec 2026 19:37:44 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 46.95,
+            "also_sources": []
+          },
+          {
+            "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+            "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+            "source": "BleepingComputer",
+            "category": "Cybersecurity",
+            "published": "Thu, 10 Dec 2026 14:39:59 -0500",
+            "severity": "INFORMATIONAL",
+            "score": 46.99,
+            "also_sources": []
+          },
+          {
+            "title": "USN-9785-1: Mbed TLS vulnerabilities",
+            "summary": "Younghyo Cho, Jaehun Lee, Bhabani Sankar Das, Shuaigangran Yue, Han Qiu, and Giovanni Mancino discovered that Mbed TLS did not enforce the client authentication policy of a virtual host when resuming a session that was established with a different virtual host. A remote attacker could possibly use this issue to bypass client certificate authentication. Server applications that share session caches or session ticket keys between virtual hosts with different client authentication policies must be ",
+            "url": "https://ubuntu.com/security/notices/USN-9785-1",
+            "source": "Ubuntu Security Notices",
+            "category": "Cybersecurity",
+            "published": "Thu, 10 Dec 2026 19:23:09 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 46.71,
             "also_sources": []
           }
         ]

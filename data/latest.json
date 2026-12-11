@@ -1,6 +1,116 @@
 {
-  "updated_utc": "2026-12-10T20:40:39.693158+00:00",
+  "updated_utc": "2026-12-11T10:53:32.689660+00:00",
   "alerts": [
+    {
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "source": "BleepingComputer",
+      "category": "Cybersecurity",
+      "published": "Fri, 11 Dec 2026 04:34:17 -0500",
+      "severity": "CRITICAL",
+      "score": 139.79,
+      "also_sources": []
+    },
+    {
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
+      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "source": "The Hacker News",
+      "category": "Cybersecurity",
+      "published": "Fri, 11 Dec 2026 14:49:37 +0530",
+      "severity": "CRITICAL",
+      "score": 139.54,
+      "also_sources": []
+    },
+    {
+      "title": "British royals' passports exposed in security breach of six countries' immigration systems: researcher",
+      "summary": "Security flaws in immigration systems across six countries exposed the sensitive travel and passport details of millions of people, including European royals, British government officials and business executives including OpenAI CEO Sam Altman, according to an independent security researcher. The vulnerabilities in passport, visa and immigration systems could have allowed hackers to access vast amounts of sensitive traveller data and, in some cases, even approve or reject visa applications, Eato",
+      "url": "https://www.dawn.com/news/2050547/british-royals-passports-exposed-in-security-breach-of-six-countries-immigration-systems-researcher",
+      "source": "Dawn Technology",
+      "category": "Cybersecurity",
+      "published": "Fri, 11 Dec 2026 14:13:14 +0500",
+      "severity": "HIGH",
+      "score": 81.43,
+      "also_sources": []
+    },
+    {
+      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected application to use ASP.NET Forms",
+      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "source": "The Hacker News",
+      "category": "Cybersecurity",
+      "published": "Fri, 11 Dec 2026 10:33:54 +0530",
+      "severity": "CRITICAL",
+      "score": 135.28,
+      "also_sources": []
+    },
+    {
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "source": "BleepingComputer",
+      "category": "Cybersecurity",
+      "published": "Thu, 10 Dec 2026 18:15:51 -0500",
+      "severity": "CRITICAL",
+      "score": 121.48,
+      "also_sources": []
+    },
+    {
+      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+      "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "Cybersecurity",
+      "published": "Thu, 10 Dec 2026 17:37:40 -0500",
+      "severity": "HIGH",
+      "score": 70.84,
+      "also_sources": []
+    },
+    {
+      "title": "CVE-2026-145712 Windows Distributed File System (DFS) Elevation of Privilege Vulnerability",
+      "summary": "Out-of-bounds read in Windows Distributed File System (DFS) allows an authorized attacker to elevate privileges locally.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145712",
+      "source": "Microsoft Security Update Guide",
+      "category": "Cybersecurity",
+      "published": "Thu, 10 Dec 2026 08:00:00 -0800",
+      "severity": "HIGH",
+      "score": 64.21,
+      "also_sources": []
+    },
+    {
+      "title": "CVE-2026-145711 Windows Admin Center Elevation of Privilege Vulnerability",
+      "summary": "Relative path traversal in Windows Admin Center allows an authorized attacker to elevate privileges over a network.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145711",
+      "source": "Microsoft Security Update Guide",
+      "category": "Cybersecurity",
+      "published": "Thu, 10 Dec 2026 08:00:00 -0800",
+      "severity": "HIGH",
+      "score": 64.21,
+      "also_sources": []
+    },
+    {
+      "title": "CVE-2026-139933 Microsoft Teams SDK Spoofing Vulnerability",
+      "summary": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139933",
+      "source": "Microsoft Security Update Guide",
+      "category": "Cybersecurity",
+      "published": "Thu, 10 Dec 2026 08:00:00 -0800",
+      "severity": "HIGH",
+      "score": 64.21,
+      "also_sources": []
+    },
+    {
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-2026-105519 Microsoft Windows Improper Resolution of Path Equivalence Vulnerability CVE-2026-136858 JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability CVE-2026-147577 Fortinet FortiAnalyzer and FortiManager Improper Authentication Vul",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "category": "Cybersecurity",
+      "published": "Thu, 10 Dec 26 12:00:00 +0000",
+      "severity": "CRITICAL",
+      "score": 110.21,
+      "also_sources": []
+    },
     {
       "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
       "summary": "",
@@ -989,116 +1099,6 @@
       "published": "Mon, 30 Nov 26 12:00:00 +0000",
       "severity": "CRITICAL",
       "score": 121.02,
-      "also_sources": []
-    },
-    {
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a",
-      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "source": "The Hacker News",
-      "category": "Cybersecurity",
-      "published": "Mon, 30 Nov 2026 11:16:07 +0530",
-      "severity": "HIGH",
-      "score": 77.79,
-      "also_sources": []
-    },
-    {
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "source": "BleepingComputer",
-      "category": "Cybersecurity",
-      "published": "Fri, 27 Nov 2026 12:06:13 -0500",
-      "severity": "CRITICAL",
-      "score": 134.9,
-      "also_sources": []
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability CVE-2026-129243 OSGeo GeoServer Incorrect Authorization Vulnerability CVE-2026-136716 Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterpri",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "category": "Cybersecurity",
-      "published": "Fri, 27 Nov 26 12:00:00 +0000",
-      "severity": "CRITICAL",
-      "score": 121.8,
-      "also_sources": []
-    },
-    {
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "category": "Cybersecurity",
-      "published": "Fri, 27 Nov 2026 05:10:15 -0500",
-      "severity": "CRITICAL",
-      "score": 111.52,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2026-62840 Linux Kernel Elevation of Privilege Vulnerability",
-      "summary": "Information published.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62840",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Fri, 27 Nov 2026 01:10:39 -0800",
-      "severity": "HIGH",
-      "score": 77.52,
-      "also_sources": []
-    },
-    {
-      "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-      "summary": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-      "source": "BleepingComputer",
-      "category": "Cybersecurity",
-      "published": "Fri, 27 Nov 2026 03:06:58 -0500",
-      "severity": "CRITICAL",
-      "score": 101.46,
-      "also_sources": []
-    },
-    {
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT. \"I found a path from a fresh, unauthenticated HTTP session to command execution as the Cacti server",
-      "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-      "source": "The Hacker News",
-      "category": "Cybersecurity",
-      "published": "Fri, 27 Nov 2026 11:18:20 +0530",
-      "severity": "CRITICAL",
-      "score": 132.15,
-      "also_sources": []
-    },
-    {
-      "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-      "summary": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-      "source": "BleepingComputer",
-      "category": "Cybersecurity",
-      "published": "Thu, 26 Nov 2026 10:23:28 -0500",
-      "severity": "CRITICAL",
-      "score": 125.61,
-      "also_sources": []
-    },
-    {
-      "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-      "summary": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka Fail2Install in that it addresses remaining vulnerable installation states",
-      "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-      "source": "The Hacker News",
-      "category": "Cybersecurity",
-      "published": "Thu, 26 Nov 2026 12:32:34 +0530",
-      "severity": "HIGH",
-      "score": 76.54,
-      "also_sources": []
-    },
-    {
-      "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added 10 security flaws to its Known Exploited Vulnerabilities (KEV) catalog, including five vulnerabilities impacting Mitel MiCollab that were disclosed last week. The Mitel MiCollab vulnerabilities are listed below - CVE-2026-133275 (CVSS score: 5.3) - An arbitrary file upload vulnerability in the Audio, Web and",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-      "source": "The Hacker News",
-      "category": "Cybersecurity",
-      "published": "Thu, 26 Nov 2026 12:14:46 +0530",
-      "severity": "CRITICAL",
-      "score": 126.24,
       "also_sources": []
     }
   ],

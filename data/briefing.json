@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-10T20:40:39.727139+00:00",
+  "generated_utc": "2026-12-11T10:53:32.733713+00:00",
   "latest_date": "2026-12-11",
   "available_dates": [
     "2026-12-11",
@@ -7569,9 +7569,9 @@
     },
     "2026-12-11": {
       "date": "2026-12-11",
-      "generated_utc": "2026-12-10T20:40:39.727127+00:00",
-      "story_count": 8,
-      "source_count": 5,
+      "generated_utc": "2026-12-11T10:53:32.733703+00:00",
+      "story_count": 18,
+      "source_count": 11,
       "stories": [
         {
           "title": "HKG (Hong Kong) on 2026-12-11",
@@ -7582,6 +7582,28 @@
           "published": "Fri, 11 Dec 2026 18:00:00 +0000",
           "severity": "INFORMATIONAL",
           "score": 56.0,
+          "also_sources": []
+        },
+        {
+          "title": "FortiExtender 7.6.7",
+          "summary": "FortiExtender 7.6.7 B0567 and release notes are available for download from the Support site : https://support.fortinet.com",
+          "url": "https://support.fortinet.com/EndUser/FirmwareImages.aspx",
+          "source": "Fortinet Firmware Updates",
+          "category": "Networking",
+          "published": "Thu, 10 Dec 2026 23:47:44 GMT",
+          "severity": "INFORMATIONAL",
+          "score": 44.9,
+          "also_sources": []
+        },
+        {
+          "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+          "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+          "source": "BleepingComputer",
+          "category": "Networking",
+          "published": "Fri, 11 Dec 2026 02:04:46 -0500",
+          "severity": "INFORMATIONAL",
+          "score": 44.19,
           "also_sources": []
         },
         {
@@ -7596,14 +7618,47 @@
           "also_sources": []
         },
         {
-          "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-          "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-          "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+          "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+          "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
           "source": "BleepingComputer",
           "category": "Cybersecurity",
-          "published": "Thu, 10 Dec 2026 15:18:19 -0500",
+          "published": "Fri, 11 Dec 2026 04:34:17 -0500",
           "severity": "CRITICAL",
-          "score": 140.63,
+          "score": 139.68,
+          "also_sources": []
+        },
+        {
+          "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+          "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
+          "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+          "source": "The Hacker News",
+          "category": "Cybersecurity",
+          "published": "Fri, 11 Dec 2026 14:49:37 +0530",
+          "severity": "CRITICAL",
+          "score": 139.43,
+          "also_sources": []
+        },
+        {
+          "title": "British royals' passports exposed in security breach of six countries' immigration systems: researcher",
+          "summary": "Security flaws in immigration systems across six countries exposed the sensitive travel and passport details of millions of people, including European royals, British government officials and business executives including OpenAI CEO Sam Altman, according to an independent security researcher. The vulnerabilities in passport, visa and immigration systems could have allowed hackers to access vast amounts of sensitive traveller data and, in some cases, even approve or reject visa applications, Eato",
+          "url": "https://www.dawn.com/news/2050547/british-royals-passports-exposed-in-security-breach-of-six-countries-immigration-systems-researcher",
+          "source": "Dawn Technology",
+          "category": "Cybersecurity",
+          "published": "Fri, 11 Dec 2026 14:13:14 +0500",
+          "severity": "HIGH",
+          "score": 81.33,
+          "also_sources": []
+        },
+        {
+          "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
+          "source": "Microsoft Security Update Guide",
+          "category": "Cybersecurity",
+          "published": "Fri, 11 Dec 2026 01:06:13 -0800",
+          "severity": "HIGH",
+          "score": 81.21,
           "also_sources": []
         },
         {
@@ -7614,7 +7669,18 @@
           "category": "Cybersecurity",
           "published": "2026-12-10T20:20:00.000Z",
           "severity": "HIGH",
-          "score": 82.66,
+          "score": 68.44,
+          "also_sources": []
+        },
+        {
+          "title": "USN-9783-1: GNU patch vulnerabilities",
+          "summary": "Michal Majchrowicz and Marcin Wyczechowski discovered that GNU patch did not properly handle certain malformed hunks when parsing patch files, leading to a NULL pointer dereference. An attacker could possibly use this issue to cause GNU patch to crash, resulting in a denial of service. (CVE-2026-56288) Michal Majchrowicz and Marcin Wyczechowski discovered that GNU patch did not properly handle hunks with empty ranges leading to an infinite loop. An attacker could possibly use this issue to cause",
+          "url": "https://ubuntu.com/security/notices/USN-9783-1",
+          "source": "Ubuntu Security Notices",
+          "category": "Cybersecurity",
+          "published": "Fri, 11 Dec 2026 00:54:26 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 46.01,
           "also_sources": []
         },
         {
@@ -7625,7 +7691,18 @@
           "category": "Cybersecurity",
           "published": "2026-12-10 19:15:00.0",
           "severity": "INFORMATIONAL",
-          "score": 54.57,
+          "score": 40.36,
+          "also_sources": []
+        },
+        {
+          "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+          "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected application to use ASP.NET Forms",
+          "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+          "source": "The Hacker News",
+          "category": "Cybersecurity",
+          "published": "Fri, 11 Dec 2026 10:33:54 +0530",
+          "severity": "CRITICAL",
+          "score": 135.17,
           "also_sources": []
         },
         {
@@ -7636,29 +7713,62 @@
           "category": "Cybersecurity",
           "published": "Thu, 10 Dec 2026 19:37:44 +0000",
           "severity": "INFORMATIONAL",
-          "score": 46.95,
+          "score": 32.74,
           "also_sources": []
         },
         {
-          "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-          "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
-          "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-          "source": "BleepingComputer",
+          "title": "Cisco IOS and IOS XE Software SNMPv3 Configuration Restriction Vulnerability",
+          "summary": "A vulnerability in the implementation of the Simple Network Management Protocol Version 3 (SNMPv3) feature of Cisco IOS Software and Cisco IOS XE Software could allow an authenticated, remote attacker to poll an affected device using SNMP, even if the device is configured to deny SNMP traffic from an unauthorized source or the SNMPv3 username is removed from the configuration. This vulnerability exists because of the way that the SNMPv3 configuration is stored in the Cisco IOS Software and Cisco",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmpv3-qKEYvzsy?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20IOS%20and%20IOS%20XE%20Software%20SNMPv3%20Configuration%20Restriction%20Vulnerability%26vs_k=1",
+          "source": "Cisco Security Advisories",
           "category": "Cybersecurity",
-          "published": "Thu, 10 Dec 2026 14:39:59 -0500",
+          "published": "2026-12-10 22:30:25.0",
           "severity": "INFORMATIONAL",
-          "score": 46.99,
+          "score": 35.61,
           "also_sources": []
         },
         {
-          "title": "USN-9785-1: Mbed TLS vulnerabilities",
-          "summary": "Younghyo Cho, Jaehun Lee, Bhabani Sankar Das, Shuaigangran Yue, Han Qiu, and Giovanni Mancino discovered that Mbed TLS did not enforce the client authentication policy of a virtual host when resuming a session that was established with a different virtual host. A remote attacker could possibly use this issue to bypass client certificate authentication. Server applications that share session caches or session ticket keys between virtual hosts with different client authentication policies must be ",
-          "url": "https://ubuntu.com/security/notices/USN-9785-1",
-          "source": "Ubuntu Security Notices",
-          "category": "Cybersecurity",
-          "published": "Thu, 10 Dec 2026 19:23:09 +0000",
+          "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
+          "summary": "Amazon OpenSearch Service managed domains now support intelligent ingestion for structured data in Amazon S3. Intelligent ingestion is a native capability that makes data searchable in your domain without building or running an ingestion pipeline. In the AWS Management Console, choose your domain, point to your S3 bucket, and start ingestion in one click, or start it with a single API call. Intelligent ingestion reads records from JSON, NDJSON, and JSON array objects in S3, and applies the trans",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
+          "source": "AWS What's New",
+          "category": "Cloud",
+          "published": "Thu, 10 Dec 2026 21:22:00 GMT",
           "severity": "INFORMATIONAL",
-          "score": 46.71,
+          "score": 34.47,
+          "also_sources": []
+        },
+        {
+          "title": "AWS Advanced Rust Driver Wrapper is generally available",
+          "summary": "The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver reduces RDS Blue/Green switchover, Aurora Global database switchover and database failover times, improving application availability. Additionally, it supports multiple authentication mechanisms for your database, including AWS Secrets Manager authentication, and token-based authentication with AWS",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
+          "source": "AWS What's New",
+          "category": "Cloud",
+          "published": "Thu, 10 Dec 2026 19:00:00 GMT",
+          "severity": "INFORMATIONAL",
+          "score": 32.11,
+          "also_sources": []
+        },
+        {
+          "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+          "summary": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact. The post From first alert to verified outcome: How to operationalize Microsoft Perception appeared first on Microsoft Security Blog .",
+          "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
+          "source": "Microsoft Security Blog",
+          "category": "Microsoft",
+          "published": "Thu, 10 Dec 2026 20:37:18 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 33.73,
+          "also_sources": []
+        },
+        {
+          "title": "Megahit ‘Grand Theft Auto VI’ wins Game of the Year at Game Awards",
+          "summary": "Runaway megahit “Grand Theft Auto VI” took home the top prize at the Game Awards in Los Angeles on Thursday, just weeks after a blockbuster launch that quickly racked up billions of dollars of sales. The latest instalment in Rockstar Games’ gangster saga was named “Game of the Year” at the ceremony, which is sometimes dubbed the Oscars of the gaming world . “To all the Grand Theft Auto creators and communities across the world, thank you for waiting mostly patiently for us to work our way to wha",
+          "url": "https://www.dawn.com/news/2050528/megahit-grand-theft-auto-vi-wins-game-of-the-year-at-game-awards",
+          "source": "Dawn Technology",
+          "category": "Technology",
+          "published": "Fri, 11 Dec 2026 10:52:23 +0500",
+          "severity": "INFORMATIONAL",
+          "score": 42.98,
           "also_sources": []
         }
       ],
@@ -7676,6 +7786,28 @@
             "also_sources": []
           },
           {
+            "title": "FortiExtender 7.6.7",
+            "summary": "FortiExtender 7.6.7 B0567 and release notes are available for download from the Support site : https://support.fortinet.com",
+            "url": "https://support.fortinet.com/EndUser/FirmwareImages.aspx",
+            "source": "Fortinet Firmware Updates",
+            "category": "Networking",
+            "published": "Thu, 10 Dec 2026 23:47:44 GMT",
+            "severity": "INFORMATIONAL",
+            "score": 44.9,
+            "also_sources": []
+          },
+          {
+            "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+            "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+            "source": "BleepingComputer",
+            "category": "Networking",
+            "published": "Fri, 11 Dec 2026 02:04:46 -0500",
+            "severity": "INFORMATIONAL",
+            "score": 44.19,
+            "also_sources": []
+          },
+          {
             "title": "SIN (Singapore) on 2026-12-11",
             "summary": "Dec 4 , 17:28 UTC Scheduled - We will be performing scheduled maintenance in SIN (Singapore) datacenter on 2026-12-11 between 18:00 and 22:00 UTC. Traffic might be re-routed from this location, hence there is a possibility of a slight increase in latency during this maintenance window for end-users in the affected region. For PNI / CNI customers connecting with us in this location, please make sure you are expecting this traffic to fail over elsewhere during this maintenance window as network in",
             "url": "https://www.cloudflarestatus.com/incidents/6mt7zlyxf8vf",
@@ -7689,14 +7821,47 @@
         ],
         "Cybersecurity": [
           {
-            "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-            "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-            "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+            "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+            "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
             "source": "BleepingComputer",
             "category": "Cybersecurity",
-            "published": "Thu, 10 Dec 2026 15:18:19 -0500",
+            "published": "Fri, 11 Dec 2026 04:34:17 -0500",
             "severity": "CRITICAL",
-            "score": 140.63,
+            "score": 139.68,
+            "also_sources": []
+          },
+          {
+            "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+            "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
+            "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+            "source": "The Hacker News",
+            "category": "Cybersecurity",
+            "published": "Fri, 11 Dec 2026 14:49:37 +0530",
+            "severity": "CRITICAL",
+            "score": 139.43,
+            "also_sources": []
+          },
+          {
+            "title": "British royals' passports exposed in security breach of six countries' immigration systems: researcher",
+            "summary": "Security flaws in immigration systems across six countries exposed the sensitive travel and passport details of millions of people, including European royals, British government officials and business executives including OpenAI CEO Sam Altman, according to an independent security researcher. The vulnerabilities in passport, visa and immigration systems could have allowed hackers to access vast amounts of sensitive traveller data and, in some cases, even approve or reject visa applications, Eato",
+            "url": "https://www.dawn.com/news/2050547/british-royals-passports-exposed-in-security-breach-of-six-countries-immigration-systems-researcher",
+            "source": "Dawn Technology",
+            "category": "Cybersecurity",
+            "published": "Fri, 11 Dec 2026 14:13:14 +0500",
+            "severity": "HIGH",
+            "score": 81.33,
+            "also_sources": []
+          },
+          {
+            "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
+            "summary": "Information published.",
+            "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
+            "source": "Microsoft Security Update Guide",
+            "category": "Cybersecurity",
+            "published": "Fri, 11 Dec 2026 01:06:13 -0800",
+            "severity": "HIGH",
+            "score": 81.21,
             "also_sources": []
           },
           {
@@ -7707,7 +7872,18 @@
             "category": "Cybersecurity",
             "published": "2026-12-10T20:20:00.000Z",
             "severity": "HIGH",
-            "score": 82.66,
+            "score": 68.44,
+            "also_sources": []
+          },
+          {
+            "title": "USN-9783-1: GNU patch vulnerabilities",
+            "summary": "Michal Majchrowicz and Marcin Wyczechowski discovered that GNU patch did not properly handle certain malformed hunks when parsing patch files, leading to a NULL pointer dereference. An attacker could possibly use this issue to cause GNU patch to crash, resulting in a denial of service. (CVE-2026-56288) Michal Majchrowicz and Marcin Wyczechowski discovered that GNU patch did not properly handle hunks with empty ranges leading to an infinite loop. An attacker could possibly use this issue to cause",
+            "url": "https://ubuntu.com/security/notices/USN-9783-1",
+            "source": "Ubuntu Security Notices",
+            "category": "Cybersecurity",
+            "published": "Fri, 11 Dec 2026 00:54:26 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 46.01,
             "also_sources": []
           },
           {
@@ -7718,7 +7894,18 @@
             "category": "Cybersecurity",
             "published": "2026-12-10 19:15:00.0",
             "severity": "INFORMATIONAL",
-            "score": 54.57,
+            "score": 40.36,
+            "also_sources": []
+          },
+          {
+            "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+            "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected application to use ASP.NET Forms",
+            "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+            "source": "The Hacker News",
+            "category": "Cybersecurity",
+            "published": "Fri, 11 Dec 2026 10:33:54 +0530",
+            "severity": "CRITICAL",
+            "score": 135.17,
             "also_sources": []
           },
           {
@@ -7729,29 +7916,68 @@
             "category": "Cybersecurity",
             "published": "Thu, 10 Dec 2026 19:37:44 +0000",
             "severity": "INFORMATIONAL",
-            "score": 46.95,
+            "score": 32.74,
             "also_sources": []
           },
           {
-            "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-            "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
-            "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-            "source": "BleepingComputer",
+            "title": "Cisco IOS and IOS XE Software SNMPv3 Configuration Restriction Vulnerability",
+            "summary": "A vulnerability in the implementation of the Simple Network Management Protocol Version 3 (SNMPv3) feature of Cisco IOS Software and Cisco IOS XE Software could allow an authenticated, remote attacker to poll an affected device using SNMP, even if the device is configured to deny SNMP traffic from an unauthorized source or the SNMPv3 username is removed from the configuration. This vulnerability exists because of the way that the SNMPv3 configuration is stored in the Cisco IOS Software and Cisco",
+            "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmpv3-qKEYvzsy?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20IOS%20and%20IOS%20XE%20Software%20SNMPv3%20Configuration%20Restriction%20Vulnerability%26vs_k=1",
+            "source": "Cisco Security Advisories",
             "category": "Cybersecurity",
-            "published": "Thu, 10 Dec 2026 14:39:59 -0500",
+            "published": "2026-12-10 22:30:25.0",
             "severity": "INFORMATIONAL",
-            "score": 46.99,
+            "score": 35.61,
+            "also_sources": []
+          }
+        ],
+        "Cloud": [
+          {
+            "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
+            "summary": "Amazon OpenSearch Service managed domains now support intelligent ingestion for structured data in Amazon S3. Intelligent ingestion is a native capability that makes data searchable in your domain without building or running an ingestion pipeline. In the AWS Management Console, choose your domain, point to your S3 bucket, and start ingestion in one click, or start it with a single API call. Intelligent ingestion reads records from JSON, NDJSON, and JSON array objects in S3, and applies the trans",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
+            "source": "AWS What's New",
+            "category": "Cloud",
+            "published": "Thu, 10 Dec 2026 21:22:00 GMT",
+            "severity": "INFORMATIONAL",
+            "score": 34.47,
             "also_sources": []
           },
           {
-            "title": "USN-9785-1: Mbed TLS vulnerabilities",
-            "summary": "Younghyo Cho, Jaehun Lee, Bhabani Sankar Das, Shuaigangran Yue, Han Qiu, and Giovanni Mancino discovered that Mbed TLS did not enforce the client authentication policy of a virtual host when resuming a session that was established with a different virtual host. A remote attacker could possibly use this issue to bypass client certificate authentication. Server applications that share session caches or session ticket keys between virtual hosts with different client authentication policies must be ",
-            "url": "https://ubuntu.com/security/notices/USN-9785-1",
-            "source": "Ubuntu Security Notices",
-            "category": "Cybersecurity",
-            "published": "Thu, 10 Dec 2026 19:23:09 +0000",
+            "title": "AWS Advanced Rust Driver Wrapper is generally available",
+            "summary": "The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver reduces RDS Blue/Green switchover, Aurora Global database switchover and database failover times, improving application availability. Additionally, it supports multiple authentication mechanisms for your database, including AWS Secrets Manager authentication, and token-based authentication with AWS",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
+            "source": "AWS What's New",
+            "category": "Cloud",
+            "published": "Thu, 10 Dec 2026 19:00:00 GMT",
             "severity": "INFORMATIONAL",
-            "score": 46.71,
+            "score": 32.11,
+            "also_sources": []
+          }
+        ],
+        "Microsoft": [
+          {
+            "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+            "summary": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact. The post From first alert to verified outcome: How to operationalize Microsoft Perception appeared first on Microsoft Security Blog .",
+            "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
+            "source": "Microsoft Security Blog",
+            "category": "Microsoft",
+            "published": "Thu, 10 Dec 2026 20:37:18 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 33.73,
+            "also_sources": []
+          }
+        ],
+        "Technology": [
+          {
+            "title": "Megahit ‘Grand Theft Auto VI’ wins Game of the Year at Game Awards",
+            "summary": "Runaway megahit “Grand Theft Auto VI” took home the top prize at the Game Awards in Los Angeles on Thursday, just weeks after a blockbuster launch that quickly racked up billions of dollars of sales. The latest instalment in Rockstar Games’ gangster saga was named “Game of the Year” at the ceremony, which is sometimes dubbed the Oscars of the gaming world . “To all the Grand Theft Auto creators and communities across the world, thank you for waiting mostly patiently for us to work our way to wha",
+            "url": "https://www.dawn.com/news/2050528/megahit-grand-theft-auto-vi-wins-game-of-the-year-at-game-awards",
+            "source": "Dawn Technology",
+            "category": "Technology",
+            "published": "Fri, 11 Dec 2026 10:52:23 +0500",
+            "severity": "INFORMATIONAL",
+            "score": 42.98,
             "also_sources": []
           }
         ]

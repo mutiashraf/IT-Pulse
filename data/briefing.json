@@ -1,7 +1,8 @@
 {
-  "generated_utc": "2026-12-11T10:53:32.733713+00:00",
-  "latest_date": "2026-12-11",
+  "generated_utc": "2026-12-12T04:01:17.004832+00:00",
+  "latest_date": "2026-12-12",
   "available_dates": [
+    "2026-12-12",
     "2026-12-11",
     "2026-12-09",
     "2026-12-08",
@@ -7978,6 +7979,223 @@
             "published": "Fri, 11 Dec 2026 10:52:23 +0500",
             "severity": "INFORMATIONAL",
             "score": 42.98,
+            "also_sources": []
+          }
+        ]
+      },
+      "source_failures": []
+    },
+    "2026-12-12": {
+      "date": "2026-12-12",
+      "generated_utc": "2026-12-12T04:01:17.004824+00:00",
+      "story_count": 9,
+      "source_count": 5,
+      "stories": [
+        {
+          "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+          "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
+          "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+          "source": "BleepingComputer",
+          "category": "Networking",
+          "published": "Fri, 11 Dec 2026 14:28:28 -0500",
+          "severity": "INFORMATIONAL",
+          "score": 64.45,
+          "also_sources": []
+        },
+        {
+          "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+          "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance appeared first on Microsoft Security Blog .",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+          "source": "Microsoft Security Blog",
+          "category": "Cybersecurity",
+          "published": "Fri, 11 Dec 2026 21:40:18 +0000",
+          "severity": "HIGH",
+          "score": 84.65,
+          "also_sources": []
+        },
+        {
+          "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+          "summary": "",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+          "source": "Palo Alto Security Advisories",
+          "category": "Cybersecurity",
+          "published": "2026-12-11T23:45:00.000Z",
+          "severity": "HIGH",
+          "score": 78.73,
+          "also_sources": []
+        },
+        {
+          "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+          "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+          "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+          "source": "BleepingComputer",
+          "category": "Cybersecurity",
+          "published": "Fri, 11 Dec 2026 15:16:48 -0500",
+          "severity": "INFORMATIONAL",
+          "score": 65.26,
+          "also_sources": []
+        },
+        {
+          "title": "CVE-2026-150127 - Resource exhaustion via crafted QUIC frames in s2n-quic",
+          "summary": "Bulletin ID: 2026-214-AWS Publication Date: 12/11/2026 13:30 PM PST Description: We identified CVE-2026-150127, an issue in the frame reassembler in s2n-quic. A remote unauthenticated actor might exhaust memory and CPU on a QUIC endpoint by sending crafted QUIC frames, causing a denial of service for all connections on that endpoint. Impacted versions: < v1.93.0 Refer to the article for the most up-to-date and complete information.",
+          "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-214-aws/",
+          "source": "AWS Security Bulletins",
+          "category": "Cybersecurity",
+          "published": "Fri, 11 Dec 2026 21:56:36 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 41.92,
+          "also_sources": []
+        },
+        {
+          "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+          "summary": "",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
+          "source": "Palo Alto Security Advisories",
+          "category": "Cybersecurity",
+          "published": "2026-12-11T23:45:00.000Z",
+          "severity": "INFORMATIONAL",
+          "score": 43.73,
+          "also_sources": []
+        },
+        {
+          "title": "CVE-2026-149916 - Potential denial of service after a key update or retry in s2n-quic FIPS builds",
+          "summary": "Bulletin ID: 2026-213-AWS Publication Date: 12/11/2026 13:30 PM PST Description: We identified CVE-2026-149916, an issue in s2n-quic builds that enable the FIPS TLS provider feature. A remote, unauthenticated peer can cause an s2n-quic server built with this feature to drop all of its QUIC connections and stop accepting new ones until the server is restarted. s2n-quic clients built with the same FIPS TLS provider feature can fail in the same way if a server sends them a retry packet and one of t",
+          "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-213-aws/",
+          "source": "AWS Security Bulletins",
+          "category": "Cybersecurity",
+          "published": "Fri, 11 Dec 2026 21:56:26 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 41.92,
+          "also_sources": []
+        },
+        {
+          "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
+          "summary": "Co-authors: Jason Davenport , Engineering Manager Wei Hsia, Developer Relations Research Engineer What surprised us in 1,300+ agent runs Give an autonomous coding agent a spec and go do something else. Come back later and the job looks done. The code compiles, the unit suites pass, and the agent's summary says that it checked all of the edge cases. Now grade that build against a secret answer key that the agent didn't write. Nearly three in four of those passing runs fail. In this post, you'll l",
+          "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
+          "source": "Google Cloud Blog",
+          "category": "Cloud",
+          "published": "Fri, 11 Dec 2026 21:00:00 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 40.98,
+          "also_sources": []
+        },
+        {
+          "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+          "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention. The post Beyond patching: Protecting your business against AI-enabled attacks like ARTEX appeared first on Microsoft Security Blog .",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+          "source": "Microsoft Security Blog",
+          "category": "AI",
+          "published": "Sat, 12 Dec 2026 03:20:24 +0000",
+          "severity": "INFORMATIONAL",
+          "score": 55.32,
+          "also_sources": []
+        }
+      ],
+      "sections": {
+        "Networking": [
+          {
+            "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+            "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
+            "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+            "source": "BleepingComputer",
+            "category": "Networking",
+            "published": "Fri, 11 Dec 2026 14:28:28 -0500",
+            "severity": "INFORMATIONAL",
+            "score": 64.45,
+            "also_sources": []
+          }
+        ],
+        "Cybersecurity": [
+          {
+            "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+            "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance appeared first on Microsoft Security Blog .",
+            "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+            "source": "Microsoft Security Blog",
+            "category": "Cybersecurity",
+            "published": "Fri, 11 Dec 2026 21:40:18 +0000",
+            "severity": "HIGH",
+            "score": 84.65,
+            "also_sources": []
+          },
+          {
+            "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+            "summary": "",
+            "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+            "source": "Palo Alto Security Advisories",
+            "category": "Cybersecurity",
+            "published": "2026-12-11T23:45:00.000Z",
+            "severity": "HIGH",
+            "score": 78.73,
+            "also_sources": []
+          },
+          {
+            "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+            "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+            "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+            "source": "BleepingComputer",
+            "category": "Cybersecurity",
+            "published": "Fri, 11 Dec 2026 15:16:48 -0500",
+            "severity": "INFORMATIONAL",
+            "score": 65.26,
+            "also_sources": []
+          },
+          {
+            "title": "CVE-2026-150127 - Resource exhaustion via crafted QUIC frames in s2n-quic",
+            "summary": "Bulletin ID: 2026-214-AWS Publication Date: 12/11/2026 13:30 PM PST Description: We identified CVE-2026-150127, an issue in the frame reassembler in s2n-quic. A remote unauthenticated actor might exhaust memory and CPU on a QUIC endpoint by sending crafted QUIC frames, causing a denial of service for all connections on that endpoint. Impacted versions: < v1.93.0 Refer to the article for the most up-to-date and complete information.",
+            "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-214-aws/",
+            "source": "AWS Security Bulletins",
+            "category": "Cybersecurity",
+            "published": "Fri, 11 Dec 2026 21:56:36 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 41.92,
+            "also_sources": []
+          },
+          {
+            "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+            "summary": "",
+            "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
+            "source": "Palo Alto Security Advisories",
+            "category": "Cybersecurity",
+            "published": "2026-12-11T23:45:00.000Z",
+            "severity": "INFORMATIONAL",
+            "score": 43.73,
+            "also_sources": []
+          },
+          {
+            "title": "CVE-2026-149916 - Potential denial of service after a key update or retry in s2n-quic FIPS builds",
+            "summary": "Bulletin ID: 2026-213-AWS Publication Date: 12/11/2026 13:30 PM PST Description: We identified CVE-2026-149916, an issue in s2n-quic builds that enable the FIPS TLS provider feature. A remote, unauthenticated peer can cause an s2n-quic server built with this feature to drop all of its QUIC connections and stop accepting new ones until the server is restarted. s2n-quic clients built with the same FIPS TLS provider feature can fail in the same way if a server sends them a retry packet and one of t",
+            "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-213-aws/",
+            "source": "AWS Security Bulletins",
+            "category": "Cybersecurity",
+            "published": "Fri, 11 Dec 2026 21:56:26 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 41.92,
+            "also_sources": []
+          }
+        ],
+        "Cloud": [
+          {
+            "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
+            "summary": "Co-authors: Jason Davenport , Engineering Manager Wei Hsia, Developer Relations Research Engineer What surprised us in 1,300+ agent runs Give an autonomous coding agent a spec and go do something else. Come back later and the job looks done. The code compiles, the unit suites pass, and the agent's summary says that it checked all of the edge cases. Now grade that build against a secret answer key that the agent didn't write. Nearly three in four of those passing runs fail. In this post, you'll l",
+            "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
+            "source": "Google Cloud Blog",
+            "category": "Cloud",
+            "published": "Fri, 11 Dec 2026 21:00:00 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 40.98,
+            "also_sources": []
+          }
+        ],
+        "AI": [
+          {
+            "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+            "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention. The post Beyond patching: Protecting your business against AI-enabled attacks like ARTEX appeared first on Microsoft Security Blog .",
+            "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+            "source": "Microsoft Security Blog",
+            "category": "AI",
+            "published": "Sat, 12 Dec 2026 03:20:24 +0000",
+            "severity": "INFORMATIONAL",
+            "score": 55.32,
             "also_sources": []
           }
         ]

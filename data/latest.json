@@ -1,6 +1,105 @@
 {
-  "updated_utc": "2026-12-11T10:53:32.689660+00:00",
+  "updated_utc": "2026-12-12T04:01:16.979771+00:00",
   "alerts": [
+    {
+      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+      "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance appeared first on Microsoft Security Blog .",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+      "source": "Microsoft Security Blog",
+      "category": "Cybersecurity",
+      "published": "Fri, 11 Dec 2026 21:40:18 +0000",
+      "severity": "HIGH",
+      "score": 84.73,
+      "also_sources": []
+    },
+    {
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "source": "BleepingComputer",
+      "category": "Cybersecurity",
+      "published": "Fri, 11 Dec 2026 12:09:20 -0500",
+      "severity": "CRITICAL",
+      "score": 130.22,
+      "also_sources": []
+    },
+    {
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "source": "The Hacker News",
+      "category": "Cybersecurity",
+      "published": "Fri, 11 Dec 2026 22:11:37 +0530",
+      "severity": "CRITICAL",
+      "score": 96.75,
+      "also_sources": []
+    },
+    {
+      "title": "CVE-2026-125590 Azure CLI Remote Code Execution Vulnerability",
+      "summary": "Corrected security updates table. This is an informational change only.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125590",
+      "source": "Microsoft Security Update Guide",
+      "category": "Cybersecurity",
+      "published": "Fri, 11 Dec 2026 08:00:00 -0800",
+      "severity": "HIGH",
+      "score": 79.06,
+      "also_sources": []
+    },
+    {
+      "title": "CVE-2026-126522 Azure CLI Remote Code Execution Vulnerability",
+      "summary": "Corrected security updates table. This is an informational change only.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126522",
+      "source": "Microsoft Security Update Guide",
+      "category": "Cybersecurity",
+      "published": "Fri, 11 Dec 2026 08:00:00 -0800",
+      "severity": "HIGH",
+      "score": 79.06,
+      "also_sources": []
+    },
+    {
+      "title": "CVE-2026-122187 Microsoft QUIC Spoofing Vulnerability",
+      "summary": "Affected software updated with new package information.",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122187",
+      "source": "Microsoft Security Update Guide",
+      "category": "Cybersecurity",
+      "published": "Fri, 11 Dec 2026 08:00:00 -0800",
+      "severity": "HIGH",
+      "score": 71.06,
+      "also_sources": []
+    },
+    {
+      "title": "Passports of British royals, world leaders exposed in security breach of six countries' immigration systems: researcher",
+      "summary": "A US-based hacker has said he breached online immigration systems for six countries, publishing what he said were passport details and visa applications for an array of high-profile figures from OpenAI’s Sam Altman to Britain’s Prince Harry and French President Emmanuel Macron. AFP was not able to independently verify the claims made by hacking expert Eaton Zveare, who presented his findings at a cybersecurity conference in London on Thursday. The claims prompted a British government investigati",
+      "url": "https://www.dawn.com/news/2050547/passports-of-british-royals-world-leaders-exposed-in-security-breach-of-six-countries-immigration-systems-researcher",
+      "source": "Dawn Technology",
+      "category": "AI",
+      "published": "Fri, 11 Dec 2026 19:18:53 +0500",
+      "severity": "HIGH",
+      "score": 69.38,
+      "also_sources": []
+    },
+    {
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
+      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "source": "The Hacker News",
+      "category": "Cybersecurity",
+      "published": "Fri, 11 Dec 2026 19:07:18 +0530",
+      "severity": "HIGH",
+      "score": 76.68,
+      "also_sources": []
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civil",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "CISA Advisories",
+      "category": "Cybersecurity",
+      "published": "Fri, 11 Dec 26 12:00:00 +0000",
+      "severity": "CRITICAL",
+      "score": 125.06,
+      "also_sources": []
+    },
     {
       "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
       "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
@@ -1000,105 +1099,6 @@
       "published": "Tue, 01 Dec 26 12:00:00 +0000",
       "severity": "HIGH",
       "score": 57.8,
-      "also_sources": []
-    },
-    {
-      "title": "WAGO OS Linux",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following versions of WAGO OS Linux are affected: custom wago_os_linux <4.10.0 (70) installed on CC100 0751-9x01 (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux <4.10.0 (70) installed on Edge Controller 0752-8303-8000-0002 (CVE-2026-80466",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
-      "source": "CISA Advisories",
-      "category": "Cybersecurity",
-      "published": "Tue, 01 Dec 26 12:00:00 +0000",
-      "severity": "HIGH",
-      "score": 57.8,
-      "also_sources": []
-    },
-    {
-      "title": "CVE-2023-35373 Mono Authenticode Validation Spoofing Vulnerability",
-      "summary": "Information published.",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373",
-      "source": "Microsoft Security Update Guide",
-      "category": "Cybersecurity",
-      "published": "Tue, 01 Dec 2026 01:12:07 -0800",
-      "severity": "HIGH",
-      "score": 77.16,
-      "also_sources": []
-    },
-    {
-      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-      "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
-      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-      "source": "The Hacker News",
-      "category": "Cybersecurity",
-      "published": "Tue, 01 Dec 2026 11:50:22 +0530",
-      "severity": "HIGH",
-      "score": 82.3,
-      "also_sources": []
-    },
-    {
-      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-      "source": "The Hacker News",
-      "category": "Cybersecurity",
-      "published": "Tue, 01 Dec 2026 10:40:24 +0530",
-      "severity": "CRITICAL",
-      "score": 123.13,
-      "also_sources": []
-    },
-    {
-      "title": "Founder blames hack on Binance ‘complacency’",
-      "summary": "• Changpeng Zhao calls for companies to shore up security systems, share information on cyber-threats • Reveals hack came from Zoom upgrade that was a ‘Trojan horse’ designed to compromise their systems • Takes issue with portrayal in Netflix series The Altruists, hints at taking legal action BANGKOK: Binance founder Changpeng Zhao — popularly known as CZ — has acknowledged that the cryptocurrency exchange’s recent security breach could have been prevented, blaming organisational complacency and",
-      "url": "https://www.dawn.com/news/2048243/founder-blames-hack-on-binance-complacency",
-      "source": "Dawn Technology",
-      "category": "Technology",
-      "published": "Tue, 01 Dec 2026 07:53:34 +0500",
-      "severity": "HIGH",
-      "score": 70.85,
-      "also_sources": []
-    },
-    {
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-      "source": "BleepingComputer",
-      "category": "Cybersecurity",
-      "published": "Mon, 30 Nov 2026 11:20:14 -0500",
-      "severity": "HIGH",
-      "score": 75.36,
-      "also_sources": []
-    },
-    {
-      "title": "USN-9222-1: rsync vulnerabilities",
-      "summary": "It was discovered that rsync had a time-of-check to time-of-use race condition in the rrsync restricted shell wrapper. An authenticated attacker could possibly use this issue to escape enforced directory restrictions. (CVE-2026-53783) It was discovered that rsync had a path traversal vulnerability when the module root path was a symlink and chroot was disabled. An authenticated attacker could possibly use this issue to access files outside the intended module root. (CVE-2026-53784) It was discov",
-      "url": "https://ubuntu.com/security/notices/USN-9222-1",
-      "source": "Ubuntu Security Notices",
-      "category": "Cybersecurity",
-      "published": "Mon, 30 Nov 2026 16:12:56 +0000",
-      "severity": "HIGH",
-      "score": 75.24,
-      "also_sources": []
-    },
-    {
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16. The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a",
-      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "source": "The Hacker News",
-      "category": "Cybersecurity",
-      "published": "Mon, 30 Nov 2026 17:53:02 +0530",
-      "severity": "CRITICAL",
-      "score": 104.41,
-      "also_sources": []
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability CVE-2026-125160 TYPO3 CMS Information Disclosure Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (B",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "category": "Cybersecurity",
-      "published": "Mon, 30 Nov 26 12:00:00 +0000",
-      "severity": "CRITICAL",
-      "score": 121.02,
       "also_sources": []
     }
   ],
